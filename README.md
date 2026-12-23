@@ -167,3 +167,6 @@ Nouvelle box ou box réinitialisée
    comme dans la partie 1.
 2. Installer les zips Kuuma Sync et Kuuma, taper la même clé et le même
    mot de passe, puis "Kuuma Sync : synchroniser".
+
+
+Soutenir Kuuma : ko-fi.com/kuumasensei
