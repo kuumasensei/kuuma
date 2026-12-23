@@ -27,6 +27,7 @@ Tout en minuscules, sans espace, avec la barre « / » à la fin.
 1. **Paramètres**, puis **Extensions**, puis **Installer depuis un fichier zip**.
 2. Ouvrez **kuuma** et choisissez **repository.kuuma-1.0.0.zip**.
 3. Attendez le message « Dépôt Kuuma installé ».
+4. **Redémarrez Kodi** : quittez-le complètement, puis rouvrez-le.
 
 ### Installer Kuuma et Kuuma Sync
 
@@ -35,6 +36,8 @@ Tout en minuscules, sans espace, avec la barre « / » à la fin.
 3. Revenez au Dépôt Kuuma : **Services**, puis **Kuuma Sync**, puis **Installer**.
 
 Le dépôt donne automatiquement la bonne version selon que la box est en Kodi 20 ou en Kodi 21.
+
+**Quand tout est installé, redémarrez Kodi une dernière fois** (quittez-le complètement, puis rouvrez-le). Sans ce redémarrage, Kodi peut se bloquer ou se fermer tout seul.
 
 ## 2. Kuuma Sync
 
@@ -89,7 +92,7 @@ Regardez la ligne affichée sous **Kuuma Sync : synchroniser**.
 
 ## 3. Nouvelle box ou box réinitialisée
 
-1. Installez le dépôt, puis Kuuma et Kuuma Sync (partie 1).
+1. Installez le dépôt, puis Kuuma et Kuuma Sync (partie 1), sans oublier les deux redémarrages de Kodi.
 2. Tapez la même clé et le même mot de passe que sur les autres box, puis **Kuuma Sync : synchroniser**.
 
 ---
