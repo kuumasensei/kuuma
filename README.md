@@ -1,6 +1,7 @@
 # Kuuma
 
-Guide en page web : https://kuumasensei.github.io/kuuma/guide.html
+Guide en page web : https://kuumasensei.github.io/kuuma/guide.html  
+Tutos (épingler, organiser, régler Kuuma) : https://kuumasensei.github.io/kuuma/tutos.html
 
 Un skin Kodi sombre et épuré, pour la télécommande comme pour l'écran tactile, et Kuuma Sync, qui garde le même suivi sur toutes vos box. Pour Kodi 20 (Nexus) et Kodi 21 (Omega).
 

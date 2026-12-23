@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuuma — tutos</title>
+<style>
+  :root { --bg: #0D0D12; --text: #FFFFFF; --accent: #E8834E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         font-size: 18px; line-height: 1.65; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 2.3em; line-height: 1.15; margin: 0 0 12px; }
+  .intro { font-size: 1.1em; margin: 0 0 56px; }
+  h2 { font-size: 1.6em; line-height: 1.25; margin: 72px 0 8px; }
+  h3 { font-size: 1.2em; margin: 40px 0 8px; }
+  p { margin: 0 0 16px; }
+  ol, ul { margin: 0 0 20px; padding-left: 1.4em; }
+  li { margin: 0 0 12px; }
+  li::marker { color: var(--accent); font-weight: 700; }
+  .adr { font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 700; word-break: break-all; }
+  .k { font-weight: 700; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid #FFFFFF33; margin: 72px 0 0; }
+  .foot { margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Tutos Kuuma</h1>
+<p class="intro">Comment épingler vos listes, organiser le menu et l'accueil, et régler Kuuma à votre goût. Pour l'installation, voir le <a href="guide.html">guide d'installation</a>.</p>
+
+<h2>Pourquoi Kuuma et Kuuma Sync</h2>
+<p><span class="k">Kuuma</span> est un skin : il change l'apparence de Kodi et sa façon de s'utiliser. Fond sombre, grandes affiches, un menu que vous remplissez avec vos propres listes, et un accueil fait de rangées que vous choisissez. Il marche à la télécommande comme au doigt sur une tablette ou un téléphone.</p>
+<p><span class="k">Kuuma Sync</span> est une petite extension à côté. Quand vous avez plusieurs box, elle leur fait partager le même suivi : ce que vous avez déjà vu, où vous vous êtes arrêté, vos favoris, et même le menu et l'accueil de Kuuma. Vous commencez un épisode dans le salon, vous le reprenez dans la chambre.</p>
+
+<h2>Ouvrir les options de Kuuma</h2>
+<p>Dans le menu, choisissez <span class="k">Options Kuuma</span>. La page a trois colonnes :</p>
+<ul>
+  <li><span class="k">Menu</span> : les entrées du menu, dans l'ordre.</li>
+  <li><span class="k">Accueil</span> : les rangées de l'accueil, de la Rangée 1 à la Rangée 10.</li>
+  <li><span class="k">Général</span> : les couleurs et les réglages de Kuuma.</li>
+</ul>
+
+<h2>Épingler une liste à l'accueil</h2>
+<ol>
+  <li>Ouvrez la liste voulue dans une extension (par exemple « Films du moment »).</li>
+  <li>Appuyez sur <span class="k">◀</span> (gauche) : un panneau s'ouvre sur le côté.</li>
+  <li>Choisissez <span class="k">Épingler à l'accueil</span>.</li>
+  <li>Choisissez la rangée où la mettre. Elle apparaît tout de suite sur l'accueil, avec le nom de la liste.</li>
+</ol>
+
+<h2>Épingler une liste au menu</h2>
+<ol>
+  <li>Ouvrez la liste voulue dans une extension.</li>
+  <li>Appuyez sur <span class="k">◀</span>, puis choisissez <span class="k">Épingler au menu</span>.</li>
+  <li>Choisissez l'emplacement du menu. L'entrée ouvre ensuite directement cette liste.</li>
+</ol>
+<p>Pour mettre dans le menu une page de Kodi (Favoris Kodi, Radio, Paramètres, Météo…) : <span class="k">Options Kuuma</span>, colonne Menu, choisissez un emplacement, puis <span class="k">Raccourci Kodi</span>. Pour vos favoris Kodi, il y a aussi le bouton <span class="k">Y mettre mes favoris Kodi</span>.</p>
+
+<h2>Les accueils de section</h2>
+<p>Chaque entrée du menu (Films, Séries, Enfants…) peut avoir son propre accueil, avec jusqu'à 5 rangées. Quand vous ouvrez l'entrée, son accueil s'affiche, avec le nom de la section en haut à gauche.</p>
+<h3>Ajouter une rangée à une section</h3>
+<ol>
+  <li>Ouvrez une liste dans une extension, appuyez sur <span class="k">◀</span>, puis <span class="k">Épingler à l'accueil</span>.</li>
+  <li>En bas de la fenêtre, choisissez <span class="k">Dans l'accueil d'une section du menu</span>.</li>
+  <li>Choisissez l'entrée du menu (par exemple Films), puis la rangée (de 1 à 5).</li>
+</ol>
+<h3>Régler les rangées d'une section</h3>
+<p><span class="k">Options Kuuma</span>, colonne Menu, choisissez l'entrée, puis <span class="k">Accueil de cette section</span>. Vous y retrouvez ses 5 rangées, à régler comme celles de l'accueil principal.</p>
+<p>Si l'option <span class="k">Raccourci « Voir tout »</span> est activée, un bouton « Tout voir » apparaît en haut de chaque accueil de section.</p>
+
+<h2>Renommer, déplacer, masquer, changer l'affichage</h2>
+<p>Dans <span class="k">Options Kuuma</span>, choisissez une entrée du menu ou une rangée de l'accueil. Une fenêtre s'ouvre :</p>
+<ul>
+  <li><span class="k">▲ Monter</span> et <span class="k">▼ Descendre</span> : changer sa place.</li>
+  <li><span class="k">Renommer</span> : taper un autre nom, celui qui s'affiche dans le menu ou au-dessus de la rangée.</li>
+  <li><span class="k">Masquer</span> ou <span class="k">Afficher</span> : la cacher sans la perdre.</li>
+  <li><span class="k">Affichage : vignettes larges</span> ou <span class="k">Affichage : affiches</span> (pour les rangées) : des images en largeur, ou des affiches en hauteur. La rangée change tout de suite derrière la fenêtre.</li>
+  <li><span class="k">Vider cet emplacement</span> : la retirer complètement.</li>
+</ul>
+
+<h2>Changer l'affichage d'une liste</h2>
+<p>Dans une liste, appuyez sur <span class="k">◀</span>, puis sur <span class="k">Affichage</span>. Chaque appui passe à l'affichage suivant :</p>
+<ul>
+  <li><span class="k">Affiches</span> : une grille d'affiches.</li>
+  <li><span class="k">Vignettes</span> : des images en largeur.</li>
+  <li><span class="k">Liste</span> : une liste de titres.</li>
+  <li><span class="k">Shift</span> : une grande image et le résumé en haut, les titres qui défilent en bas.</li>
+</ul>
+<p>Le bouton <span class="k">Accueil</span> du même panneau ramène directement à l'accueil.</p>
+
+<h2>Les options de Kuuma, en bref</h2>
+<h3>Couleurs</h3>
+<ul>
+  <li><span class="k">Couleur d'accent</span> : la couleur des petits détails (titres, barres de progression).</li>
+  <li><span class="k">Fond de l'accueil</span> et <span class="k">Fond du menu</span> : la teinte des fonds.</li>
+  <li><span class="k">Texte du menu</span> et <span class="k">Surlignage du menu</span> : la couleur des mots du menu et de l'entrée choisie.</li>
+</ul>
+<h3>Réglages</h3>
+<ul>
+  <li><span class="k">Mode tactile</span> : pour une tablette ou un téléphone, avec des boutons à toucher. Propre à chaque appareil.</li>
+  <li><span class="k">Météo à l'accueil</span> : affiche la météo en haut de l'accueil.</li>
+  <li><span class="k">Images de fond</span> : le fond change selon l'affiche choisie.</li>
+  <li><span class="k">Fond d'écran Kuuma</span> : l'image de fond de Kuuma quand aucune affiche n'est choisie.</li>
+  <li><span class="k">Écran de démarrage</span> et <span class="k">Son au démarrage</span> : l'animation et le son à l'ouverture de Kodi.</li>
+  <li><span class="k">Infos techniques en lecture</span> : la qualité de l'image et du son dans les commandes de lecture.</li>
+  <li><span class="k">Marque « déjà vu »</span> : la petite coche sur ce que vous avez déjà regardé.</li>
+  <li><span class="k">Raccourci « Voir tout »</span> : un bouton pour ouvrir une rangée en entier.</li>
+  <li><span class="k">Ligne « Retour » dans les listes</span> : ajoute une ligne pour revenir en arrière, utile avec certaines extensions.</li>
+</ul>
+<h3>En bas de la colonne</h3>
+<ul>
+  <li><span class="k">Kuuma Sync : synchroniser</span> et <span class="k">Réglages de Kuuma Sync</span> : voir le <a href="guide.html">guide d'installation</a>.</li>
+  <li><span class="k">Soutenir Kuuma</span> : le QR code pour offrir un café.</li>
+  <li><span class="k">Revenir à Estuary</span> : reprendre le skin d'origine de Kodi.</li>
+  <li><span class="k">Tout remettre à zéro</span> : effacer tous les réglages de Kuuma (menu, rangées, couleurs).</li>
+</ul>
+
+<hr>
+<p class="foot">Kuuma et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : <a href="https://ko-fi.com/kuumasensei">ko-fi.com/kuumasensei</a></p>
+
+</main>
+</body>
+</html>
