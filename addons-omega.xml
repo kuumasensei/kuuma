@@ -56,7 +56,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="script.kuuma.music" version="1.1.1" name="Kuuma Music" provider-name="Kuuma">
+<addon id="script.kuuma.music" version="1.1.2" name="Kuuma Music" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -64,7 +64,7 @@
     <provides>audio executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.music-1.1.1.zip</path>
+    <path>script.kuuma.music-1.1.2.zip</path>
     <summary lang="fr_FR">Radios, playlists et ambiances, dans un écran noir et doré très léger</summary>
     <summary lang="en_GB">Radios, playlists and moods in a very light black and gold screen</summary>
     <description lang="fr_FR">Kuuma Music : favoris, derniers titres, radios du monde, recherche et ta propre musique (USB, mémoire interne). Les radios viennent de l'annuaire libre Radio Browser. Les morceaux passent par l'extension YouTube de Kodi, à installer séparément.</description>

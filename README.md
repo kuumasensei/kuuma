@@ -34,7 +34,7 @@ Tout en minuscules, sans espace, avec la barre « / » à la fin.
 
 1. Toujours dans **Extensions** : **Installer depuis un dépôt**, puis **Dépôt Kuuma**.
 2. **Skin**, puis **Kuuma**, puis **Installer**. Acceptez de passer à Kuuma.
-3. Revenez au Dépôt Kuuma : **Extensions Musique**, puis **Kuuma Music**, puis **Installer**. Pour les morceaux YouTube, voir la partie 3.
+3. Revenez au Dépôt Kuuma : **Extensions Musique**, puis **Kuuma Music**, puis **Installer**. Pour les morceaux, il faut aussi installer YouTube et s'y connecter : voir la partie 3.
 4. Revenez au Dépôt Kuuma : **Services**, puis **Kuuma Sync**, puis **Installer**.
 
 Le dépôt donne automatiquement la bonne version selon que la box est en Kodi 20 ou en Kodi 21.
@@ -114,7 +114,7 @@ Le tout a été pensé léger, pour tourner aussi bien sur une petite Fire Stick
 - **Mes fichiers** : votre propre musique, sur une clé USB, dans la mémoire de l'appareil ou sur le réseau.
 - **Favoris** et **Derniers titres** : chacun les siens, grâce aux profils.
 
-Les radios et vos fichiers marchent tout de suite. Les morceaux et les playlists passent par l'extension YouTube, à installer à côté : c'est expliqué plus bas.
+Les radios et vos fichiers marchent tout de suite. Les morceaux et les playlists passent par l'extension YouTube, à installer à côté, avec un compte Google connecté : c'est expliqué plus bas.
 
 ### Installer Kuuma Music
 
@@ -155,19 +155,20 @@ La version 8 ne s'y installe pas. Les radios et vos fichiers marchent normalemen
 
 ### Se connecter à YouTube
 
-La connexion n'est pas obligatoire pour écouter. Elle devient utile si YouTube demande de confirmer que vous n'êtes pas un robot.
+**Ne sautez pas cette étape : elle est nécessaire pour écouter les morceaux et les playlists.** Sans connexion, la recherche marche et la lecture démarre, mais les morceaux peuvent se couper au bout d'une quinzaine de secondes, avec un bruit désagréable. Les radios et vos fichiers, eux, n'en ont pas besoin.
 
-1. Ouvrez les réglages de l'extension YouTube. Le plus court : dans Kuuma Music, bouton des réglages en haut à droite, puis **Ouvrir les réglages de YouTube**.
-2. Rubrique **General**, choisissez **Sign in**.
-3. Un code s'affiche à la télé, avec une adresse et un QR code à scanner.
-4. Sur votre téléphone, ouvrez cette adresse, tapez le code, puis choisissez votre compte Google et acceptez.
-5. La télé affiche **Signed in as**, suivi de votre nom : c'est fait.
+1. Dans Kuuma Music, ouvrez les réglages avec le bouton en haut à droite, puis choisissez **Se connecter à YouTube**.
+2. Un code s'affiche à la télé, avec une adresse et un QR code à scanner.
+3. Sur votre téléphone, ouvrez cette adresse, tapez le code, puis choisissez votre compte Google et acceptez.
+4. La télé affiche **Signed in as**, suivi de votre nom : c'est fait.
 
-**Ne tapez ce code que sur la page de Google**, et ne l'envoyez à personne. Pour vous déconnecter : même endroit, **Sign out**.
+**Ne tapez ce code que sur la page de Google**, et ne l'envoyez à personne. Pour vous déconnecter : dans les réglages de YouTube, rubrique **General**, choisissez **Sign out**.
+
+Si vous l'oubliez, Kuuma Music vous le proposera de lui-même la première fois qu'un morceau se coupe.
 
 ### Les bons réglages de YouTube
 
-Les réglages de la version 8 sont en anglais. Voici ceux à changer, et rien d'autre.
+Dans les réglages de Kuuma Music, choisissez **Ouvrir les réglages de YouTube**. Ceux de la version 8 sont en anglais. Voici ceux à changer, et rien d'autre.
 
 #### Rubrique Playback
 
@@ -182,7 +183,7 @@ Les réglages de la version 8 sont en anglais. Voici ceux à changer, et rien d'
 
 #### Rubrique Maintenance
 
-- **YouTube visitor ID** : à effacer une fois si des morceaux se coupent au bout de quelques secondes. Le reste du temps, n'y touchez pas.
+- **YouTube visitor ID** : à effacer une fois si des morceaux se coupent encore alors que vous êtes connecté. Le reste du temps, n'y touchez pas.
 
 ### Bien utiliser Kuuma Music
 
@@ -220,9 +221,9 @@ Kuuma Sync partage aussi Kuuma Music : le nom des profils, les favoris et les de
 
 ### Si ça coince
 
-- **Un morceau se coupe au bout de quelques secondes** : c'est YouTube qui refuse d'envoyer la suite. Kuuma Music relance le morceau au même endroit, puis passe au suivant après deux essais. Si cela revient souvent, effacez **YouTube visitor ID** (voir « Les bons réglages de YouTube ») et mettez YouTube à jour.
+- **Un morceau se coupe au bout de quelques secondes** : vérifiez d'abord que vous êtes bien connecté à YouTube (voir « Se connecter à YouTube »), c'est la cause la plus fréquente. Kuuma Music relance le morceau au même endroit, puis passe au suivant après deux essais. Si cela revient alors que vous êtes connecté, effacez **YouTube visitor ID** (voir « Les bons réglages de YouTube ») et mettez YouTube à jour.
 - **« La radio ne répond pas »** : elle est arrêtée ou a changé d'adresse. Essayez-en une autre.
-- **« YouTube n'a rien renvoyé »** : vérifiez la connexion internet, puis essayez de vous connecter à votre compte (voir « Se connecter à YouTube »).
+- **« YouTube n'a rien renvoyé »** : vérifiez la connexion internet, puis que vous êtes bien connecté à YouTube (voir « Se connecter à YouTube »).
 - **« Dossier introuvable »** : la clé USB est débranchée, ou elle a changé de nom.
 - **L'écran d'écoute saccade** : décochez **Halos dorés animés** dans les réglages.
 
