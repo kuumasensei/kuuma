@@ -2,7 +2,8 @@
 
 Guide en page web : https://kuumasensei.github.io/kuuma/guide.html  
 Tutos (épingler, organiser, régler Kuuma) : https://kuumasensei.github.io/kuuma/tutos.html  
-Tuto de Kuuma Music (radios, YouTube, vos fichiers) : https://kuumasensei.github.io/kuuma/musique.html
+Tuto de Kuuma Music (radios, YouTube, vos fichiers) : https://kuumasensei.github.io/kuuma/musique.html  
+Tuto de Kuuma TV (votre abonnement IPTV) : https://kuumasensei.github.io/kuuma/kuumatv.html
 
 Un skin Kodi sombre et épuré, pour la télécommande comme pour l'écran tactile, Kuuma Music, pour écouter radios, playlists et vos propres fichiers, et Kuuma Sync, qui garde le même suivi sur toutes vos box. Pour Kodi 20 (Nexus) et Kodi 21 (Omega).
 
@@ -35,7 +36,8 @@ Tout en minuscules, sans espace, avec la barre « / » à la fin.
 1. Toujours dans **Extensions** : **Installer depuis un dépôt**, puis **Dépôt Kuuma**.
 2. **Skin**, puis **Kuuma**, puis **Installer**. Acceptez de passer à Kuuma.
 3. Revenez au Dépôt Kuuma : **Extensions Musique**, puis **Kuuma Music**, puis **Installer**. Pour les morceaux, il faut aussi installer YouTube et s'y connecter : voir la partie 3.
-4. Revenez au Dépôt Kuuma : **Services**, puis **Kuuma Sync**, puis **Installer**.
+4. Si vous avez un abonnement IPTV, revenez au Dépôt Kuuma : **Extensions vidéo**, puis **Kuuma TV**, puis **Installer** : voir la partie 4.
+5. Revenez au Dépôt Kuuma : **Services**, puis **Kuuma Sync**, puis **Installer**.
 
 Le dépôt donne automatiquement la bonne version selon que la box est en Kodi 20 ou en Kodi 21.
 
@@ -231,7 +233,103 @@ Kuuma Sync partage aussi Kuuma Music : le nom des profils, les favoris et les de
 
 Les radios viennent de Radio Browser, un annuaire libre rempli par le public. Il reçoit vos recherches de radios et la radio que vous lancez, sans compte ni nom.
 
-## 4. Nouvelle box ou box réinitialisée
+## 4. Kuuma TV
+
+### Pourquoi Kuuma TV
+Allumer la télé, choisir une chaîne, zapper. Avec un abonnement IPTV, ce geste si simple se perd souvent dans des listes interminables et des réglages obscurs. Kuuma TV le remet au centre : trois onglets, vos chaînes, le programme à côté, et la télécommande qui répond.
+
+**Kuuma TV est un lecteur vide.** Il ne fournit ni chaîne, ni liste, ni abonnement : il lit celui que vous avez déjà. N'utilisez que des contenus auxquels vous avez droit.
+
+### Installer Kuuma TV
+Il faut d'abord le Dépôt Kuuma : voir le [guide d'installation](https://kuumasensei.github.io/kuuma/guide.html). Ensuite :
+
+1. Dans Kodi : **Paramètres**, puis **Extensions**, puis **Installer depuis un dépôt**, puis **Dépôt Kuuma**.
+2. **Extensions vidéo**, puis **Kuuma TV**, puis **Installer**.
+3. Avec le skin Kuuma, l'entrée **Kuuma TV** apparaît toute seule dans le menu. Avec un autre skin, Kuuma TV se trouve dans les extensions vidéo.
+
+Les mises à jour arrivent ensuite toutes seules.
+
+### Entrer votre abonnement
+Votre fournisseur vous a donné soit des identifiants (une adresse, un nom, un mot de passe), soit un lien M3U. Les deux conviennent.
+
+#### Avec votre téléphone, le plus simple
+1. Mettez le téléphone sur le même wifi que la box.
+2. Au premier lancement de Kuuma TV, choisissez **Avec mon téléphone (copier-coller)**. Un QR code s'affiche.
+3. Scannez-le avec l'appareil photo du téléphone. Une page s'ouvre.
+4. Collez le lien, ou bien les trois identifiants, puis **Envoyer à Kodi**.
+
+Kodi vérifie l'abonnement et affiche vos chaînes. La page se ferme toute seule après l'envoi, ou au bout de cinq minutes.
+
+**Si Kodi tourne sur ce même téléphone ou sur une tablette** : touchez **Ouvrir la page sur cet appareil**, collez, envoyez, puis retournez dans Kodi. L'envoi se termine à votre retour.
+
+#### Sans téléphone
+Choisissez **Des identifiants** ou **Un lien M3U** et tapez-les à la télécommande, ou **Un fichier M3U** pour lire une liste posée sur une clé USB ou dans la mémoire de l'appareil.
+
+**Ne publiez jamais vos identifiants ni votre lien M3U** : toute personne qui les a peut se servir de votre abonnement.
+
+### Regarder la télé
+En haut, trois onglets : **TV en direct**, **Films** et **Séries**. À gauche, les catégories. À droite, les chaînes et le programme de celle que vous pointez.
+
+#### Pendant une chaîne
+- **Haut** ou **Bas** : changer de chaîne.
+- **Gauche** : revenir à la chaîne d'avant.
+- **Droite** : afficher le nom de la chaîne et le programme.
+- **OK**, ou un toucher sur l'écran : ouvrir la liste des chaînes, avec les boutons favori, son et sous-titres.
+- **Retour** : quitter le direct.
+
+Si une chaîne se fige, Kuuma TV la relance toute seule.
+
+#### Le programme télé
+Il s'affiche si votre fournisseur le donne. Depuis une chaîne, allez à droite pour parcourir la suite de la journée. Un appui sur **OK** montre le résumé.
+
+### Films et séries
+- **OK** sur une affiche ouvre la fiche : résumé, acteurs, note du fournisseur.
+- Un film arrêté en route propose **Reprendre** là où vous étiez, ou **Depuis le début**.
+- Pour une série, les épisodes d'une saison s'enchaînent tout seuls.
+- **Reprendre**, en haut à gauche, rassemble ce que vous avez commencé.
+
+#### Favoris et recherche
+- **Appui long** sur une chaîne ou un titre : l'ajouter aux favoris, ou l'en retirer.
+- **Recherche** porte sur l'onglet ouvert. La première recherche de la journée est plus longue, car Kuuma TV lit tout le catalogue. Les suivantes sont immédiates.
+
+### Votre clé d'accès
+En bas à droite de l'accueil, vous voyez la date d'expiration de l'abonnement, si le fournisseur la donne. Le bouton **Recharger la clé** permet de :
+
+- **Actualiser les chaînes, films et séries** ;
+- **Entrer une nouvelle clé** après un renouvellement, vos favoris restent ;
+- **Ajouter un autre abonnement**, et passer de l'un à l'autre ;
+- **Renommer** ou **Retirer cet abonnement**.
+
+### Profils et réglages
+**Les profils** : le bouton en forme de personnage, en haut. Chacun a ses favoris et ses reprises. Vous pouvez les renommer et en ajouter.
+
+**Le code adulte** : les catégories pour adultes sont cachées d'office. Pour les voir, ouvrez les réglages, puis **Afficher les catégories adultes**. Vous choisissez un code la première fois. Elles se cachent à nouveau quand on ferme Kuuma TV. Kuuma TV les reconnaît à leur nom : vérifiez qu'aucune ne passe au travers.
+
+**L'appli VPN** : Kodi ne fait pas de VPN lui-même. Sur Android et Fire TV, ce réglage ouvre l'appli VPN déjà installée sur l'appareil.
+
+**Le format du direct** : laissez **Normal (TS)**. Essayez **HLS** seulement si des chaînes ne passent pas.
+
+### Avec plusieurs box
+[Kuuma Sync](https://kuumasensei.github.io/kuuma/guide.html) partage les profils, les favoris et les films et séries à reprendre. Il faut avoir ouvert Kuuma TV une première fois sur chaque box. Le code adulte et les dernières chaînes restent propres à chaque box.
+
+Il peut aussi partager l'abonnement : vous l'entrez une fois, les autres box le reçoivent. Dans les réglages de Kuuma Sync, activez **Partager l'abonnement IPTV** sur chaque box concernée.
+
+- Vos identifiants passent alors par votre espace privé GitHub, chiffrés avec votre mot de passe Kuuma Sync. Choisissez-le long.
+- **Retirer cet abonnement** le retire aussi des autres box. Pour l'enlever d'une seule, coupez d'abord l'option sur celle-là.
+- Beaucoup d'abonnements n'acceptent qu'un écran à la fois, même partagés entre plusieurs box.
+
+### Si ça coince
+- **« Le serveur refuse ces identifiants »** : vérifiez le nom, le mot de passe et les majuscules, puis la date de fin de l'abonnement.
+- **« Le serveur ne répond pas »** : vérifiez l'adresse et la connexion internet. Le fournisseur est peut-être en panne : réessayez plus tard.
+- **« Cette chaîne ne répond pas »** : essayez-en une autre. Si aucune ne marche, vérifiez que l'abonnement ne sert pas déjà sur un autre écran, puis essayez le format **HLS**.
+- **L'image saccade** : essayez la même chaîne en qualité plus basse, si votre fournisseur en propose une.
+- **Pas de programme avec un lien M3U** : **Recharger la clé**, puis **Lien du programme télé (XMLTV)**, si votre fournisseur vous en a donné un.
+- **La page ne s'ouvre pas sur le téléphone** : vérifiez qu'il est sur le même wifi que la box, et coupez le VPN le temps de la saisie.
+- **Code adulte oublié** : retirez tous les abonnements, puis remettez-les.
+
+Vos identifiants restent sur votre appareil, mais Kodi les note aussi dans son journal : ne partagez pas le fichier kodi.log.
+
+## 5. Nouvelle box ou box réinitialisée
 
 1. Installez le dépôt, puis Kuuma, Kuuma Music et Kuuma Sync (partie 1), sans oublier les deux redémarrages de Kodi.
 2. Tapez la même clé et le même mot de passe que sur les autres box, puis **Kuuma Sync : synchroniser**.
@@ -239,4 +337,4 @@ Les radios viennent de Radio Browser, un annuaire libre rempli par le public. Il
 
 ---
 
-Kuuma, Kuuma Music et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : [ko-fi.com/kuumasensei](https://ko-fi.com/kuumasensei)
+Kuuma, Kuuma TV, Kuuma Music et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : [ko-fi.com/kuumasensei](https://ko-fi.com/kuumasensei)
