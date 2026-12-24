@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="1.7.2" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="1.7.3" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.16.0"/>
   </requires>
@@ -30,7 +30,7 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-1.7.2-kodi20.zip</path>
+    <path>skin.kuuma-1.7.3-kodi20.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
@@ -56,7 +56,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="script.kuuma.music" version="1.1.3" name="Kuuma Music" provider-name="Kuuma">
+<addon id="script.kuuma.music" version="1.1.4" name="Kuuma Music" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -64,11 +64,30 @@
     <provides>audio executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.music-1.1.3.zip</path>
+    <path>script.kuuma.music-1.1.4.zip</path>
     <summary lang="fr_FR">Radios, playlists et ambiances, dans un écran noir et doré très léger</summary>
     <summary lang="en_GB">Radios, playlists and moods in a very light black and gold screen</summary>
     <description lang="fr_FR">Kuuma Music : favoris, derniers titres, radios du monde, recherche et ta propre musique (USB, mémoire interne). Les radios viennent de l'annuaire libre Radio Browser. Les morceaux passent par l'extension YouTube de Kodi, à installer séparément.</description>
     <description lang="en_GB">Kuuma Music: favourites, recent tracks, world radios and search. Radios come from the open Radio Browser directory. Tracks use Kodi's YouTube add-on, installed separately.</description>
+    <platform>all</platform>
+    <license>Personal use</license>
+  </extension>
+</addon>
+<addon id="script.kuuma.tv" version="1.0.0" name="Kuuma TV" provider-name="Kuuma">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>video executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <path>script.kuuma.tv-1.0.0.zip</path>
+    <summary lang="fr_FR">Lecteur IPTV noir et doré : TV en direct, films et séries de ton abonnement</summary>
+    <summary lang="en_GB">Black and gold IPTV player: live TV, films and series from your own subscription</summary>
+    <description lang="fr_FR">Kuuma TV lit l'abonnement que tu possèdes déjà : identifiants ou lien M3U. TV en direct avec programme, films, séries, favoris, reprise et code pour les catégories adultes.</description>
+    <description lang="en_GB">Kuuma TV plays the subscription you already own: login details or an M3U link. Live TV with guide, films, series, favourites, resume and a PIN for adult categories.</description>
+    <disclaimer lang="fr_FR">Kuuma TV est un lecteur vide : aucune chaîne, aucune liste et aucun abonnement ne sont fournis. N'utilisez que des contenus auxquels vous avez droit.</disclaimer>
+    <disclaimer lang="en_GB">Kuuma TV is an empty player: no channels, lists or subscriptions are provided. Only use content you are entitled to.</disclaimer>
     <platform>all</platform>
     <license>Personal use</license>
   </extension>
