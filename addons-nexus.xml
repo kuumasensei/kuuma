@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="1.7.1" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="1.7.2" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.16.0"/>
   </requires>
@@ -30,7 +30,7 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-1.7.1-kodi20.zip</path>
+    <path>skin.kuuma-1.7.2-kodi20.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
@@ -39,7 +39,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="service.kuumasync" name="Kuuma Sync" version="1.0.4" provider-name="Kuuma">
+<addon id="service.kuumasync" name="Kuuma Sync" version="1.0.5" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -48,15 +48,15 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>service.kuumasync-1.0.4.zip</path>
+    <path>service.kuumasync-1.0.5.zip</path>
     <summary lang="fr_FR">Synchronise tes box Kodi entre elles</summary>
     <summary lang="en_GB">Keeps your Kodi boxes in sync</summary>
-    <description lang="fr_FR">Garde le même suivi (déjà vu, reprise) pour Catch-up TV et vStream, les mêmes favoris Catch-up TV, les mêmes favoris Kodi et les mêmes réglages Kuuma sur toutes tes box. Les données passent par un gist GitHub privé, chiffré avec ton mot de passe.</description>
-    <description lang="en_GB">Keeps the same watched state, resume points, favourites and Kuuma settings on all your boxes, through an encrypted private GitHub gist.</description>
+    <description lang="fr_FR">Garde le même suivi (déjà vu, reprise) pour Catch-up TV et vStream, les mêmes favoris Catch-up TV, les mêmes favoris Kodi les mêmes réglages Kuuma et la même musique (Kuuma Music) sur toutes tes box. Les données passent par un gist GitHub privé, chiffré avec ton mot de passe.</description>
+    <description lang="en_GB">Keeps the same watched state, resume points, favourites, Kuuma settings and Kuuma Music lists on all your boxes, through an encrypted private GitHub gist.</description>
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="script.kuuma.music" version="1.0.1" name="Kuuma Music" provider-name="Kuuma">
+<addon id="script.kuuma.music" version="1.1.1" name="Kuuma Music" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -64,10 +64,10 @@
     <provides>audio executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.music-1.0.1.zip</path>
+    <path>script.kuuma.music-1.1.1.zip</path>
     <summary lang="fr_FR">Radios, playlists et ambiances, dans un écran noir et doré très léger</summary>
     <summary lang="en_GB">Radios, playlists and moods in a very light black and gold screen</summary>
-    <description lang="fr_FR">Kuuma Music : favoris, derniers titres, radios du monde et recherche. Les radios viennent de l'annuaire libre Radio Browser. Les morceaux passent par l'extension YouTube de Kodi, à installer séparément.</description>
+    <description lang="fr_FR">Kuuma Music : favoris, derniers titres, radios du monde, recherche et ta propre musique (USB, mémoire interne). Les radios viennent de l'annuaire libre Radio Browser. Les morceaux passent par l'extension YouTube de Kodi, à installer séparément.</description>
     <description lang="en_GB">Kuuma Music: favourites, recent tracks, world radios and search. Radios come from the open Radio Browser directory. Tracks use Kodi's YouTube add-on, installed separately.</description>
     <platform>all</platform>
     <license>Personal use</license>
