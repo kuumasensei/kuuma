@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuuma Music — tuto</title>
+<style>
+  :root { --bg: #0D0D12; --text: #FFFFFF; --accent: #E8834E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         font-size: 18px; line-height: 1.65; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 2.3em; line-height: 1.15; margin: 0 0 12px; }
+  .intro { font-size: 1.1em; margin: 0 0 56px; }
+  h2 { font-size: 1.6em; line-height: 1.25; margin: 72px 0 8px; }
+  h3 { font-size: 1.2em; margin: 40px 0 8px; }
+  p { margin: 0 0 16px; }
+  ol, ul { margin: 0 0 20px; padding-left: 1.4em; }
+  li { margin: 0 0 12px; }
+  li::marker { color: var(--accent); font-weight: 700; }
+  .adr { font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 700; word-break: break-all; }
+  .k { font-weight: 700; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid #FFFFFF33; margin: 72px 0 0; }
+  .foot { margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Kuuma Music</h1>
+<p class="intro">Radios, playlists, ambiances et votre propre musique, dans un écran noir et or. Pour Kodi 20 (Nexus) et Kodi 21 (Omega). Voir aussi le <a href="guide.html">guide d'installation</a> et les <a href="tutos.html">tutos de Kuuma</a>.</p>
+
+<h2>Pourquoi Kuuma Music</h2>
+<p>Il fut un temps où l'on mettait un disque, et où la soirée commençait. Pas d'écran à surveiller, pas de fenêtre à fermer : juste le son, et la pièce qui changeait d'humeur.</p>
+
+<p>Sur Kodi, la musique est toujours restée au fond du couloir. On y vient pour un film, on y reste pour une série, et l'on oublie que la plus belle installation sonore de la maison est souvent là, branchée à la télé, silencieuse.</p>
+
+<p><span class="k">Kuuma Music est né de cette envie toute simple : redonner le goût d'écouter du son sur Kodi.</span> Une radio au réveil, du jazz pendant qu'on cuisine, un bol tibétain pour souffler, un vieux tube des années 80 parce que c'est vendredi. On ouvre, on choisit une ambiance, et on laisse tourner.</p>
+
+<p>L'écran, lui, se fait discret : du noir, une petite pochette, et quelques halos dorés qui respirent lentement. Au bout d'un moment, il s'assombrit. La musique reste.</p>
+
+<p>Le tout a été pensé léger, pour tourner aussi bien sur une petite Fire Stick que sur une grosse box, un téléphone ou une tablette.</p>
+
+
+<h2>Ce que vous y trouvez</h2>
+<ul>
+  <li><span class="k">Radio</span> : celles de votre pays et du monde entier, classées par genre. Sans compte et sans réglage.</li>
+  <li><span class="k">Ambiances</span> : 25 univers prêts à écouter, du zen au rap, du classique au disco, sans oublier les enfants et Noël.</li>
+  <li><span class="k">Recherche</span> : un artiste, un titre ou une radio. Vos 20 dernières recherches restent à portée de main.</li>
+  <li><span class="k">Mes fichiers</span> : votre propre musique, sur une clé USB, dans la mémoire de l'appareil ou sur le réseau.</li>
+  <li><span class="k">Favoris</span> et <span class="k">Derniers titres</span> : chacun les siens, grâce aux profils.</li>
+</ul>
+
+<p>Les radios et vos fichiers marchent tout de suite. Les morceaux et les playlists passent par l'extension YouTube, à installer à côté : c'est expliqué plus bas.</p>
+
+
+<h2>1. Installer Kuuma Music</h2>
+<p>Il faut d'abord le Dépôt Kuuma : voir le <a href="guide.html">guide d'installation</a>. Ensuite :</p>
+
+<ol>
+  <li>Dans Kodi : <span class="k">Paramètres</span>, puis <span class="k">Extensions</span>, puis <span class="k">Installer depuis un dépôt</span>, puis <span class="k">Dépôt Kuuma</span>.</li>
+  <li><span class="k">Extensions Musique</span>, puis <span class="k">Kuuma Music</span>, puis <span class="k">Installer</span>.</li>
+  <li>Avec le skin Kuuma, l'entrée <span class="k">Musique</span> apparaît toute seule dans le menu. Avec un autre skin, Kuuma Music se trouve dans les extensions musique.</li>
+</ol>
+
+<p>Les mises à jour arrivent ensuite toutes seules.</p>
+
+
+<h2>2. Installer YouTube 8 (bêta 21)</h2>
+<p><span class="k">Pour Kodi 21 seulement.</span> Cette version est encore en test, mais c'est celle avec laquelle Kuuma Music a été réglé. Elle est développée par anxdpanic, qui propose un dépôt de test : on l'installe donc comme le Dépôt Kuuma, et les versions suivantes arrivent toutes seules.</p>
+
+<h3>Ajouter l'adresse</h3>
+<ol>
+  <li><span class="k">Paramètres</span>, puis <span class="k">Gestionnaire de fichiers</span>, puis <span class="k">Ajouter une source</span>.</li>
+  <li>Choisissez <span class="k">&lt;Aucun&gt;</span> et tapez exactement :<br><span class="adr">https://download.osmc.tv/dev/anxdpanic/repositories/</span></li>
+  <li>Donnez-lui le nom <span class="k">youtube</span>, puis <span class="k">OK</span>.</li>
+</ol>
+
+<h3>Installer le dépôt, puis YouTube</h3>
+<ol>
+  <li><span class="k">Paramètres</span>, puis <span class="k">Extensions</span>, puis <span class="k">Installer depuis un fichier zip</span>, puis <span class="k">youtube</span>.</li>
+  <li>Choisissez <span class="k">repository.yt.testing_official-2.0.7.zip</span>. Attention à bien prendre «&nbsp;official&nbsp;» et non «&nbsp;unofficial&nbsp;».</li>
+  <li>Attendez le message d'installation, puis choisissez <span class="k">Installer depuis un dépôt</span>, puis <span class="k">YouTube Test Repo (Official)</span>.</li>
+  <li><span class="k">Extensions Vidéos</span>, puis <span class="k">YouTube</span>, puis <span class="k">Installer</span>. Vérifiez que la version affichée commence par <span class="k">8.0.0</span>.</li>
+  <li><span class="k">Redémarrez Kodi</span> : quittez-le complètement, puis rouvrez-le.</li>
+</ol>
+
+<p>Si YouTube était déjà installé dans une version plus ancienne, ouvrez sa fiche dans vos extensions, choisissez <span class="k">Versions</span>, puis la version 8.0.0.</p>
+
+<p>Vous préférez le fichier ? Il est sur la <a href="https://github.com/anxdpanic/plugin.video.youtube/releases/tag/v8.0.0-beta21">page de la bêta 21</a>, tout en bas, dans <span class="k">Assets</span> : prenez <span class="k">plugin.video.youtube-8.0.0.beta21.zip</span>, et non «&nbsp;Source code&nbsp;».</p>
+
+<h3>Et sur Kodi 20 ?</h3>
+<p>La version 8 ne s'y installe pas. Les radios et vos fichiers marchent normalement. Pour les morceaux, il faut l'extension YouTube 7 du dépôt officiel de Kodi, qui demande une clé Google gratuite.</p>
+
+
+<h2>3. Se connecter à YouTube</h2>
+<p>La connexion n'est pas obligatoire pour écouter. Elle devient utile si YouTube demande de confirmer que vous n'êtes pas un robot.</p>
+
+<ol>
+  <li>Ouvrez les réglages de l'extension YouTube. Le plus court : dans Kuuma Music, bouton des réglages en haut à droite, puis <span class="k">Ouvrir les réglages de YouTube</span>.</li>
+  <li>Rubrique <span class="k">General</span>, choisissez <span class="k">Sign in</span>.</li>
+  <li>Un code s'affiche à la télé, avec une adresse et un QR code à scanner.</li>
+  <li>Sur votre téléphone, ouvrez cette adresse, tapez le code, puis choisissez votre compte Google et acceptez.</li>
+  <li>La télé affiche <span class="k">Signed in as</span>, suivi de votre nom : c'est fait.</li>
+</ol>
+
+<p><span class="k">Ne tapez ce code que sur la page de Google</span>, et ne l'envoyez à personne. Pour vous déconnecter : même endroit, <span class="k">Sign out</span>.</p>
+
+
+<h2>4. Les bons réglages de YouTube</h2>
+<p>Les réglages de la version 8 sont en anglais. Voici ceux à changer, et rien d'autre.</p>
+
+<h3>Rubrique Playback</h3>
+<ul>
+  <li><span class="k">Auto-play suggested videos</span> : désactivé. C'est le plus important, sinon YouTube glisse ses propres vidéos dans votre écoute.</li>
+  <li><span class="k">Show related videos when a video ends</span> : désactivé.</li>
+  <li><span class="k">Allow surround sound</span> : désactivé, pour un son stéréo plus léger.</li>
+  <li><span class="k">Audio only</span> : laissez désactivé. Kuuma Music demande déjà le son seul, et vos vidéos YouTube garderont leur image.</li>
+</ul>
+
+<h3>Rubrique Menu</h3>
+<ul>
+  <li><span class="k">Fetch descriptions for listed videos</span> : désactivé. Les listes et la recherche s'ouvrent plus vite.</li>
+</ul>
+
+<h3>Rubrique Maintenance</h3>
+<ul>
+  <li><span class="k">YouTube visitor ID</span> : à effacer une fois si des morceaux se coupent au bout de quelques secondes. Le reste du temps, n'y touchez pas.</li>
+</ul>
+
+
+<h2>5. Bien utiliser Kuuma Music</h2>
+<h3>Pendant l'écoute</h3>
+<ul>
+  <li><span class="k">Avancer ou reculer</span> : montez sur la barre de temps, puis gauche ou droite pour sauter de 10 secondes. En insistant, les sauts s'allongent. Au doigt, touchez l'endroit voulu.</li>
+  <li><span class="k">Continuer dans Kodi</span> : la musique ne s'arrête pas quand vous sortez. Dans le menu de Kuuma, vous retrouvez <span class="k">Musique en cours</span>, la pause, l'arrêt, et <span class="k">Relancer la musique</span>.</li>
+  <li><span class="k">S'endormir</span> : le bouton en forme de lune arrête la musique après le temps choisi, de 15 minutes à 2 heures.</li>
+</ul>
+
+<h3>Dans les listes</h3>
+<ul>
+  <li><span class="k">Ajouter un favori</span> : appui long sur un titre ou une radio. Pendant l'écoute, c'est le bouton cœur.</li>
+  <li><span class="k">Tout écouter</span> : les deux boutons en haut à droite lancent la liste dans l'ordre ou au hasard.</li>
+  <li><span class="k">Lire un titre trop long</span> : pointez dessus, le texte défile.</li>
+</ul>
+
+<h3>Votre propre musique</h3>
+<ol>
+  <li>Ouvrez <span class="k">Mes fichiers</span>, puis <span class="k">Ajouter un dossier</span>.</li>
+  <li>Choisissez la clé USB, la mémoire interne ou un dossier du réseau, puis validez et donnez-lui un nom.</li>
+  <li>Ouvrez le dossier, ou lancez-le en entier avec le bouton de lecture : les sous-dossiers sont compris.</li>
+</ol>
+
+<h3>Les profils</h3>
+<p>Le bouton en forme de personnage permet de changer de profil, de le renommer ou d'en ajouter un. Favoris, derniers titres et recherches sont propres à chacun.</p>
+
+<h3>Les réglages</h3>
+<ul>
+  <li><span class="k">Affichage</span> : vignettes ou liste.</li>
+  <li><span class="k">Halos dorés animés</span> : à décocher si l'écran d'écoute manque de fluidité.</li>
+  <li><span class="k">Assombrir l'écran</span> : jamais, ou après 1, 3 ou 10 minutes.</li>
+</ul>
+
+
+<h2>6. Avec plusieurs box</h2>
+<p>Kuuma Sync partage aussi Kuuma Music : le nom des profils, les favoris et les derniers titres. Il faut avoir ouvert Kuuma Music une première fois sur chaque box. Vos fichiers personnels, vos recherches et les réglages d'écran restent sur leur appareil.</p>
+
+
+<h2>Si ça coince</h2>
+<ul>
+  <li><span class="k">Un morceau se coupe au bout de quelques secondes</span> : c'est YouTube qui refuse d'envoyer la suite. Kuuma Music relance le morceau au même endroit, puis passe au suivant après deux essais. Si cela revient souvent, effacez <span class="k">YouTube visitor ID</span> (partie 4) et mettez YouTube à jour.</li>
+  <li><span class="k">«&nbsp;La radio ne répond pas&nbsp;»</span> : elle est arrêtée ou a changé d'adresse. Essayez-en une autre.</li>
+  <li><span class="k">«&nbsp;YouTube n'a rien renvoyé&nbsp;»</span> : vérifiez la connexion internet, puis essayez de vous connecter à votre compte (partie 3).</li>
+  <li><span class="k">«&nbsp;Dossier introuvable&nbsp;»</span> : la clé USB est débranchée, ou elle a changé de nom.</li>
+  <li><span class="k">L'écran d'écoute saccade</span> : décochez <span class="k">Halos dorés animés</span> dans les réglages.</li>
+</ul>
+
+<p>Les radios viennent de Radio Browser, un annuaire libre rempli par le public. Il reçoit vos recherches de radios et la radio que vous lancez, sans compte ni nom.</p>
+
+<hr>
+<p class="foot">Kuuma, Kuuma Music et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : <a href="https://ko-fi.com/kuumasensei">ko-fi.com/kuumasensei</a></p>
+
+</main>
+</body>
+</html>
