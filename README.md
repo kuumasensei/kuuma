@@ -143,7 +143,8 @@ Les mises à jour arrivent ensuite toutes seules.
 2. Choisissez **repository.yt.testing_official-2.0.7.zip**. Attention à bien prendre « official » et non « unofficial ».
 3. Attendez le message d'installation, puis choisissez **Installer depuis un dépôt**, puis **YouTube Test Repo (Official)**.
 4. **Extensions Vidéos**, puis **YouTube**, puis **Installer**. Vérifiez que la version affichée commence par **8.0.0**.
-5. **Redémarrez Kodi** : quittez-le complètement, puis rouvrez-le.
+5. Vérifiez que **InputStream Adaptive** est installé et activé : **Paramètres**, puis **Extensions**, puis **Mes extensions**, puis **Flux d'entrée du lecteur VideoPlayer**. YouTube ne peut rien lire sans lui. S'il n'y est pas, il se trouve au même endroit dans **Installer depuis un dépôt**, puis le dépôt officiel de Kodi.
+6. **Redémarrez Kodi** : quittez-le complètement, puis rouvrez-le.
 
 Si YouTube était déjà installé dans une version plus ancienne, ouvrez sa fiche dans vos extensions, choisissez **Versions**, puis la version 8.0.0.
 
@@ -221,6 +222,7 @@ Kuuma Sync partage aussi Kuuma Music : le nom des profils, les favoris et les de
 
 ### Si ça coince
 
+- **« Échec de lecture » dès le lancement d'un morceau** : il manque sans doute InputStream Adaptive sur cet appareil. Relancez un morceau depuis Kuuma Music, qui vous propose de l'ajouter.
 - **Un morceau se coupe au bout de quelques secondes** : vérifiez d'abord que vous êtes bien connecté à YouTube (voir « Se connecter à YouTube »), c'est la cause la plus fréquente. Kuuma Music relance le morceau au même endroit, puis passe au suivant après deux essais. Si cela revient alors que vous êtes connecté, effacez **YouTube visitor ID** (voir « Les bons réglages de YouTube ») et mettez YouTube à jour.
 - **« La radio ne répond pas »** : elle est arrêtée ou a changé d'adresse. Essayez-en une autre.
 - **« YouTube n'a rien renvoyé »** : vérifiez la connexion internet, puis que vous êtes bien connecté à YouTube (voir « Se connecter à YouTube »).
