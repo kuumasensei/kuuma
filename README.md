@@ -3,13 +3,15 @@
 Guide en page web : https://kuumasensei.github.io/kuuma/guide.html  
 Tutos (épingler, organiser, régler Kuuma) : https://kuumasensei.github.io/kuuma/tutos.html  
 Tuto de Kuuma Music (radios, YouTube, vos fichiers) : https://kuumasensei.github.io/kuuma/musique.html  
-Tuto de Kuuma TV (votre abonnement IPTV) : https://kuumasensei.github.io/kuuma/kuumatv.html
+Tuto de Kuuma TV (votre abonnement IPTV) : https://kuumasensei.github.io/kuuma/kuumatv.html  
+Tuto de Kuuma Search (un titre, cherché partout) : https://kuumasensei.github.io/kuuma/kuumasearch.html  
+Tuto de Kuuma ST (sous-titres français) : https://kuumasensei.github.io/kuuma/kuumast.html
 
 Un skin Kodi sombre et épuré, pour la télécommande comme pour l'écran tactile, Kuuma Music, pour écouter radios, playlists et vos propres fichiers, et Kuuma Sync, qui garde le même suivi sur toutes vos box. Pour Kodi 20 (Nexus) et Kodi 21 (Omega).
 
 ## 1. Installer le dépôt Kuuma
 
-À faire une seule fois sur chaque box. Ensuite, Kuuma, Kuuma Music et Kuuma Sync se mettent à jour tout seuls.
+À faire une seule fois sur chaque box. Ensuite, Kuuma et ses extensions se mettent à jour tout seuls.
 
 ### Autoriser les sources inconnues
 
@@ -31,13 +33,15 @@ Tout en minuscules, sans espace, avec la barre « / » à la fin.
 3. Attendez le message « Dépôt Kuuma installé ».
 4. **Redémarrez Kodi** : quittez-le complètement, puis rouvrez-le.
 
-### Installer Kuuma, Kuuma Music et Kuuma Sync
+### Installer Kuuma et ses extensions
 
 1. Toujours dans **Extensions** : **Installer depuis un dépôt**, puis **Dépôt Kuuma**.
-2. **Skin**, puis **Kuuma**, puis **Installer**. Acceptez de passer à Kuuma.
+2. **Apparence**, puis **Habillage**, puis **Kuuma**, puis **Installer**. Acceptez de passer à Kuuma.
 3. Revenez au Dépôt Kuuma : **Extensions Musique**, puis **Kuuma Music**, puis **Installer**. Pour les morceaux, il faut aussi installer YouTube et s'y connecter : voir la partie 3.
 4. Si vous avez un abonnement IPTV, revenez au Dépôt Kuuma : **Extensions vidéo**, puis **Kuuma TV**, puis **Installer** : voir la partie 4.
-5. Revenez au Dépôt Kuuma : **Services**, puis **Kuuma Sync**, puis **Installer**.
+5. Pour chercher un titre dans vos replays, YouTube et Kuuma TV, revenez au Dépôt Kuuma : **Extensions Vidéos**, puis **Kuuma Search**, puis **Installer**. Voir la partie 5.
+6. Pour des sous-titres français sur les vidéos en VO, revenez au Dépôt Kuuma : **Sous-titres**, puis **Kuuma ST**, puis **Installer**. Voir la partie 6.
+7. Revenez au Dépôt Kuuma : **Services**, puis **Kuuma Sync**, puis **Installer**.
 
 Le dépôt donne automatiquement la bonne version selon que la box est en Kodi 20 ou en Kodi 21.
 
@@ -124,7 +128,7 @@ Il faut d'abord le Dépôt Kuuma : voir le [guide d'installation](#1-installer-l
 
 1. Dans Kodi : **Paramètres**, puis **Extensions**, puis **Installer depuis un dépôt**, puis **Dépôt Kuuma**.
 2. **Extensions Musique**, puis **Kuuma Music**, puis **Installer**.
-3. Avec le skin Kuuma, l'entrée **Musique** apparaît toute seule dans le menu. Avec un autre skin, Kuuma Music se trouve dans les extensions musique.
+3. Avec le skin Kuuma, l'entrée **Kuuma Music** apparaît toute seule dans le menu. Avec un autre skin, Kuuma Music se trouve dans les extensions musique.
 
 Les mises à jour arrivent ensuite toutes seules.
 
@@ -250,17 +254,23 @@ Il faut d'abord le Dépôt Kuuma : voir le [guide d'installation](https://kuumas
 Les mises à jour arrivent ensuite toutes seules.
 
 ### Entrer votre abonnement
-Votre fournisseur vous a donné soit des identifiants (une adresse, un nom, un mot de passe), soit un lien M3U. Les deux conviennent.
+Votre fournisseur vous a donné soit des identifiants (une adresse, un nom, un mot de passe), soit un lien M3U, soit l'adresse d'un portail avec une adresse MAC. Les trois conviennent.
 
 #### Avec votre téléphone, le plus simple
 1. Mettez le téléphone sur le même wifi que la box.
 2. Au premier lancement de Kuuma TV, choisissez **Avec mon téléphone (copier-coller)**. Un QR code s'affiche.
 3. Scannez-le avec l'appareil photo du téléphone. Une page s'ouvre.
-4. Collez le lien, ou bien les trois identifiants, puis **Envoyer à Kodi**.
+4. Collez le lien, ou bien l'adresse avec les identifiants ou l'adresse MAC, puis **Envoyer à Kodi**.
 
 Kodi vérifie l'abonnement et affiche vos chaînes. La page se ferme toute seule après l'envoi, ou au bout de cinq minutes.
 
 **Si Kodi tourne sur ce même téléphone ou sur une tablette** : touchez **Ouvrir la page sur cet appareil**, collez, envoyez, puis retournez dans Kodi. L'envoi se termine à votre retour.
+
+#### Avec une adresse MAC
+
+Remplissez **Adresse du serveur ou du portail** et **Adresse MAC**, et laissez le nom et le mot de passe vides, sauf si votre fournisseur vous les a donnés aussi. À la télécommande, choisissez **Un portail et une adresse MAC**.
+
+L'adresse MAC est celle que votre fournisseur a enregistrée pour vous. Elle ressemble à 00:1A:79:12:34:56.
 
 #### Sans téléphone
 Choisissez **Des identifiants** ou **Un lien M3U** et tapez-les à la télécommande, ou **Un fichier M3U** pour lire une liste posée sur une clé USB ou dans la mémoire de l'appareil.
@@ -297,7 +307,7 @@ En bas à droite de l'accueil, vous voyez la date d'expiration de l'abonnement, 
 
 - **Actualiser les chaînes, films et séries** ;
 - **Entrer une nouvelle clé** après un renouvellement, vos favoris restent ;
-- **Ajouter un autre abonnement**, et passer de l'un à l'autre ;
+- **Ajouter un autre abonnement**. À partir de deux, un bouton **Changer d'abonnement** apparaît à côté ;
 - **Renommer** ou **Retirer cet abonnement**.
 
 ### Profils et réglages
@@ -312,7 +322,7 @@ En bas à droite de l'accueil, vous voyez la date d'expiration de l'abonnement, 
 ### Avec plusieurs box
 [Kuuma Sync](https://kuumasensei.github.io/kuuma/guide.html) partage les profils, les favoris et les films et séries à reprendre. Il faut avoir ouvert Kuuma TV une première fois sur chaque box. Le code adulte et les dernières chaînes restent propres à chaque box.
 
-Il peut aussi partager l'abonnement : vous l'entrez une fois, les autres box le reçoivent. Dans les réglages de Kuuma Sync, activez **Partager l'abonnement IPTV** sur chaque box concernée.
+Il peut aussi partager l'abonnement : vous l'entrez une fois, les autres box le reçoivent. Kuuma TV vous le propose une fois sur chaque box. Sinon, activez **Partager l'abonnement IPTV** dans les réglages de Kuuma Sync, sur chaque box concernée : celle qui envoie et celles qui reçoivent.
 
 - Vos identifiants passent alors par votre espace privé GitHub, chiffrés avec votre mot de passe Kuuma Sync. Choisissez-le long.
 - **Retirer cet abonnement** le retire aussi des autres box. Pour l'enlever d'une seule, coupez d'abord l'option sur celle-là.
@@ -329,12 +339,151 @@ Il peut aussi partager l'abonnement : vous l'entrez une fois, les autres box le 
 
 Vos identifiants restent sur votre appareil, mais Kodi les note aussi dans son journal : ne partagez pas le fichier kodi.log.
 
-## 5. Nouvelle box ou box réinitialisée
+## 5. Kuuma Search
+
+Un film vous revient en tête, et il faut ouvrir une extension, taper le titre, puis recommencer dans la suivante. Avec Kuuma Search, vous tapez le titre une seule fois, puis vous choisissez où chercher.
+
+**Kuuma Search ne contient et n'héberge aucune vidéo.** Il ouvre la recherche des extensions que vous avez choisies, avec le titre déjà rempli.
+
+### Installer Kuuma Search
+
+Il faut d'abord le Dépôt Kuuma : voir le [guide d'installation](https://kuumasensei.github.io/kuuma/guide.html). Ensuite :
+
+1. Dans Kodi : **Paramètres**, puis **Extensions**, puis **Installer depuis un dépôt**, puis **Dépôt Kuuma**.
+2. **Extensions Vidéos**, puis **Kuuma Search**, puis **Installer**.
+3. Avec le skin Kuuma, l'entrée **Recherche TV** apparaît toute seule dans le menu. Avec un autre skin, Kuuma Search se trouve dans les extensions vidéo.
+
+### Chercher un titre
+
+1. Dans le menu, ouvrez **Recherche TV**, puis **Nouvelle recherche**.
+2. Tapez un titre, un acteur ou une émission.
+3. Choisissez où chercher. La recherche s'ouvre directement au bon endroit.
+
+Pour essayer ailleurs avec le même titre, appuyez sur **Retour**.
+
+Vos 15 dernières recherches restent dans la liste. Un appui long permet d'en retirer une.
+
+### Où il peut chercher
+
+Seules les extensions installées apparaissent.
+
+- **France TV, Arte, TF1+, M6+ et RMC** : par l'extension **Catch-up TV & More**, à installer à côté. TF1+, M6+ et RMC peuvent demander un compte, à renseigner dans les réglages de Catch-up TV & More.
+- **YouTube** : par l'extension YouTube de Kodi. Selon sa version, elle peut demander une clé ou une connexion.
+- **Kuuma TV** : dans les films, les séries ou les chaînes de votre abonnement. Il faut Kuuma TV 1.4.1 ou plus. Avec des identifiants, la première recherche de la journée est plus longue, car Kuuma TV lit tout le catalogue.
+
+### Si ça coince
+
+- **Une chaîne n'apparaît pas** : mettez Catch-up TV & More à jour. Sa page de recherche a pu changer.
+- **Une chaîne ne renvoie rien** : essayez un titre plus court, puis la même recherche directement dans Catch-up TV & More.
+- **« Aucune extension compatible n'est installée »** : installez Catch-up TV & More, YouTube ou Kuuma TV.
+
+### Dans le menu de Kuuma
+
+Dès qu'elles sont installées, les entrées **Recherche TV** (Kuuma Search), **Kuuma TV** et **Kuuma Music** apparaissent toutes seules dans le menu, après vos propres entrées. Pour les déplacer : **Options Kuuma**, colonne Menu, choisissez l'entrée marquée « fixe », puis **▲ Monter** ou **▼ Descendre**. On ne peut pas les renommer, les masquer ni les vider. S'il ne reste plus d'emplacement libre parmi les 20, celles qui n'ont pas de place restent en bas du menu.
+
+## 6. Kuuma ST
+
+Une série qui n'existe qu'en VO, un film sans version française : Kuuma ST cherche des sous-titres français pour la vidéo que vous regardez. S'il n'en trouve pas, il en prend dans une autre langue et les traduit pendant que vous regardez.
+
+Il marche avec Kuuma TV et avec les vidéos des autres extensions, sauf YouTube et la télé en direct.
+
+### Installer Kuuma ST
+
+Il faut d'abord le Dépôt Kuuma : voir le [guide d'installation](https://kuumasensei.github.io/kuuma/guide.html). Ensuite :
+
+1. Dans Kodi : **Paramètres**, puis **Extensions**, puis **Installer depuis un dépôt**, puis **Dépôt Kuuma**.
+2. **Sous-titres**, puis **Kuuma ST**, puis **Installer**.
+
+Kuuma ST se trouve ensuite dans **Programmes**.
+
+### Créer vos clés gratuites
+
+Kuuma ST utilise vos propres comptes. Il en faut deux : OpenSubtitles pour trouver les sous-titres, Gemini pour les traduire. Faites-le sur votre téléphone ou un ordinateur, c'est plus simple.
+
+#### OpenSubtitles
+
+1. Créez un compte gratuit sur `opensubtitles.com`.
+2. Dans votre profil, ouvrez la partie **API consumers**. Ce n'est pas la même chose que « API token ».
+3. Créez un consumer, avec un nom sans espace, par exemple **KuumaST**. Laissez les autres cases comme elles sont, puis enregistrez.
+4. Copiez la clé API affichée. Gardez aussi votre **nom d'utilisateur** (pas l'adresse mail) et votre mot de passe.
+
+#### Gemini
+
+1. Ouvrez `aistudio.google.com/apikey` et connectez-vous avec un compte Google.
+2. Choisissez **Créer une clé API**, puis copiez-la.
+3. Si on vous propose d'activer la facturation, refusez : l'offre gratuite suffit pour commencer.
+
+#### Facultatif
+
+**SubDL** et **SubSource** donnent d'autres sous-titres, avec une clé gratuite sur chaque site. **DeepL** peut traduire à la place de Gemini.
+
+**N'envoyez jamais vos clés à quelqu'un**, et ne les montrez pas sur une capture d'écran.
+
+### Entrer vos clés dans Kodi
+
+1. Mettez le téléphone sur le même wifi que la box.
+2. Ouvrez **Kuuma ST**, puis **Entrer mes clés avec mon téléphone**. Un QR code s'affiche.
+3. Scannez-le, collez vos clés, puis **Envoyer à Kodi**. Un champ laissé vide ne change rien.
+4. La vérification se lance toute seule. Vous devez voir **OpenSubtitles : OK** et **Gemini : OK**.
+
+Pour vérifier plus tard : **Kuuma ST**, puis **Vérifier mes clés**. Chaque vérification compte pour un téléchargement dans votre limite du jour.
+
+### Regarder une vidéo en VO
+
+Lancez la vidéo, c'est tout. Si elle est indiquée en VO, Kuuma ST cherche tout seul au bout de quelques secondes, et vous prévient :
+
+- **« Sous-titres français affichés »** : c'est prêt.
+- **« Traduction en cours… »** : les premières répliques arrivent, la suite se traduit pendant que vous regardez.
+
+Les sous-titres sont gardés sur l'appareil : si vous reprenez la même vidéo, ils reviennent sans nouvelle recherche.
+
+#### Si rien ne se lance
+
+Beaucoup de vidéos n'indiquent pas leur langue. Lancez alors la recherche vous-même : pendant la vidéo, ouvrez le menu des sous-titres de Kodi, puis **Télécharger des sous-titres**, et choisissez **Kuuma ST**.
+
+Vous pouvez aussi activer **Chercher aussi quand la langue n'est pas indiquée** dans les réglages. Des vidéos déjà en français pourront alors recevoir des sous-titres.
+
+#### Recaler ou changer
+
+Quand Kuuma ST affiche ses sous-titres, la première ligne de cette liste s'appelle **Kuuma**. Elle ouvre son menu :
+
+- **Recaler** : le texte arrive trop tôt, touche droite. Trop tard, touche gauche.
+- **Ça se décale de plus en plus** : quand l'écart grandit pendant la vidéo.
+- **Mauvais sous-titre : essayer le suivant**.
+- **Corriger le titre** : quand la vidéo porte un nom bizarre. Tapez le titre, puis l'année ou l'épisode, par exemple S01E02.
+
+### Les réglages
+
+- **Chercher tout seul quand la vidéo est en VO** : à couper si vous préférez lancer la recherche vous-même.
+- **Traduire quand il n'y a pas de version française**.
+- **Traducteur préféré** : Gemini ou DeepL.
+- **Vider la mémoire des sous-titres** et **Effacer mes clés**.
+
+### Bon à savoir
+
+- Chaque service a une limite gratuite par jour.
+- La traduction est automatique : elle peut se tromper.
+- Les animés japonais marchent moins bien pour l'instant.
+- Vos clés restent sur l'appareil : Kuuma Sync ne les partage pas, il faut les entrer sur chaque box.
+- Pour traduire, le texte des répliques est envoyé à Gemini ou à DeepL.
+
+### Si ça coince
+
+- **« Ajoute d'abord une clé gratuite dans les réglages »** : aucune clé n'est enregistrée sur cette box.
+- **« OpenSubtitles refuse la connexion »** : mettez le nom d'utilisateur, pas l'adresse mail, et vérifiez le mot de passe.
+- **« Gemini refuse la clé »** : recopiez-la avec le bouton de copie du site, ou créez-en une nouvelle.
+- **« Pas de version française »** : il manque une clé Gemini pour traduire.
+- **« Nouvel essai dans 20 s »** : le service est surchargé. Laissez faire, Kuuma ST réessaie tout seul.
+- **« Rien trouvé »** : utilisez **Corriger le titre**. Certaines vidéos n'ont aucun sous-titre en ligne.
+
+## 7. Nouvelle box ou box réinitialisée
 
 1. Installez le dépôt, puis Kuuma, Kuuma Music et Kuuma Sync (partie 1), sans oublier les deux redémarrages de Kodi.
 2. Tapez la même clé et le même mot de passe que sur les autres box, puis **Kuuma Sync : synchroniser**.
 3. Ouvrez Kuuma Music une fois : vos favoris et vos derniers titres arrivent à la synchronisation suivante.
+4. Ouvrez Kuuma TV une fois, et répondez **Oui** si elle propose de recevoir les abonnements de vos autres box.
+5. Entrez vos clés dans Kuuma ST : elles ne passent pas par Kuuma Sync.
 
 ---
 
-Kuuma, Kuuma TV, Kuuma Music et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : [ko-fi.com/kuumasensei](https://ko-fi.com/kuumasensei)
+Kuuma, Kuuma TV, Kuuma Music, Kuuma Search, Kuuma ST et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : [ko-fi.com/kuumasensei](https://ko-fi.com/kuumasensei)

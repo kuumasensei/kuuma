@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="1.7.7" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="1.8.0" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.17.0"/>
   </requires>
@@ -30,7 +30,7 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-1.7.7-kodi21.zip</path>
+    <path>skin.kuuma-1.8.0-kodi21.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
@@ -39,7 +39,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="service.kuumasync" name="Kuuma Sync" version="1.1.0" provider-name="Kuuma">
+<addon id="service.kuumasync" name="Kuuma Sync" version="1.1.1" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -48,7 +48,7 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>service.kuumasync-1.1.0.zip</path>
+    <path>service.kuumasync-1.1.1.zip</path>
     <summary lang="fr_FR">Synchronise tes box Kodi entre elles</summary>
     <summary lang="en_GB">Keeps your Kodi boxes in sync</summary>
     <description lang="fr_FR">Garde le même suivi (déjà vu, reprise) pour Catch-up TV et vStream, les mêmes favoris Catch-up TV, les mêmes favoris Kodi les mêmes réglages Kuuma et la même musique (Kuuma Music) sur toutes tes box. Les données passent par un gist GitHub privé, chiffré avec ton mot de passe.</description>
@@ -73,7 +73,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="script.kuuma.tv" version="1.2.1" name="Kuuma TV" provider-name="Kuuma">
+<addon id="script.kuuma.tv" version="1.4.1" name="Kuuma TV" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -81,13 +81,53 @@
     <provides>video executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.tv-1.2.1.zip</path>
+    <path>script.kuuma.tv-1.4.1.zip</path>
     <summary lang="fr_FR">Lecteur IPTV noir et doré : TV en direct, films et séries de ton abonnement</summary>
     <summary lang="en_GB">Black and gold IPTV player: live TV, films and series from your own subscription</summary>
-    <description lang="fr_FR">Kuuma TV lit l'abonnement que tu possèdes déjà : identifiants ou lien M3U. TV en direct avec programme, films, séries, favoris, reprise et code pour les catégories adultes.</description>
-    <description lang="en_GB">Kuuma TV plays the subscription you already own: login details or an M3U link. Live TV with guide, films, series, favourites, resume and a PIN for adult categories.</description>
+    <description lang="fr_FR">Kuuma TV lit l'abonnement que tu possèdes déjà : identifiants, lien M3U, ou portail avec adresse MAC. TV en direct avec programme, films, séries, favoris, reprise et code pour les catégories adultes.</description>
+    <description lang="en_GB">Kuuma TV plays the subscription you already own: login details, an M3U link, or a portal with a MAC address. Live TV with guide, films, series, favourites, resume and a PIN for adult categories.</description>
     <disclaimer lang="fr_FR">Kuuma TV est un lecteur vide : aucune chaîne, aucune liste et aucun abonnement ne sont fournis. N'utilisez que des contenus auxquels vous avez droit.</disclaimer>
     <disclaimer lang="en_GB">Kuuma TV is an empty player: no channels, lists or subscriptions are provided. Only use content you are entitled to.</disclaimer>
+    <platform>all</platform>
+    <license>Personal use</license>
+  </extension>
+</addon>
+<addon id="plugin.video.kuuma.search" version="1.0.1" name="Kuuma Search" provider-name="Kuuma">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <path>plugin.video.kuuma.search-1.0.1.zip</path>
+    <summary lang="fr_FR">Tape un titre une seule fois et ouvre la recherche dans l'extension de ton choix</summary>
+    <summary lang="en_GB">Type a title once and open the search in the add-on you choose</summary>
+    <description lang="fr_FR">Kuuma Search ouvre la recherche de France TV, Arte, TF1+, M6+ et RMC (par Catch-up TV &amp; More), de YouTube et de Kuuma TV, avec le titre déjà rempli. Seules les extensions installées apparaissent.</description>
+    <description lang="en_GB">Kuuma Search opens the search of France TV, Arte, TF1+, M6+ and RMC (through Catch-up TV &amp; More), YouTube and Kuuma TV with the title already filled in. Only installed add-ons are shown.</description>
+    <disclaimer lang="fr_FR">Kuuma Search ne contient et n'héberge aucune vidéo. Il ouvre des extensions indépendantes, sans lien avec leurs auteurs ni avec les chaînes. Un compte gratuit peut être demandé par certaines chaînes.</disclaimer>
+    <disclaimer lang="en_GB">Kuuma Search contains and hosts no video. It opens independent add-ons and is not affiliated with their authors or with the channels. Some channels may require a free account.</disclaimer>
+    <platform>all</platform>
+    <license>Personal use</license>
+  </extension>
+</addon>
+<addon id="service.subtitles.kuuma" version="1.0.5" name="Kuuma ST" provider-name="Kuuma">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.subtitle.module" library="subs.py"/>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <path>service.subtitles.kuuma-1.0.5.zip</path>
+    <summary lang="fr_FR">Des sous-titres français pour les vidéos en VO, trouvés ou traduits</summary>
+    <summary lang="en_GB">French subtitles for foreign-language videos, found or translated</summary>
+    <description lang="fr_FR">Kuuma ST cherche un sous-titre français pour la vidéo en cours, quelle que soit l'extension. S'il n'y en a pas, il en prend un dans une autre langue et le traduit pendant que tu regardes. Il faut un compte gratuit OpenSubtitles, SubDL ou SubSource, et une clé Gemini ou DeepL pour la traduction.</description>
+    <description lang="en_GB">Finds French subtitles for the current video, whatever add-on it comes from. When there are none, it takes another language and translates it while you watch. Needs your own free OpenSubtitles, SubDL or SubSource account, and a Gemini or DeepL key for translation.</description>
+    <disclaimer lang="fr_FR">Les sous-titres viennent de services extérieurs. Pour traduire, le texte des répliques est envoyé à Gemini ou à DeepL.</disclaimer>
+    <disclaimer lang="en_GB">Subtitles come from third-party services. For translation, the dialogue text is sent to Gemini or DeepL.</disclaimer>
     <platform>all</platform>
     <license>Personal use</license>
   </extension>
