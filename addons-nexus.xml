@@ -132,7 +132,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="script.kuuma.depannage" version="1.0.1" name="Kuuma Dépannage" provider-name="Kuuma">
+<addon id="script.kuuma.depannage" version="1.0.2" name="Kuuma Dépannage" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -140,7 +140,7 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.depannage-1.0.1.zip</path>
+    <path>script.kuuma.depannage-1.0.2.zip</path>
     <summary lang="fr_FR">Vérifie ta box, fait le ménage et prépare un rapport pour le Discord Kuuma</summary>
     <summary lang="en_GB">Checks your box, cleans it up and prepares a report for the Kuuma Discord</summary>
     <description lang="fr_FR">Kuuma Dépannage vide le cache, les packages et les miniatures, vérifie la date et l'heure, l'accès au Dépôt Kuuma, les versions installées et la place libre, et dit quoi faire quand quelque chose cloche. Il crée aussi un rapport à partager sur le Discord, avec les identifiants, clés et mots de passe effacés.</description>
