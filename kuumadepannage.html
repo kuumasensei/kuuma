@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuuma Dépannage — tuto</title>
+<style>
+  :root { --bg: #0D0D12; --text: #FFFFFF; --accent: #E8834E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         font-size: 18px; line-height: 1.65; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 2.3em; line-height: 1.15; margin: 0 0 12px; }
+  .intro { font-size: 1.1em; margin: 0 0 56px; }
+  h2 { font-size: 1.6em; line-height: 1.25; margin: 72px 0 8px; }
+  h3 { font-size: 1.2em; margin: 40px 0 8px; }
+  p { margin: 0 0 16px; }
+  ol, ul { margin: 0 0 20px; padding-left: 1.4em; }
+  li { margin: 0 0 12px; }
+  li::marker { color: var(--accent); font-weight: 700; }
+  .adr { font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 700; word-break: break-all; }
+  .k { font-weight: 700; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid #FFFFFF33; margin: 72px 0 0; }
+  .foot { margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Kuuma Dépannage</h1>
+<p class="intro">Le ménage de la box, une vérification complète et un rapport à partager sur le Discord, en quelques appuis. Pour Kodi 20 (Nexus) et Kodi 21 (Omega). Voir aussi le <a href="guide.html">guide d'installation</a> et les <a href="tutos.html">tutos de Kuuma</a>.</p>
+
+
+<h2>Pourquoi Kuuma Dépannage</h2>
+<p>Une box qui rame, un dépôt qui ne répond plus, une extension qui refuse de se mettre à jour : la cause est souvent toute bête, mais difficile à trouver. Kuuma Dépannage regarde la box à votre place, dit en clair ce qui cloche et comment le régler, et prépare un rapport propre si vous avez besoin d'aide.</p>
+
+
+<h2>1. Installer Kuuma Dépannage</h2>
+<p>Il faut d'abord le Dépôt Kuuma : voir le <a href="guide.html">guide d'installation</a>. Ensuite :</p>
+<ol>
+  <li>Dans Kodi : <span class="k">Paramètres</span>, puis <span class="k">Extensions</span>, puis <span class="k">Installer depuis un dépôt</span>, puis <span class="k">Dépôt Kuuma</span>.</li>
+  <li><span class="k">Extensions de programmes</span>, puis <span class="k">Kuuma Dépannage</span>, puis <span class="k">Installer</span>.</li>
+  <li>Avec le skin Kuuma, il se trouve dans <span class="k">Options Kuuma</span>, colonne Général. Avec un autre skin, dans <span class="k">Programmes</span>.</li>
+</ol>
+
+
+<h2>2. Vérifier ma box</h2>
+<p>Choisissez <span class="k">Vérifier ma box</span>. En quelques secondes, Kuuma Dépannage contrôle :</p>
+<ul>
+  <li><span class="k">La date et l'heure</span> : si elles sont fausses, Kodi refuse les sites sécurisés et les dépôts. C'est la cause la plus fréquente d'un dépôt « impossible à lire ».</li>
+  <li><span class="k">L'accès au Dépôt Kuuma</span> et sa présence sur la box.</li>
+  <li><span class="k">Les versions</span> de Kuuma et de ses extensions, et les mises à jour en attente.</li>
+  <li><span class="k">Kuuma Sync</span> : s'il signale un souci.</li>
+  <li><span class="k">Le contrôle à distance</span> : s'il est actif, pour piloter Kodi depuis votre téléphone avec l'appli Kore. L'adresse et le port à taper dans Kore sont affichés.</li>
+  <li><span class="k">La place libre</span>, et le poids des miniatures et des packages.</li>
+</ul>
+<p>Chaque point est marqué <span class="k">OK</span>, <span class="k">Info</span> ou <span class="k">À régler</span>, avec ce qu'il faut faire en une phrase.</p>
+
+
+<h2>3. Faire le ménage</h2>
+<ul>
+  <li><span class="k">Vider le cache</span> : les fichiers temporaires. Sans risque.</li>
+  <li><span class="k">Vider les packages</span> : les copies des extensions déjà installées. Sans risque, on perd seulement la possibilité de revenir à une ancienne version.</li>
+  <li><span class="k">Vider les miniatures</span> : les affiches et les fonds gardés en mémoire. Les images reviennent petit à petit. C'est ce qui allège le plus une Fire Stick. Kodi se ferme juste après : rouvrez-le.</li>
+  <li><span class="k">Tout vider</span> : les trois d'un coup, puis Kodi se ferme.</li>
+</ul>
+<p>La taille de chaque partie est affichée à côté.</p>
+
+
+<h2>4. Demander de l'aide sur le Discord</h2>
+<ol>
+  <li>Choisissez <span class="k">Créer un rapport pour le Discord</span>, puis <span class="k">Envoyer</span>.</li>
+  <li>Un lien s'affiche, du type <span class="adr">paste.kodi.tv/abcdef</span>.</li>
+  <li>Recopiez-le dans le salon <span class="k">questions-dépannage</span> du Discord Kuuma, avec deux mots sur votre souci.</li>
+</ol>
+<p>Le rapport contient la vérification, la liste de vos extensions et le journal de Kodi. <span class="k">Les identifiants IPTV, les adresses des serveurs IPTV, les clés et les mots de passe sont effacés avant l'envoi.</span></p>
+<p>Il est mis sur paste.kodi.tv, le site officiel de Kodi pour les journaux : toute personne qui a le lien peut le lire. Ne le publiez que là où vous demandez de l'aide.</p>
+<p>Le lien du dernier rapport reste dans le menu tant que Kodi n'est pas redémarré.</p>
+
+
+<h2>Si ça coince</h2>
+<ul>
+  <li><span class="k">« L'envoi n'a pas marché »</span> : la box n'a pas internet, ou paste.kodi.tv est indisponible. Réessayez un peu plus tard.</li>
+  <li><span class="k">« Connexion sécurisée refusée »</span> : réglez la date et l'heure de l'appareil en automatique, puis redémarrez Kodi.</li>
+  <li><span class="k">Les images sont lentes à revenir après le ménage</span> : c'est normal, elles se rechargent au fil de la navigation.</li>
+</ul>
+
+<hr>
+<p class="foot">Kuuma, Kuuma TV, Kuuma Music, Kuuma Search, Kuuma ST, Kuuma Dépannage et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : <a href="https://ko-fi.com/kuumasensei">ko-fi.com/kuumasensei</a></p>
+
+</main>
+  <script data-goatcounter="https://kuuma.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

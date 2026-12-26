@@ -5,7 +5,8 @@ Tutos (épingler, organiser, régler Kuuma) : https://kuumasensei.github.io/kuum
 Tuto de Kuuma Music (radios, YouTube, vos fichiers) : https://kuumasensei.github.io/kuuma/musique.html  
 Tuto de Kuuma TV (votre abonnement IPTV) : https://kuumasensei.github.io/kuuma/kuumatv.html  
 Tuto de Kuuma Search (un titre, cherché partout) : https://kuumasensei.github.io/kuuma/kuumasearch.html  
-Tuto de Kuuma ST (sous-titres français) : https://kuumasensei.github.io/kuuma/kuumast.html
+Tuto de Kuuma ST (sous-titres français) : https://kuumasensei.github.io/kuuma/kuumast.html  
+Tuto de Kuuma Dépannage (vérifier, nettoyer, demander de l'aide) : https://kuumasensei.github.io/kuuma/kuumadepannage.html
 
 Un skin Kodi sombre et épuré, pour la télécommande comme pour l'écran tactile, Kuuma Music, pour écouter radios, playlists et vos propres fichiers, et Kuuma Sync, qui garde le même suivi sur toutes vos box. Pour Kodi 20 (Nexus) et Kodi 21 (Omega).
 
@@ -42,6 +43,7 @@ Tout en minuscules, sans espace, avec la barre « / » à la fin.
 5. Pour chercher un titre dans vos replays, YouTube et Kuuma TV, revenez au Dépôt Kuuma : **Extensions Vidéos**, puis **Kuuma Search**, puis **Installer**. Voir la partie 5.
 6. Pour des sous-titres français sur les vidéos en VO, revenez au Dépôt Kuuma : **Sous-titres**, puis **Kuuma ST**, puis **Installer**. Voir la partie 6.
 7. Revenez au Dépôt Kuuma : **Services**, puis **Kuuma Sync**, puis **Installer**.
+8. Pour vérifier la box, faire le ménage et demander de l'aide sur le Discord, revenez au Dépôt Kuuma : **Extensions de programmes**, puis **Kuuma Dépannage**, puis **Installer**. Voir la partie 7.
 
 Le dépôt donne automatiquement la bonne version selon que la box est en Kodi 20 ou en Kodi 21.
 
@@ -476,7 +478,32 @@ Quand Kuuma ST affiche ses sous-titres, la première ligne de cette liste s'appe
 - **« Nouvel essai dans 20 s »** : le service est surchargé. Laissez faire, Kuuma ST réessaie tout seul.
 - **« Rien trouvé »** : utilisez **Corriger le titre**. Certaines vidéos n'ont aucun sous-titre en ligne.
 
-## 7. Nouvelle box ou box réinitialisée
+## 7. Kuuma Dépannage
+
+Une box qui rame, un dépôt qui ne répond plus, une extension qui refuse de se mettre à jour : Kuuma Dépannage regarde la box à votre place, dit en clair ce qui cloche et comment le régler, et prépare un rapport propre si vous avez besoin d'aide.
+
+Avec le skin Kuuma, il se trouve dans **Options Kuuma**, colonne Général. Avec un autre skin, dans **Programmes**.
+
+### Vérifier ma box
+
+Kuuma Dépannage contrôle la date et l'heure (si elles sont fausses, Kodi refuse les dépôts), l'accès au Dépôt Kuuma, les versions de Kuuma et de ses extensions, Kuuma Sync, le contrôle à distance (pour l'appli Kore, avec l'adresse et le port à taper) et la place libre. Chaque point est marqué **OK**, **Info** ou **À régler**, avec ce qu'il faut faire.
+
+### Faire le ménage
+
+- **Vider le cache** : les fichiers temporaires. Sans risque.
+- **Vider les packages** : les copies des extensions déjà installées. Sans risque.
+- **Vider les miniatures** : les affiches et fonds gardés en mémoire, qui reviennent petit à petit. Kodi se ferme juste après : rouvrez-le.
+- **Tout vider** : les trois d'un coup.
+
+### Demander de l'aide sur le Discord
+
+1. **Créer un rapport pour le Discord**, puis **Envoyer**.
+2. Un lien s'affiche, du type `paste.kodi.tv/abcdef`.
+3. Recopiez-le dans le salon **questions-dépannage** du Discord Kuuma, avec deux mots sur votre souci.
+
+**Les identifiants IPTV, les adresses des serveurs IPTV, les clés et les mots de passe sont effacés avant l'envoi.** Le rapport est mis sur paste.kodi.tv, le site officiel de Kodi : toute personne qui a le lien peut le lire.
+
+## 8. Nouvelle box ou box réinitialisée
 
 1. Installez le dépôt, puis Kuuma, Kuuma Music et Kuuma Sync (partie 1), sans oublier les deux redémarrages de Kodi.
 2. Tapez la même clé et le même mot de passe que sur les autres box, puis **Kuuma Sync : synchroniser**.
@@ -486,4 +513,4 @@ Quand Kuuma ST affiche ses sous-titres, la première ligne de cette liste s'appe
 
 ---
 
-Kuuma, Kuuma TV, Kuuma Music, Kuuma Search, Kuuma ST et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : [ko-fi.com/kuumasensei](https://ko-fi.com/kuumasensei)
+Kuuma, Kuuma TV, Kuuma Music, Kuuma Search, Kuuma ST, Kuuma Dépannage et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : [ko-fi.com/kuumasensei](https://ko-fi.com/kuumasensei)

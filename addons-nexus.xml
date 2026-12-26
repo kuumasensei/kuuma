@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="1.8.0" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="1.8.1" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.16.0"/>
   </requires>
@@ -30,7 +30,7 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-1.8.0-kodi20.zip</path>
+    <path>skin.kuuma-1.8.1-kodi20.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
@@ -128,6 +128,25 @@
     <description lang="en_GB">Finds French subtitles for the current video, whatever add-on it comes from. When there are none, it takes another language and translates it while you watch. Needs your own free OpenSubtitles, SubDL or SubSource account, and a Gemini or DeepL key for translation.</description>
     <disclaimer lang="fr_FR">Les sous-titres viennent de services extérieurs. Pour traduire, le texte des répliques est envoyé à Gemini ou à DeepL.</disclaimer>
     <disclaimer lang="en_GB">Subtitles come from third-party services. For translation, the dialogue text is sent to Gemini or DeepL.</disclaimer>
+    <platform>all</platform>
+    <license>Personal use</license>
+  </extension>
+</addon>
+<addon id="script.kuuma.depannage" version="1.0.0" name="Kuuma Dépannage" provider-name="Kuuma">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <path>script.kuuma.depannage-1.0.0.zip</path>
+    <summary lang="fr_FR">Vérifie ta box, fait le ménage et prépare un rapport pour le Discord Kuuma</summary>
+    <summary lang="en_GB">Checks your box, cleans it up and prepares a report for the Kuuma Discord</summary>
+    <description lang="fr_FR">Kuuma Dépannage vide le cache, les packages et les miniatures, vérifie la date et l'heure, l'accès au Dépôt Kuuma, les versions installées et la place libre, et dit quoi faire quand quelque chose cloche. Il crée aussi un rapport à partager sur le Discord, avec les identifiants, clés et mots de passe effacés.</description>
+    <description lang="en_GB">Kuuma Dépannage clears the cache, packages and thumbnails, checks the date and time, access to the Kuuma repository, installed versions and free space, and explains what to do. It also creates a report to share on Discord, with logins, keys and passwords removed.</description>
+    <disclaimer lang="fr_FR">Le rapport n'est envoyé que si tu le demandes, sur paste.kodi.tv, le site officiel de Kodi pour les journaux. Toute personne qui a le lien peut le lire.</disclaimer>
+    <disclaimer lang="en_GB">The report is only sent when you ask, to paste.kodi.tv, Kodi's official log site. Anyone with the link can read it.</disclaimer>
     <platform>all</platform>
     <license>Personal use</license>
   </extension>
