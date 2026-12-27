@@ -27,6 +27,15 @@ Un skin Kodi sombre et épuré, pour la télécommande comme pour l'écran tacti
 Tout en minuscules, sans espace, avec la barre « / » à la fin.
 3. Donnez-lui le nom **kuuma**, puis **OK**.
 
+### Le plus simple : le Pack Kuuma
+
+1. **Paramètres**, puis **Extensions**, puis **Installer depuis un fichier zip**.
+2. Ouvrez **kuuma** et choisissez **Pack-Kuuma.zip**.
+3. Une fenêtre s'ouvre toute seule : choisissez **Commencer**, cochez ce que vous voulez, puis **OK**. Le Pack installe le Dépôt Kuuma, les extensions, puis le skin. Acceptez de passer à Kuuma quand Kodi le demande.
+4. À la fin, choisissez **Quitter**, puis rouvrez Kodi.
+
+C'est tout. Pour le relancer plus tard (ajouter Kuuma TV, par exemple) : **Programmes**, puis **Pack Kuuma**. Si vous préférez tout installer vous-même, suivez la suite.
+
 ### Installer le dépôt
 
 1. **Paramètres**, puis **Extensions**, puis **Installer depuis un fichier zip**.
