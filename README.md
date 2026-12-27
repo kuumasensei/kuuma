@@ -331,7 +331,7 @@ En bas à droite de l'accueil, vous voyez la date d'expiration de l'abonnement, 
 **Le format du direct** : laissez **Normal (TS)**. Essayez **HLS** seulement si des chaînes ne passent pas.
 
 ### Avec plusieurs box
-[Kuuma Sync](https://kuumasensei.github.io/kuuma/guide.html) partage les profils, les favoris et les films et séries à reprendre. Il faut avoir ouvert Kuuma TV une première fois sur chaque box. Le code adulte et les dernières chaînes restent propres à chaque box.
+[Kuuma Sync](https://kuumasensei.github.io/kuuma/guide.html) partage les profils, les favoris, les dossiers favoris ou masqués et les films et séries à reprendre. Il faut avoir ouvert Kuuma TV une première fois sur chaque box. Le code adulte et les dernières chaînes restent propres à chaque box.
 
 Il peut aussi partager l'abonnement : vous l'entrez une fois, les autres box le reçoivent. Kuuma TV vous le propose une fois sur chaque box. Sinon, activez **Partager l'abonnement IPTV** dans les réglages de Kuuma Sync, sur chaque box concernée : celle qui envoie et celles qui reçoivent.
 
@@ -349,6 +349,15 @@ Il peut aussi partager l'abonnement : vous l'entrez une fois, les autres box le 
 - **Code adulte oublié** : retirez tous les abonnements, puis remettez-les.
 
 Vos identifiants restent sur votre appareil, mais Kodi les note aussi dans son journal : ne partagez pas le fichier kodi.log.
+
+#### Trier les dossiers
+
+Dans la colonne de gauche, un **appui long** sur un dossier permet de l'ajouter aux dossiers favoris ou de le masquer.
+
+- **Sélectionner plusieurs dossiers** : cochez avec OK, puis choisissez **Valider** en haut, ou faites un appui long.
+- **Dossiers favoris** et **Dossiers masqués** apparaissent en haut de la colonne dès qu'ils contiennent quelque chose. Ouvrez-les pour voir seulement ces dossiers, les retirer ou les réafficher.
+- Le contenu des dossiers masqués ne sort plus dans la recherche, ni dans Kuuma TV, ni depuis Kuuma Search.
+- Le tri est propre à chaque profil et à chaque abonnement. Masquer n'est pas un verrou : pour les catégories adultes, gardez le code.
 
 ## 5. Kuuma Search
 
