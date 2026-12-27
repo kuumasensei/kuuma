@@ -60,7 +60,7 @@ Le dépôt donne automatiquement la bonne version selon que la box est en Kodi 2
 
 ## 2. Kuuma Sync
 
-Kuuma Sync garde le même suivi sur toutes vos box : « déjà vu », reprise, liste « en cours » et favoris de Catch-up TV & More et des extensions vidéo prises en charge, favoris Kodi, et réglages de Kuuma (menu, rangées de l'accueil, accueils de section, couleurs, options). Il partage aussi les profils, les favoris et les derniers titres de Kuuma Music. Le mode tactile reste propre à chaque appareil.
+Kuuma Sync garde le même suivi sur toutes vos box : « déjà vu », reprise, liste « en cours » et favoris de Catch-up TV & More et des extensions vidéo prises en charge, favoris Kodi, et réglages de Kuuma (menu, rangées de l'accueil, rangée Extensions, accueils de section, couleurs, options). Il partage aussi les profils, les favoris et les derniers titres de Kuuma Music. Le mode tactile reste propre à chaque appareil.
 
 Les données passent par un espace privé de votre compte GitHub, chiffrées avec un mot de passe que vous seul connaissez.
 
