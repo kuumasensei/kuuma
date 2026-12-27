@@ -31,10 +31,10 @@ Tout en minuscules, sans espace, avec la barre « / » à la fin.
 
 1. **Paramètres**, puis **Extensions**, puis **Installer depuis un fichier zip**.
 2. Ouvrez **kuuma** et choisissez **Pack-Kuuma.zip**.
-3. Une fenêtre s'ouvre toute seule : choisissez **Commencer**, cochez ce que vous voulez, puis **OK**. Le Pack installe le Dépôt Kuuma, les extensions, puis le skin. Acceptez de passer à Kuuma quand Kodi le demande.
+3. Une fenêtre s'ouvre toute seule : choisissez **Installer Kuuma et ses extensions**, cochez ce que vous voulez, puis **OK**. Le Pack installe le Dépôt Kuuma, les extensions, puis le skin. Acceptez de passer à Kuuma quand Kodi le demande.
 4. À la fin, choisissez **Quitter**, puis rouvrez Kodi.
 
-C'est tout. Pour le relancer plus tard (ajouter Kuuma TV, par exemple) : **Programmes**, puis **Pack Kuuma**. Si vous préférez tout installer vous-même, suivez la suite.
+C'est tout. Pour le relancer plus tard (ajouter Kuuma TV, par exemple) : **Programmes**, puis **Pack Kuuma**. Pour tout mettre à jour d'un coup, sans attendre : **Pack Kuuma**, puis **Mettre à jour Kuuma**. Si vous préférez tout installer vous-même, suivez la suite.
 
 ### Installer le dépôt
 
