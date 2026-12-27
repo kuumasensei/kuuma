@@ -5,6 +5,7 @@ Tutos (épingler, organiser, régler Kuuma) : https://kuumasensei.github.io/kuum
 Tuto de Kuuma Music (radios, YouTube, vos fichiers) : https://kuumasensei.github.io/kuuma/musique.html  
 Tuto de Kuuma TV (votre abonnement IPTV) : https://kuumasensei.github.io/kuuma/kuumatv.html  
 Tuto de Kuuma Search (un titre, cherché partout) : https://kuumasensei.github.io/kuuma/kuumasearch.html  
+Tuto de Kuuma Météo (pluie, vigilances, pollens) : https://kuumasensei.github.io/kuuma/kuumameteo.html  
 Tuto de Kuuma ST (sous-titres français) : https://kuumasensei.github.io/kuuma/kuumast.html  
 Tuto de Kuuma Dépannage (vérifier, nettoyer, demander de l'aide) : https://kuumasensei.github.io/kuuma/kuumadepannage.html
 
@@ -53,6 +54,7 @@ C'est tout. Pour le relancer plus tard (ajouter Kuuma TV, par exemple) : **Progr
 6. Pour des sous-titres français sur les vidéos en VO, revenez au Dépôt Kuuma : **Sous-titres**, puis **Kuuma ST**, puis **Installer**. Voir la partie 6.
 7. Revenez au Dépôt Kuuma : **Services**, puis **Kuuma Sync**, puis **Installer**.
 8. Pour vérifier la box, faire le ménage et demander de l'aide sur le Discord, revenez au Dépôt Kuuma : **Extensions de programmes**, puis **Kuuma Dépannage**, puis **Installer**. Voir la partie 7.
+9. Pour la météo : **Extensions de programmes**, puis **Kuuma Météo**, puis **Installer**. À la première ouverture, choisissez votre ville. Aucun compte à créer. Tout est dans le [tuto de Kuuma Météo](https://kuumasensei.github.io/kuuma/kuumameteo.html).
 
 Le dépôt donne automatiquement la bonne version selon que la box est en Kodi 20 ou en Kodi 21.
 
@@ -399,7 +401,7 @@ Seules les extensions installées apparaissent.
 
 ### Dans le menu de Kuuma
 
-Dès qu'elles sont installées, les entrées **Recherche TV** (Kuuma Search), **Kuuma TV**, **Kuuma Music** et **Mettre à jour Kuuma** (Pack Kuuma) apparaissent toutes seules dans le menu, après vos propres entrées. Pour les déplacer : **Options Kuuma**, colonne Menu, choisissez l'entrée marquée « fixe », puis **▲ Monter** ou **▼ Descendre**. On ne peut pas les renommer, les masquer ni les vider. S'il ne reste plus d'emplacement libre parmi les 20, celles qui n'ont pas de place restent en bas du menu.
+Dès qu'elles sont installées, les entrées **Recherche TV** (Kuuma Search), **Kuuma TV**, **Kuuma Music**, **Kuuma Météo** et **Mettre à jour Kuuma** (Pack Kuuma) apparaissent toutes seules dans le menu, après vos propres entrées. Pour les déplacer : **Options Kuuma**, colonne Menu, choisissez l'entrée marquée « fixe », puis **▲ Monter** ou **▼ Descendre**. On ne peut pas les renommer, les masquer ni les vider. S'il ne reste plus d'emplacement libre parmi les 20, celles qui n'ont pas de place restent en bas du menu.
 
 ## 6. Kuuma ST
 
@@ -531,4 +533,4 @@ Kuuma Dépannage contrôle la date et l'heure (si elles sont fausses, Kodi refus
 
 ---
 
-Kuuma, Kuuma TV, Kuuma Music, Kuuma Search, Kuuma ST, Kuuma Dépannage et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : [ko-fi.com/kuumasensei](https://ko-fi.com/kuumasensei)
+Kuuma, Kuuma TV, Kuuma Music, Kuuma Search, Kuuma Météo, Kuuma ST, Kuuma Dépannage et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : [ko-fi.com/kuumasensei](https://ko-fi.com/kuumasensei)

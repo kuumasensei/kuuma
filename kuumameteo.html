@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuuma Météo — tuto</title>
+<style>
+  :root { --bg: #0D0D12; --text: #FFFFFF; --accent: #E8834E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         font-size: 18px; line-height: 1.65; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 2.3em; line-height: 1.15; margin: 0 0 12px; }
+  .intro { font-size: 1.1em; margin: 0 0 56px; }
+  h2 { font-size: 1.6em; line-height: 1.25; margin: 72px 0 8px; }
+  h3 { font-size: 1.2em; margin: 40px 0 8px; }
+  p { margin: 0 0 16px; }
+  ol, ul { margin: 0 0 20px; padding-left: 1.4em; }
+  li { margin: 0 0 12px; }
+  li::marker { color: var(--accent); font-weight: 700; }
+  .adr { font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 700; word-break: break-all; }
+  .k { font-weight: 700; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid #FFFFFF33; margin: 72px 0 0; }
+  .foot { margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Kuuma Météo</h1>
+<p class="intro">La météo en détail sur votre télé : pluie des prochaines heures, 10 jours, vigilances, air et pollens. Sans compte et sans publicité. Pour Kodi 20 (Nexus) et Kodi 21 (Omega). Voir aussi le <a href="guide.html">guide d'installation</a> et les <a href="tutos.html">tutos de Kuuma</a>.</p>
+
+
+<h2>1. Installer Kuuma Météo</h2>
+<p>Il faut d'abord le Dépôt Kuuma : voir le <a href="guide.html">guide d'installation</a>. Ensuite :</p>
+<ol>
+  <li>Dans Kodi : <span class="k">Paramètres</span>, puis <span class="k">Extensions</span>, puis <span class="k">Installer depuis un dépôt</span>, puis <span class="k">Dépôt Kuuma</span>.</li>
+  <li><span class="k">Extensions de programmes</span>, puis <span class="k">Kuuma Météo</span>, puis <span class="k">Installer</span>.</li>
+  <li>Avec le skin Kuuma, l'entrée Kuuma Météo apparaît toute seule dans le menu. Avec un autre skin, elle est dans <span class="k">Programmes</span>.</li>
+</ol>
+
+
+<h2>2. Choisir sa ville</h2>
+<ol>
+  <li>À la première ouverture, tapez le nom de votre ville ou son code postal.</li>
+  <li>Choisissez-la dans la liste. C'est tout.</li>
+</ol>
+<p>Pour ajouter une ville ou en changer : le repère en haut à droite. La première de la liste est votre <span class="k">ville principale</span> : c'est elle qui s'affiche en haut de l'accueil. Vous pouvez en garder dix.</p>
+
+
+<h2>3. Les six écrans</h2>
+<p>Allez de l'un à l'autre avec ◀ et ▶. Appuyez sur ▼ pour parcourir les heures, les jours ou les vigilances.</p>
+<ul>
+  <li><span class="k">Maintenant</span> : température, vent et rafales, humidité, pression, UV, visibilité, et la pluie des 6 prochaines heures quart d'heure par quart d'heure.</li>
+  <li><span class="k">Heure par heure</span> : les 48 prochaines heures.</li>
+  <li><span class="k">10 jours</span> : les prévisions jour par jour, avec leur indice de confiance.</li>
+  <li><span class="k">Air et pollens</span> : l'indice européen de qualité de l'air et six pollens.</li>
+  <li><span class="k">Soleil et lune</span> : lever, coucher, durée du jour, phase de la lune, prochaine pleine lune.</li>
+  <li><span class="k">Vigilances</span> : les vigilances jaunes, orange et rouges, avec les conseils à suivre.</li>
+</ul>
+
+
+<h2>4. L'indice de confiance</h2>
+<p>Pour chaque jour, Kuuma Météo compare jusqu'à quatre prévisions calculées séparément : Météo-France, le centre européen (ECMWF), l'Allemagne (ICON) et les États-Unis (GFS).</p>
+<ul>
+  <li><span class="k">Cinq points</span> : elles disent la même chose.</li>
+  <li><span class="k">Un ou deux points</span> : elles ne sont pas d'accord. L'écran 10 jours explique sur quoi, et montre ce que dit chacune.</li>
+</ul>
+<p>L'indice dit si les prévisions se ressemblent. Il ne garantit pas le temps qu'il fera.</p>
+
+
+<h2>5. Les vigilances</h2>
+<p>Elles viennent de Météo-France pour la France, et des services météo nationaux pour les autres pays d'Europe, par le réseau MeteoAlarm. Une vigilance orange ou rouge s'affiche aussi en message dans Kodi, une seule fois, et jamais pendant une vidéo.</p>
+<p><span class="k">Elles peuvent arriver avec du retard.</span> Pour votre sécurité, vérifiez toujours sur <a href="https://vigilance.meteofrance.fr">vigilance.meteofrance.fr</a>.</p>
+
+
+<h2>6. Les réglages</h2>
+<ul>
+  <li><span class="k">Fond animé</span> : à couper si votre box est un peu lente.</li>
+  <li><span class="k">Me prévenir des vigilances orange et rouges</span> : pour ne plus recevoir les messages.</li>
+  <li><span class="k">Afficher cette météo en haut de l'accueil</span> : pour remplacer un autre service météo de Kodi.</li>
+</ul>
+<p>Avec Kuuma Sync, vos villes sont les mêmes sur toutes vos box.</p>
+
+
+<h2>Si ça coince</h2>
+<ul>
+  <li><span class="k">« La météo n'est pas arrivée »</span> : vérifiez internet, puis appuyez sur la flèche ronde en haut à droite.</li>
+  <li><span class="k">« Trop de demandes »</span> : le service gratuit limite le nombre de demandes par connexion. Cela arrive surtout avec un VPN, que vous partagez avec d'autres personnes.</li>
+  <li><span class="k">« Connexion sécurisée refusée »</span> : réglez la date et l'heure de l'appareil en automatique, puis redémarrez Kodi.</li>
+  <li><span class="k">« Vigilances indisponibles »</span> : hors de France, certains secteurs ne sont pas reconnus. Regardez <a href="https://meteoalarm.org">meteoalarm.org</a>.</li>
+</ul>
+
+
+<h2>D'où viennent les données</h2>
+<p>Prévisions, air et pollens : <a href="https://open-meteo.com">Open-Meteo.com</a> (licence CC BY 4.0), à partir des modèles de Météo-France, de l'ECMWF, du DWD, de la NOAA et de CAMS. Vigilances : EUMETNET - MeteoAlarm. Merci à eux.</p>
+
+<hr>
+<p class="foot">Kuuma, Kuuma TV, Kuuma Music, Kuuma Search, Kuuma Météo, Kuuma ST, Kuuma Dépannage et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : <a href="https://ko-fi.com/kuumasensei">ko-fi.com/kuumasensei</a></p>
+
+</main>
+  <script data-goatcounter="https://kuuma.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
