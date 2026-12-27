@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="1.8.5" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="1.8.6" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.16.0"/>
   </requires>
@@ -30,7 +30,7 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-1.8.5-kodi20.zip</path>
+    <path>skin.kuuma-1.8.6-kodi20.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
@@ -151,7 +151,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="service.kuuma.pack" version="1.0.4" name="Pack Kuuma" provider-name="Kuuma">
+<addon id="service.kuuma.pack" version="1.0.5" name="Pack Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -160,7 +160,7 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>service.kuuma.pack-1.0.4.zip</path>
+    <path>service.kuuma.pack-1.0.5.zip</path>
     <summary lang="fr_FR">Installe en une fois le Dépôt Kuuma, le skin Kuuma et les extensions de ton choix</summary>
     <summary lang="en_GB">Installs the Kuuma repository, the Kuuma skin and the add-ons you choose, in one go</summary>
     <description lang="fr_FR">Le Pack Kuuma s'ouvre tout seul après son installation. Tu choisis Installer ou Mettre à jour, tu coches ce que tu veux (Kuuma, Kuuma Music, Kuuma Search, Kuuma Sync, Kuuma Dépannage, Kuuma TV, Kuuma ST), il installe le Dépôt Kuuma puis tout le reste, et te rappelle de redémarrer Kodi. Pour le relancer : Programmes, puis Pack Kuuma.</description>
