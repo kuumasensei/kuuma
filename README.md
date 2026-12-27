@@ -390,7 +390,7 @@ Seules les extensions installées apparaissent.
 
 ### Dans le menu de Kuuma
 
-Dès qu'elles sont installées, les entrées **Recherche TV** (Kuuma Search), **Kuuma TV** et **Kuuma Music** apparaissent toutes seules dans le menu, après vos propres entrées. Pour les déplacer : **Options Kuuma**, colonne Menu, choisissez l'entrée marquée « fixe », puis **▲ Monter** ou **▼ Descendre**. On ne peut pas les renommer, les masquer ni les vider. S'il ne reste plus d'emplacement libre parmi les 20, celles qui n'ont pas de place restent en bas du menu.
+Dès qu'elles sont installées, les entrées **Recherche TV** (Kuuma Search), **Kuuma TV**, **Kuuma Music** et **Mettre à jour Kuuma** (Pack Kuuma) apparaissent toutes seules dans le menu, après vos propres entrées. Pour les déplacer : **Options Kuuma**, colonne Menu, choisissez l'entrée marquée « fixe », puis **▲ Monter** ou **▼ Descendre**. On ne peut pas les renommer, les masquer ni les vider. S'il ne reste plus d'emplacement libre parmi les 20, celles qui n'ont pas de place restent en bas du menu.
 
 ## 6. Kuuma ST
 
