@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="1.8.1" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="1.8.2" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.17.0"/>
   </requires>
@@ -30,7 +30,7 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-1.8.1-kodi21.zip</path>
+    <path>skin.kuuma-1.8.2-kodi21.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
@@ -147,6 +147,24 @@
     <description lang="en_GB">Kuuma Dépannage clears the cache, packages and thumbnails, checks the date and time, access to the Kuuma repository, installed versions and free space, and explains what to do. It also creates a report to share on Discord, with logins, keys and passwords removed.</description>
     <disclaimer lang="fr_FR">Le rapport n'est envoyé que si tu le demandes, sur paste.kodi.tv, le site officiel de Kodi pour les journaux. Toute personne qui a le lien peut le lire.</disclaimer>
     <disclaimer lang="en_GB">The report is only sent when you ask, to paste.kodi.tv, Kodi's official log site. Anyone with the link can read it.</disclaimer>
+    <platform>all</platform>
+    <license>Personal use</license>
+  </extension>
+</addon>
+<addon id="service.kuuma.pack" version="1.0.1" name="Pack Kuuma" provider-name="Kuuma">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <path>service.kuuma.pack-1.0.1.zip</path>
+    <summary lang="fr_FR">Installe en une fois le Dépôt Kuuma, le skin Kuuma et les extensions de ton choix</summary>
+    <summary lang="en_GB">Installs the Kuuma repository, the Kuuma skin and the add-ons you choose, in one go</summary>
+    <description lang="fr_FR">Le Pack Kuuma s'ouvre tout seul après son installation. Tu coches ce que tu veux (Kuuma, Kuuma Music, Kuuma Search, Kuuma Sync, Kuuma Dépannage, Kuuma TV, Kuuma ST), il installe le Dépôt Kuuma puis tout le reste, et te rappelle de redémarrer Kodi. Pour le relancer : Programmes, puis Pack Kuuma.</description>
+    <description lang="en_GB">Pack Kuuma opens by itself after installation. Tick what you want, it installs the Kuuma repository and everything else, then reminds you to restart Kodi. To run it again: Programs, then Pack Kuuma.</description>
     <platform>all</platform>
     <license>Personal use</license>
   </extension>
