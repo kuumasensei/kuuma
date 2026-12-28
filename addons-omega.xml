@@ -151,7 +151,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="script.kuuma.meteo" version="1.1.0" name="Kuuma Météo" provider-name="Kuuma">
+<addon id="script.kuuma.meteo" version="1.1.1" name="Kuuma Météo" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -160,7 +160,7 @@
   </extension>
   <extension point="xbmc.python.weather" library="weather.py"/>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.meteo-1.1.0.zip</path>
+    <path>script.kuuma.meteo-1.1.1.zip</path>
     <summary lang="fr_FR">La météo détaillée, dans un écran noir et doré : pluie des 6 prochaines heures, 10 jours, vigilances, air et pollens, radar de pluie</summary>
     <summary lang="en_GB">Detailed weather in a black and gold screen: rain for the next 6 hours, 10 days, warnings, air and pollen, rain radar</summary>
     <description lang="fr_FR">Kuuma Météo : température, vent, humidité, pression, pluie quart d'heure par quart d'heure, prévisions sur 48 heures et 10 jours, indice de confiance, qualité de l'air, pollens, soleil, lune, vigilances et radar de pluie. Sans compte ni clé. Donne aussi la température en haut de l'accueil du skin.</description>
