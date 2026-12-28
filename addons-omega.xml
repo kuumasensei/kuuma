@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="1.9.1" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="1.9.2" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.17.0"/>
   </requires>
@@ -30,7 +30,7 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-1.9.1-kodi21.zip</path>
+    <path>skin.kuuma-1.9.2-kodi21.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
@@ -151,7 +151,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="script.kuuma.meteo" version="1.0.0" name="Kuuma Météo" provider-name="Kuuma">
+<addon id="script.kuuma.meteo" version="1.1.0" name="Kuuma Météo" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -160,10 +160,10 @@
   </extension>
   <extension point="xbmc.python.weather" library="weather.py"/>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.meteo-1.0.0.zip</path>
-    <summary lang="fr_FR">La météo détaillée, dans un écran noir et doré : pluie des 6 prochaines heures, 10 jours, vigilances, air et pollens</summary>
-    <summary lang="en_GB">Detailed weather in a black and gold screen: rain for the next 6 hours, 10 days, warnings, air and pollen</summary>
-    <description lang="fr_FR">Kuuma Météo : température, vent, humidité, pression, pluie quart d'heure par quart d'heure, prévisions sur 48 heures et 10 jours, indice de confiance, qualité de l'air, pollens, soleil, lune et vigilances. Sans compte ni clé. Donne aussi la température en haut de l'accueil du skin.</description>
+    <path>script.kuuma.meteo-1.1.0.zip</path>
+    <summary lang="fr_FR">La météo détaillée, dans un écran noir et doré : pluie des 6 prochaines heures, 10 jours, vigilances, air et pollens, radar de pluie</summary>
+    <summary lang="en_GB">Detailed weather in a black and gold screen: rain for the next 6 hours, 10 days, warnings, air and pollen, rain radar</summary>
+    <description lang="fr_FR">Kuuma Météo : température, vent, humidité, pression, pluie quart d'heure par quart d'heure, prévisions sur 48 heures et 10 jours, indice de confiance, qualité de l'air, pollens, soleil, lune, vigilances et radar de pluie. Sans compte ni clé. Donne aussi la température en haut de l'accueil du skin.</description>
     <description lang="en_GB">Kuuma Météo: temperature, wind, humidity, pressure, rain every 15 minutes, 48-hour and 10-day forecasts, confidence index, air quality, pollen, sun, moon and weather warnings. No account, no key. Screens are in French.</description>
     <disclaimer lang="fr_FR">Prévisions, air et pollens : Open-Meteo.com (CC BY 4.0), à partir des modèles de Météo-France, de l'ECMWF, du DWD, de la NOAA et de CAMS. Vigilances : EUMETNET - MeteoAlarm. Elles peuvent arriver avec du retard : pour ta sécurité, fie-toi à vigilance.meteofrance.fr.</disclaimer>
     <disclaimer lang="en_GB">Forecasts, air and pollen: Open-Meteo.com (CC BY 4.0). Warnings: EUMETNET - MeteoAlarm; they may be delayed, always check your national weather service.</disclaimer>
