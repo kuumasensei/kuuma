@@ -39,7 +39,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="service.kuumasync" name="Kuuma Sync" version="1.1.7" provider-name="Kuuma">
+<addon id="service.kuumasync" name="Kuuma Sync" version="1.1.8" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -48,7 +48,7 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>service.kuumasync-1.1.7.zip</path>
+    <path>service.kuumasync-1.1.8.zip</path>
     <summary lang="fr_FR">Synchronise tes box Kodi entre elles</summary>
     <summary lang="en_GB">Keeps your Kodi boxes in sync</summary>
     <description lang="fr_FR">Garde le même suivi (déjà vu, reprise) pour Catch-up TV et vStream, les mêmes favoris Catch-up TV, les mêmes favoris Kodi, les mêmes réglages Kuuma, la même musique (Kuuma Music) et les mêmes villes (Kuuma Météo) sur toutes tes box. Les données passent par un gist GitHub privé, chiffré avec ton mot de passe.</description>
