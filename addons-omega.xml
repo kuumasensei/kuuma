@@ -171,7 +171,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="service.kuuma.pack" version="1.0.9" name="Pack Kuuma" provider-name="Kuuma">
+<addon id="service.kuuma.pack" version="1.1.0" name="Pack Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -180,13 +180,42 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>service.kuuma.pack-1.0.9.zip</path>
+    <path>service.kuuma.pack-1.1.0.zip</path>
     <summary lang="fr_FR">Installe en une fois le Dépôt Kuuma, le skin Kuuma et les extensions de ton choix</summary>
     <summary lang="en_GB">Installs the Kuuma repository, the Kuuma skin and the add-ons you choose, in one go</summary>
-    <description lang="fr_FR">Après son installation, le Pack Kuuma demande de redémarrer Kodi, puis s'ouvre tout seul au démarrage suivant. Tu choisis Installer ou Mettre à jour, tu coches ce que tu veux (Kuuma, Kuuma Music, Kuuma Search, Kuuma Météo, Kuuma Sync, Kuuma Dépannage, Kuuma TV, Kuuma ST), il installe le Dépôt Kuuma puis tout le reste, et te rappelle de redémarrer Kodi. Pour le relancer : avec Kuuma, rangée Extensions tout en bas de l'accueil ; sinon Extensions, puis Extensions de programmes.</description>
+    <description lang="fr_FR">Après son installation, le Pack Kuuma demande de redémarrer Kodi, puis s'ouvre tout seul au démarrage suivant. Tu choisis Installer ou Mettre à jour, tu coches ce que tu veux (Kuuma, Kuuma Music et YouTube pour ses morceaux, Kuuma Search, Kuuma Météo, Kuuma Sync, Kuuma Dépannage, Kuuma TV, Kuuma ST), il installe le Dépôt Kuuma puis tout le reste, et te rappelle de redémarrer Kodi. Pour le relancer : avec Kuuma, rangée Extensions tout en bas de l'accueil ; sinon Extensions, puis Extensions de programmes.</description>
     <description lang="en_GB">After installation, Pack Kuuma asks you to restart Kodi, then opens by itself at the next start. Tick what you want, it installs the Kuuma repository and everything else, then reminds you to restart Kodi. To run it again: with Kuuma, Add-ons row at the bottom of the home screen; otherwise Add-ons, then Program add-ons.</description>
     <platform>all</platform>
     <license>Personal use</license>
   </extension>
+</addon>
+<addon id="plugin.video.youtube" name="YouTube" version="8.0.0~beta21" provider-name="anxdpanic">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="inputstream.adaptive" version="21.0.0"/>
+        <import addon="script.module.pyqrcode" version="1.2.1"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.python.script" library="tv.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <path>plugin.video.youtube-8.0.0.beta21.zip</path>
+        <summary lang="en_GB">Browse and watch YouTube with the TV layout</summary>
+        <description lang="en_GB">Browse YouTube the way the TV app shows it: the TV sidebar, shelves, subscriptions, library and search, with full video information and DASH/HLS playback through InputStream Adaptive. Sign in with a TV code, customise the main menu, hide Shorts or watched videos, and set preferred quality, codec and subtitle languages.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-only</license>
+        <website>https://github.com/anxdpanic/plugin.video.youtube</website>
+        <source>https://github.com/anxdpanic/plugin.video.youtube</source>
+        <news>v8.0.0~beta21
+- New add-on built around YouTube's TV layout: the TV sidebar, shelves, subscriptions, library and search
+- Sign in with a TV code, with multiple accounts
+- DASH/HLS playback through InputStream Adaptive
+- Plugin paths from earlier versions keep working</news>
+        <reuselanguageinvoker>true</reuselanguageinvoker>
+    </extension>
 </addon>
 </addons>
