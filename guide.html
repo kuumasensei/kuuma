@@ -23,40 +23,88 @@
   a { color: var(--accent); }
   hr { border: 0; border-top: 1px solid #FFFFFF33; margin: 72px 0 0; }
   .foot { margin-top: 40px; }
+  .rappel { border: 2px solid var(--accent); border-radius: 14px; padding: 20px 24px; margin: 0 0 56px; font-size: 1.15em; }
+  .rappel p { margin: 0 0 8px; }
+  .rappel p:last-child { margin: 0; }
+  .plus li { margin: 0 0 14px; }
+  .sommaire { margin: 0 0 56px; }
+  .sommaire ul { list-style: none; padding-left: 0; margin: 8px 0 0; }
+  .sommaire ul ul { padding-left: 1.4em; margin: 6px 0 10px; }
+  .sommaire li { margin: 0 0 6px; }
+  .sommaire a { text-decoration: none; }
+  html { scroll-behavior: smooth; }
+  h2, h3 { scroll-margin-top: 16px; }
 </style>
 </head>
 <body>
 <main>
 
 <h1>Kuuma</h1>
-<p class="intro">Un skin Kodi sombre et épuré, pour la télécommande comme pour l'écran tactile, Kuuma Music, pour écouter radios, playlists et vos propres fichiers, et Kuuma Sync, qui garde le même suivi sur toutes vos box. Pour Kodi 20 (Nexus) et Kodi 21 (Omega). Une fois installé, voir les <a href="tutos.html">tutos de Kuuma</a> et le <a href="musique.html">tuto de Kuuma Music</a>.</p>
+<p class="intro">Un skin Kodi sombre et épuré, pour la télécommande comme pour l'écran tactile, Kuuma Music, pour écouter radios, podcasts, playlists et vos propres fichiers, et Kuuma Sync, qui garde le même suivi sur toutes vos box. Pour Kodi 20 (Nexus) et Kodi 21 (Omega). Une fois installé, voir les <a href="tutos.html">tutos de Kuuma</a> et le <a href="musique.html">tuto de Kuuma Music</a>.</p>
 
-<h2>1. Installer le dépôt Kuuma</h2>
+<div class="rappel">
+<p><span class="k">Après chaque installation ou mise à jour : redémarrez Kodi.</span></p>
+<p>Quittez-le complètement, puis rouvrez-le. C'est ce qui règle la plupart des soucis.</p>
+</div>
+
+<nav class="sommaire">
+<p class="k">Sommaire</p>
+<ul>
+  <li><a href="#s1">1. Installer le dépôt Kuuma</a>
+    <ul>
+      <li><a href="#s1a">a) Autoriser les sources inconnues</a></li>
+      <li><a href="#s1b">b) Ajouter l'adresse du dépôt</a></li>
+      <li><a href="#s1c">c) Le plus simple : le Pack Kuuma</a></li>
+      <li><a href="#s1d">d) Installer le dépôt</a></li>
+      <li><a href="#s1e">e) Installer Kuuma et ses extensions</a></li>
+    </ul></li>
+  <li><a href="#s2">2. Kuuma Sync</a>
+    <ul>
+      <li><a href="#s2a">a) À préparer une seule fois</a></li>
+      <li><a href="#s2b">b) Régler chaque box</a></li>
+      <li><a href="#s2c">c) Au quotidien</a></li>
+      <li><a href="#s2d">d) Ce qu'on peut couper</a></li>
+      <li><a href="#s2e">e) Si ça coince</a></li>
+    </ul></li>
+  <li><a href="#s3">3. Nouvelle box ou box réinitialisée</a></li>
+  <li><a href="#s4">4. Pour aller plus loin</a></li>
+</ul>
+</nav>
+
+<h2 id="s1">1. Installer le dépôt Kuuma</h2>
 <p>À faire une seule fois sur chaque box. Ensuite, Kuuma et ses extensions se mettent à jour tout seuls.</p>
 
-<h3>Autoriser les sources inconnues</h3>
+<h3 id="s1a">a) Autoriser les sources inconnues</h3>
 <ol>
   <li>Dans Kodi : <span class="k">Paramètres</span>, puis <span class="k">Système</span>, puis <span class="k">Extensions</span>.</li>
   <li>Activez <span class="k">Sources inconnues</span> et confirmez.</li>
 </ol>
 
-<h3>Ajouter l'adresse du dépôt</h3>
+<h3 id="s1b">b) Ajouter l'adresse du dépôt</h3>
 <ol>
   <li><span class="k">Paramètres</span>, puis <span class="k">Gestionnaire de fichiers</span>, puis <span class="k">Ajouter une source</span>.</li>
   <li>Choisissez <span class="k">&lt;Aucun&gt;</span> et tapez exactement :<br><span class="adr">https://kuumasensei.github.io/kuuma/</span><br>Tout en minuscules, sans espace, avec la barre « / » à la fin.</li>
   <li>Donnez-lui le nom <span class="k">kuuma</span>, puis <span class="k">OK</span>.</li>
 </ol>
 
-<h3>Le plus simple : le Pack Kuuma</h3>
+<h3 id="s1c">c) Le plus simple : le Pack Kuuma</h3>
+<p>On installe en deux temps : d'abord le skin seul, puis le reste. Kodi a ainsi moins de choses à faire d'un coup, et il plante beaucoup moins.</p>
+<p><span class="k">Premier temps : le skin</span></p>
 <ol>
   <li><span class="k">Paramètres</span>, puis <span class="k">Extensions</span>, puis <span class="k">Installer depuis un fichier zip</span>.</li>
   <li>Ouvrez <span class="k">kuuma</span> et choisissez <span class="k">Pack-Kuuma.zip</span>.</li>
-  <li>Une fenêtre s'ouvre toute seule : choisissez <span class="k">Installer Kuuma et ses extensions</span>, cochez ce que vous voulez, puis <span class="k">OK</span>. Le Pack installe le Dépôt Kuuma, les extensions, puis le skin. Acceptez de passer à Kuuma quand Kodi le demande.</li>
+  <li>Une fenêtre s'ouvre toute seule : choisissez <span class="k">Installer Kuuma et ses extensions</span>, cochez <span class="k">seulement Kuuma</span>, puis <span class="k">OK</span>. Acceptez de passer à Kuuma quand Kodi le demande.</li>
   <li>À la fin, choisissez <span class="k">Quitter</span>, puis rouvrez Kodi.</li>
 </ol>
-<p>C'est tout. Pour le relancer plus tard (ajouter Kuuma TV, par exemple) : <span class="k">Programmes</span>, puis <span class="k">Pack Kuuma</span>. Pour tout mettre à jour d'un coup, sans attendre : <span class="k">Pack Kuuma</span>, puis <span class="k">Mettre à jour Kuuma</span>. Si vous préférez tout installer vous-même, suivez la suite.</p>
+<p><span class="k">Deuxième temps : les extensions</span></p>
+<ol>
+  <li>Kodi rouvert sous Kuuma, allez dans <span class="k">Programmes</span>, puis <span class="k">Pack Kuuma</span>.</li>
+  <li>Choisissez <span class="k">Installer Kuuma et ses extensions</span>, cochez les extensions que vous voulez, puis <span class="k">OK</span>.</li>
+  <li>À la fin, choisissez <span class="k">Quitter</span>, puis rouvrez Kodi une dernière fois.</li>
+</ol>
+<p>C'est tout. Pour ajouter une extension plus tard (Kuuma TV, par exemple) : <span class="k">Programmes</span>, puis <span class="k">Pack Kuuma</span>. Pour tout mettre à jour d'un coup, sans attendre : <span class="k">Pack Kuuma</span>, puis <span class="k">Mettre à jour Kuuma</span>. Si vous préférez tout installer vous-même, suivez la suite.</p>
 
-<h3>Installer le dépôt</h3>
+<h3 id="s1d">d) Installer le dépôt</h3>
 <ol>
   <li><span class="k">Paramètres</span>, puis <span class="k">Extensions</span>, puis <span class="k">Installer depuis un fichier zip</span>.</li>
   <li>Ouvrez <span class="k">kuuma</span> et choisissez <span class="k">repository.kuuma-1.0.0.zip</span>.</li>
@@ -64,7 +112,7 @@
   <li><span class="k">Redémarrez Kodi</span> : quittez-le complètement, puis rouvrez-le.</li>
 </ol>
 
-<h3>Installer Kuuma et ses extensions</h3>
+<h3 id="s1e">e) Installer Kuuma et ses extensions</h3>
 <ol>
   <li>Toujours dans <span class="k">Extensions</span> : <span class="k">Installer depuis un dépôt</span>, puis <span class="k">Dépôt Kuuma</span>.</li>
   <li><span class="k">Apparence</span>, puis <span class="k">Habillage</span>, puis <span class="k">Kuuma</span>, puis <span class="k">Installer</span>. Acceptez de passer à Kuuma.</li>
@@ -79,11 +127,11 @@
 <p>Le dépôt donne automatiquement la bonne version selon que la box est en Kodi 20 ou en Kodi 21.</p>
 <p><span class="k">Quand tout est installé, redémarrez Kodi une dernière fois</span> (quittez-le complètement, puis rouvrez-le). Sans ce redémarrage, Kodi peut se bloquer ou se fermer tout seul.</p>
 
-<h2>2. Kuuma Sync</h2>
+<h2 id="s2">2. Kuuma Sync</h2>
 <p>Kuuma Sync garde le même suivi sur toutes vos box : « déjà vu », reprise, liste « en cours » et favoris de Catch-up TV &amp; More et des extensions vidéo prises en charge, favoris Kodi, et réglages de Kuuma (menu, rangées de l'accueil, rangée Extensions, accueils de section, couleurs, options). Il partage aussi les profils, les favoris et les derniers titres de Kuuma Music. Le mode tactile reste propre à chaque appareil.</p>
 <p>Les données passent par un espace privé de votre compte GitHub, chiffrées avec un mot de passe que vous seul connaissez.</p>
 
-<h3>À préparer une seule fois</h3>
+<h3 id="s2a">a) À préparer une seule fois</h3>
 <ol>
   <li>Un compte GitHub gratuit, sur <span class="adr">github.com</span>.</li>
   <li>Une clé GitHub :
@@ -100,7 +148,7 @@
 </ol>
 <p><span class="k">N'envoyez jamais la clé ni le mot de passe à quelqu'un.</span></p>
 
-<h3>Régler chaque box</h3>
+<h3 id="s2b">b) Régler chaque box</h3>
 <ol>
   <li>Dans Kuuma : <span class="k">Options Kuuma</span>, colonne Général, <span class="k">Réglages de Kuuma Sync</span>.</li>
   <li>Appuyez sur <span class="k">Taper la clé GitHub en clair</span> et tapez la clé ghp_… Les lettres restent visibles pendant la saisie : vérifiez bien les majuscules et les minuscules.</li>
@@ -109,7 +157,7 @@
 </ol>
 <p>Une box qui rejoint la synchronisation récupère d'abord tout ce que les autres ont envoyé, puis ajoute ce qu'elle a en plus.</p>
 
-<h3>Au quotidien</h3>
+<h3 id="s2c">c) Au quotidien</h3>
 <ul>
   <li>Tout se fait tout seul : au démarrage de Kodi, à intervalles réguliers, et quelques secondes après l'arrêt d'une vidéo.</li>
   <li>Pour forcer : <span class="k">Options Kuuma</span>, puis <span class="k">Kuuma Sync : synchroniser</span>.</li>
@@ -118,10 +166,10 @@
   <li>Quelques replays ont une adresse qui change d'un jour à l'autre : pour ceux-là, la reprise ne se retrouve pas.</li>
 </ul>
 
-<h3>Ce qu'on peut couper</h3>
+<h3 id="s2d">d) Ce qu'on peut couper</h3>
 <p>Dans les réglages de Kuuma Sync, chaque partie se décoche séparément : les replays Catch-up TV, les extensions vidéo, les favoris Kodi, les réglages de Kuuma, Kuuma Music, Kuuma TV. On y règle aussi la fréquence en minutes. Pour Kuuma TV, l'abonnement n'est partagé que si vous activez <span class="k">Partager l'abonnement IPTV</span>.</p>
 
-<h3>Si ça coince</h3>
+<h3 id="s2e">e) Si ça coince</h3>
 <p>Regardez la ligne affichée sous <span class="k">Kuuma Sync : synchroniser</span>.</p>
 <ul>
   <li><span class="k">« À configurer : clé GitHub et mot de passe »</span> : la clé ou le mot de passe n'a pas été tapé.</li>
@@ -130,7 +178,7 @@
   <li><span class="k">« Pas de connexion à GitHub »</span> : la box n'a pas internet à ce moment-là. Ça repart tout seul.</li>
 </ul>
 
-<h2>3. Nouvelle box ou box réinitialisée</h2>
+<h2 id="s3">3. Nouvelle box ou box réinitialisée</h2>
 <ol>
   <li>Installez le dépôt, puis Kuuma, Kuuma Music et Kuuma Sync (partie 1), sans oublier les deux redémarrages de Kodi.</li>
   <li>Tapez la même clé et le même mot de passe que sur les autres box, puis <span class="k">Kuuma Sync : synchroniser</span>.</li>
@@ -138,6 +186,18 @@
   <li>Ouvrez Kuuma TV une fois, et répondez <span class="k">Oui</span> si elle propose de recevoir les abonnements de vos autres box.</li>
   <li>Entrez vos clés dans Kuuma ST : elles ne passent pas par Kuuma Sync.</li>
 </ol>
+
+<h2 id="s4">4. Pour aller plus loin</h2>
+<ul class="plus">
+  <li><a href="tutos.html">Tutos de Kuuma</a> : épingler, organiser et régler le skin.</li>
+  <li><a href="musique.html">Kuuma Music</a> : radios, podcasts, YouTube et vos propres fichiers.</li>
+  <li><a href="kuumatv.html">Kuuma TV</a> : votre abonnement IPTV, en direct et à la demande.</li>
+  <li><a href="kuumasearch.html">Kuuma Search</a> : un titre tapé une fois, cherché partout.</li>
+  <li><a href="kuumameteo.html">Kuuma Météo</a> : la météo détaillée, les vigilances et le radar de pluie.</li>
+  <li><a href="kuumast.html">Kuuma ST</a> : des sous-titres français pour la VO.</li>
+  <li><a href="kuumadepannage.html">Kuuma Dépannage</a> : vérifier la box, faire le ménage, demander de l'aide.</li>
+  <li>Une question ? Le <a href="https://discord.gg/5cnYu4d6jN">Discord Kuuma</a>.</li>
+</ul>
 
 <hr>
 <p class="foot">Kuuma, Kuuma TV, Kuuma Music, Kuuma Search, Kuuma Météo, Kuuma ST, Kuuma Dépannage et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : <a href="https://ko-fi.com/kuumasensei">ko-fi.com/kuumasensei</a></p>

@@ -23,6 +23,16 @@
   a { color: var(--accent); }
   hr { border: 0; border-top: 1px solid #FFFFFF33; margin: 72px 0 0; }
   .foot { margin-top: 40px; }
+  .rappel { border: 2px solid var(--accent); border-radius: 14px; padding: 20px 24px; margin: 0 0 56px; font-size: 1.15em; }
+  .rappel p { margin: 0 0 8px; }
+  .rappel p:last-child { margin: 0; }
+  .sommaire { margin: 0 0 56px; }
+  .sommaire ul { list-style: none; padding-left: 0; margin: 8px 0 0; }
+  .sommaire ul ul { padding-left: 1.4em; margin: 6px 0 10px; }
+  .sommaire li { margin: 0 0 6px; }
+  .sommaire a { text-decoration: none; }
+  html { scroll-behavior: smooth; }
+  h2, h3 { scroll-margin-top: 16px; }
 </style>
 </head>
 <body>
@@ -31,13 +41,47 @@
 <h1>Kuuma TV</h1>
 <p class="intro">Votre abonnement IPTV dans un écran noir et or : télé en direct, films et séries. Pour Kodi 20 (Nexus) et Kodi 21 (Omega). Voir aussi le <a href="guide.html">guide d'installation</a>, les <a href="tutos.html">tutos de Kuuma</a> et le <a href="musique.html">tuto de Kuuma Music</a>.</p>
 
+<div class="rappel">
+<p><span class="k">Après chaque installation ou mise à jour : redémarrez Kodi.</span></p>
+<p>Quittez-le complètement, puis rouvrez-le. C'est ce qui règle la plupart des soucis.</p>
+</div>
 
-<h2>Pourquoi Kuuma TV</h2>
+<nav class="sommaire">
+<p class="k">Sommaire</p>
+<ul>
+  <li><a href="#s1">1. Pourquoi Kuuma TV</a></li>
+  <li><a href="#s2">2. Installer Kuuma TV</a></li>
+  <li><a href="#s3">3. Entrer votre abonnement</a>
+    <ul>
+      <li><a href="#s3a">a) Avec votre téléphone, le plus simple</a></li>
+      <li><a href="#s3b">b) Avec une adresse MAC</a></li>
+      <li><a href="#s3c">c) Sans téléphone</a></li>
+    </ul></li>
+  <li><a href="#s4">4. Regarder la télé</a>
+    <ul>
+      <li><a href="#s4a">a) Pendant une chaîne</a></li>
+      <li><a href="#s4b">b) Le programme télé</a></li>
+    </ul></li>
+  <li><a href="#s5">5. Films et séries</a>
+    <ul>
+      <li><a href="#s5a">a) Favoris et recherche</a></li>
+      <li><a href="#s5b">b) Trier les dossiers</a></li>
+    </ul></li>
+  <li><a href="#s6">6. Votre clé d'accès</a></li>
+  <li><a href="#s7">7. Profils et réglages</a></li>
+  <li><a href="#s8">8. Avec plusieurs box</a></li>
+  <li><a href="#s9">9. Si ça coince</a></li>
+</ul>
+</nav>
+
+
+
+<h2 id="s1">1. Pourquoi Kuuma TV</h2>
 <p>Allumer la télé, choisir une chaîne, zapper. Avec un abonnement IPTV, ce geste si simple se perd souvent dans des listes interminables et des réglages obscurs. Kuuma TV le remet au centre : trois onglets, vos chaînes, le programme à côté, et la télécommande qui répond.</p>
 <p><span class="k">Kuuma TV est un lecteur vide.</span> Il ne fournit ni chaîne, ni liste, ni abonnement : il lit celui que vous avez déjà. N'utilisez que des contenus auxquels vous avez droit.</p>
 
 
-<h2>1. Installer Kuuma TV</h2>
+<h2 id="s2">2. Installer Kuuma TV</h2>
 <p>Il faut d'abord le Dépôt Kuuma : voir le <a href="guide.html">guide d'installation</a>. Ensuite :</p>
 <ol>
   <li>Dans Kodi : <span class="k">Paramètres</span>, puis <span class="k">Extensions</span>, puis <span class="k">Installer depuis un dépôt</span>, puis <span class="k">Dépôt Kuuma</span>.</li>
@@ -48,10 +92,10 @@
 <p>Les mises à jour arrivent ensuite toutes seules.</p>
 
 
-<h2>2. Entrer votre abonnement</h2>
+<h2 id="s3">3. Entrer votre abonnement</h2>
 <p>Votre fournisseur vous a donné soit des identifiants (une adresse, un nom, un mot de passe), soit un lien M3U, soit l'adresse d'un portail avec une adresse MAC. Les trois conviennent.</p>
 
-<h3>Avec votre téléphone, le plus simple</h3>
+<h3 id="s3a">a) Avec votre téléphone, le plus simple</h3>
 <ol>
   <li>Mettez le téléphone sur le même wifi que la box.</li>
   <li>Au premier lancement de Kuuma TV, choisissez <span class="k">Avec mon téléphone (copier-coller)</span>. Un QR code s'affiche.</li>
@@ -62,19 +106,19 @@
 <p>Kodi vérifie l'abonnement et affiche vos chaînes. La page se ferme toute seule après l'envoi, ou au bout de cinq minutes.</p>
 <p><span class="k">Si Kodi tourne sur ce même téléphone ou sur une tablette</span> : touchez <span class="k">Ouvrir la page sur cet appareil</span>, collez, envoyez, puis retournez dans Kodi. L'envoi se termine à votre retour.</p>
 
-<h3>Avec une adresse MAC</h3>
+<h3 id="s3b">b) Avec une adresse MAC</h3>
 <p>Remplissez <span class="k">Adresse du serveur ou du portail</span> et <span class="k">Adresse MAC</span>, et laissez le nom et le mot de passe vides, sauf si votre fournisseur vous les a donnés aussi. À la télécommande, choisissez <span class="k">Un portail et une adresse MAC</span>.</p>
 <p>L'adresse MAC est celle que votre fournisseur a enregistrée pour vous. Elle ressemble à 00:1A:79:12:34:56.</p>
 
-<h3>Sans téléphone</h3>
+<h3 id="s3c">c) Sans téléphone</h3>
 <p>Choisissez <span class="k">Des identifiants</span> ou <span class="k">Un lien M3U</span> et tapez-les à la télécommande, ou <span class="k">Un fichier M3U</span> pour lire une liste posée sur une clé USB ou dans la mémoire de l'appareil.</p>
 <p><span class="k">Ne publiez jamais vos identifiants ni votre lien M3U</span> : toute personne qui les a peut se servir de votre abonnement.</p>
 
 
-<h2>3. Regarder la télé</h2>
+<h2 id="s4">4. Regarder la télé</h2>
 <p>En haut, trois onglets : <span class="k">TV en direct</span>, <span class="k">Films</span> et <span class="k">Séries</span>. À gauche, les catégories. À droite, les chaînes et le programme de celle que vous pointez.</p>
 
-<h3>Pendant une chaîne</h3>
+<h3 id="s4a">a) Pendant une chaîne</h3>
 <ul>
   <li><span class="k">Haut</span> ou <span class="k">Bas</span> : changer de chaîne.</li>
   <li><span class="k">Gauche</span> : revenir à la chaîne d'avant.</li>
@@ -85,11 +129,11 @@
 
 <p>Si une chaîne se fige, Kuuma TV la relance toute seule.</p>
 
-<h3>Le programme télé</h3>
+<h3 id="s4b">b) Le programme télé</h3>
 <p>Il s'affiche si votre fournisseur le donne. Depuis une chaîne, allez à droite pour parcourir la suite de la journée. Un appui sur <span class="k">OK</span> montre le résumé.</p>
 
 
-<h2>4. Films et séries</h2>
+<h2 id="s5">5. Films et séries</h2>
 <ul>
   <li><span class="k">OK</span> sur une affiche ouvre la fiche : résumé, acteurs, note du fournisseur.</li>
   <li>Un film arrêté en route propose <span class="k">Reprendre</span> là où vous étiez, ou <span class="k">Depuis le début</span>.</li>
@@ -98,7 +142,7 @@
 </ul>
 
 
-<h3>Favoris et recherche</h3>
+<h3 id="s5a">a) Favoris et recherche</h3>
 <ul>
   <li><span class="k">Appui long</span> sur une chaîne ou un titre : l'ajouter aux favoris, ou l'en retirer.</li>
   <li><span class="k">Recherche</span> porte sur l'onglet ouvert. La première recherche de la journée est plus longue, car Kuuma TV lit tout le catalogue. Les suivantes sont immédiates.</li>
@@ -108,7 +152,7 @@
 
 
 
-<h3>Trier les dossiers</h3>
+<h3 id="s5b">b) Trier les dossiers</h3>
 <p>Dans la colonne de gauche, un <span class="k">appui long</span> sur un dossier permet de l'ajouter aux dossiers favoris ou de le masquer.</p>
 <ul>
   <li><span class="k">Sélectionner plusieurs dossiers</span> : cochez avec OK, puis choisissez <span class="k">Valider</span> en haut, ou faites un appui long.</li>
@@ -117,7 +161,7 @@
   <li>Le tri est propre à chaque profil et à chaque abonnement. Masquer n'est pas un verrou : pour les catégories adultes, gardez le code.</li>
 </ul>
 
-<h2>5. Votre clé d'accès</h2>
+<h2 id="s6">6. Votre clé d'accès</h2>
 <p>En bas à droite de l'accueil, vous voyez la date d'expiration de l'abonnement, si le fournisseur la donne. Le bouton <span class="k">Recharger la clé</span> permet de :</p>
 <ul>
   <li><span class="k">Actualiser les chaînes, films et séries</span> ;</li>
@@ -128,14 +172,14 @@
 
 
 
-<h2>6. Profils et réglages</h2>
+<h2 id="s7">7. Profils et réglages</h2>
 <p><span class="k">Les profils</span> : le bouton en forme de personnage, en haut. Chacun a ses favoris et ses reprises. Vous pouvez les renommer et en ajouter.</p>
 <p><span class="k">Le code adulte</span> : les catégories pour adultes sont cachées d'office. Pour les voir, ouvrez les réglages, puis <span class="k">Afficher les catégories adultes</span>. Vous choisissez un code la première fois. Elles se cachent à nouveau quand on ferme Kuuma TV. Kuuma TV les reconnaît à leur nom : vérifiez qu'aucune ne passe au travers.</p>
 <p><span class="k">L'appli VPN</span> : Kodi ne fait pas de VPN lui-même. Sur Android et Fire TV, ce réglage ouvre l'appli VPN déjà installée sur l'appareil.</p>
 <p><span class="k">Le format du direct</span> : laissez <span class="k">Normal (TS)</span>. Essayez <span class="k">HLS</span> seulement si des chaînes ne passent pas.</p>
 
 
-<h2>7. Avec plusieurs box</h2>
+<h2 id="s8">8. Avec plusieurs box</h2>
 <p><a href="guide.html">Kuuma Sync</a> partage les profils, les favoris, les dossiers favoris ou masqués et les films et séries à reprendre. Il faut avoir ouvert Kuuma TV une première fois sur chaque box. Le code adulte et les dernières chaînes restent propres à chaque box.</p>
 <p>Il peut aussi partager l'abonnement : vous l'entrez une fois, les autres box le reçoivent. Kuuma TV vous le propose une fois sur chaque box. Sinon, activez <span class="k">Partager l'abonnement IPTV</span> dans les réglages de Kuuma Sync, sur chaque box concernée : celle qui envoie et celles qui reçoivent.</p>
 <ul>
@@ -146,7 +190,7 @@
 
 
 
-<h2>Si ça coince</h2>
+<h2 id="s9">9. Si ça coince</h2>
 <ul>
   <li><span class="k">«&nbsp;Le serveur refuse ces identifiants&nbsp;»</span> : vérifiez le nom, le mot de passe et les majuscules, puis la date de fin de l'abonnement.</li>
   <li><span class="k">«&nbsp;Le serveur ne répond pas&nbsp;»</span> : vérifiez l'adresse et la connexion internet. Le fournisseur est peut-être en panne : réessayez plus tard.</li>

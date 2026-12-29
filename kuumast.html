@@ -23,6 +23,16 @@
   a { color: var(--accent); }
   hr { border: 0; border-top: 1px solid #FFFFFF33; margin: 72px 0 0; }
   .foot { margin-top: 40px; }
+  .rappel { border: 2px solid var(--accent); border-radius: 14px; padding: 20px 24px; margin: 0 0 56px; font-size: 1.15em; }
+  .rappel p { margin: 0 0 8px; }
+  .rappel p:last-child { margin: 0; }
+  .sommaire { margin: 0 0 56px; }
+  .sommaire ul { list-style: none; padding-left: 0; margin: 8px 0 0; }
+  .sommaire ul ul { padding-left: 1.4em; margin: 6px 0 10px; }
+  .sommaire li { margin: 0 0 6px; }
+  .sommaire a { text-decoration: none; }
+  html { scroll-behavior: smooth; }
+  h2, h3 { scroll-margin-top: 16px; }
 </style>
 </head>
 <body>
@@ -31,13 +41,42 @@
 <h1>Kuuma ST</h1>
 <p class="intro">Des sous-titres français pour les vidéos en VO, trouvés ou traduits pendant que vous regardez. Pour Kodi 20 (Nexus) et Kodi 21 (Omega). Voir aussi le <a href="guide.html">guide d'installation</a> et les <a href="tutos.html">tutos de Kuuma</a>.</p>
 
+<div class="rappel">
+<p><span class="k">Après chaque installation ou mise à jour : redémarrez Kodi.</span></p>
+<p>Quittez-le complètement, puis rouvrez-le. C'est ce qui règle la plupart des soucis.</p>
+</div>
 
-<h2>Pourquoi Kuuma ST</h2>
+<nav class="sommaire">
+<p class="k">Sommaire</p>
+<ul>
+  <li><a href="#s1">1. Pourquoi Kuuma ST</a></li>
+  <li><a href="#s2">2. Installer Kuuma ST</a></li>
+  <li><a href="#s3">3. Créer vos clés gratuites</a>
+    <ul>
+      <li><a href="#s3a">a) OpenSubtitles</a></li>
+      <li><a href="#s3b">b) Gemini</a></li>
+      <li><a href="#s3c">c) Facultatif</a></li>
+    </ul></li>
+  <li><a href="#s4">4. Entrer vos clés dans Kodi</a></li>
+  <li><a href="#s5">5. Regarder une vidéo en VO</a>
+    <ul>
+      <li><a href="#s5a">a) Si rien ne se lance</a></li>
+      <li><a href="#s5b">b) Recaler ou changer</a></li>
+    </ul></li>
+  <li><a href="#s6">6. Les réglages</a></li>
+  <li><a href="#s7">7. Bon à savoir</a></li>
+  <li><a href="#s8">8. Si ça coince</a></li>
+</ul>
+</nav>
+
+
+
+<h2 id="s1">1. Pourquoi Kuuma ST</h2>
 <p>Une série qui n'existe qu'en VO, un film sans version française : Kuuma ST cherche des sous-titres français pour la vidéo que vous regardez. S'il n'en trouve pas, il en prend dans une autre langue et les traduit pendant que vous regardez.</p>
 <p>Il marche avec Kuuma TV et avec les vidéos des autres extensions, sauf YouTube et la télé en direct.</p>
 
 
-<h2>1. Installer Kuuma ST</h2>
+<h2 id="s2">2. Installer Kuuma ST</h2>
 <p>Il faut d'abord le Dépôt Kuuma : voir le <a href="guide.html">guide d'installation</a>. Ensuite :</p>
 <ol>
   <li>Dans Kodi : <span class="k">Paramètres</span>, puis <span class="k">Extensions</span>, puis <span class="k">Installer depuis un dépôt</span>, puis <span class="k">Dépôt Kuuma</span>.</li>
@@ -46,10 +85,10 @@
 <p>Kuuma ST se trouve ensuite dans <span class="k">Programmes</span>.</p>
 
 
-<h2>2. Créer vos clés gratuites</h2>
+<h2 id="s3">3. Créer vos clés gratuites</h2>
 <p>Kuuma ST utilise vos propres comptes. Il en faut deux : OpenSubtitles pour trouver les sous-titres, Gemini pour les traduire. Faites-le sur votre téléphone ou un ordinateur, c'est plus simple.</p>
 
-<h3>OpenSubtitles</h3>
+<h3 id="s3a">a) OpenSubtitles</h3>
 <ol>
   <li>Créez un compte gratuit sur <span class="adr">opensubtitles.com</span>.</li>
   <li>Dans votre profil, ouvrez la partie <span class="k">API consumers</span>. Ce n'est pas la même chose que «&nbsp;API token&nbsp;».</li>
@@ -57,19 +96,19 @@
   <li>Copiez la clé API affichée. Gardez aussi votre <span class="k">nom d'utilisateur</span> (pas l'adresse mail) et votre mot de passe.</li>
 </ol>
 
-<h3>Gemini</h3>
+<h3 id="s3b">b) Gemini</h3>
 <ol>
   <li>Ouvrez <span class="adr">aistudio.google.com/apikey</span> et connectez-vous avec un compte Google.</li>
   <li>Choisissez <span class="k">Créer une clé API</span>, puis copiez-la.</li>
   <li>Si on vous propose d'activer la facturation, refusez : l'offre gratuite suffit pour commencer.</li>
 </ol>
 
-<h3>Facultatif</h3>
+<h3 id="s3c">c) Facultatif</h3>
 <p><span class="k">SubDL</span> et <span class="k">SubSource</span> donnent d'autres sous-titres, avec une clé gratuite sur chaque site. <span class="k">DeepL</span> peut traduire à la place de Gemini.</p>
 <p><span class="k">N'envoyez jamais vos clés à quelqu'un</span>, et ne les montrez pas sur une capture d'écran.</p>
 
 
-<h2>3. Entrer vos clés dans Kodi</h2>
+<h2 id="s4">4. Entrer vos clés dans Kodi</h2>
 <ol>
   <li>Mettez le téléphone sur le même wifi que la box.</li>
   <li>Ouvrez <span class="k">Kuuma ST</span>, puis <span class="k">Entrer mes clés avec mon téléphone</span>. Un QR code s'affiche.</li>
@@ -79,7 +118,7 @@
 <p>Pour vérifier plus tard : <span class="k">Kuuma ST</span>, puis <span class="k">Vérifier mes clés</span>. Chaque vérification compte pour un téléchargement dans votre limite du jour.</p>
 
 
-<h2>4. Regarder une vidéo en VO</h2>
+<h2 id="s5">5. Regarder une vidéo en VO</h2>
 <p>Lancez la vidéo, c'est tout. Si elle est indiquée en VO, Kuuma ST cherche tout seul au bout de quelques secondes, et vous prévient :</p>
 <ul>
   <li><span class="k">«&nbsp;Sous-titres français affichés&nbsp;»</span> : c'est prêt.</li>
@@ -87,11 +126,11 @@
 </ul>
 <p>Les sous-titres sont gardés sur l'appareil : si vous reprenez la même vidéo, ils reviennent sans nouvelle recherche.</p>
 
-<h3>Si rien ne se lance</h3>
+<h3 id="s5a">a) Si rien ne se lance</h3>
 <p>Beaucoup de vidéos n'indiquent pas leur langue. Lancez alors la recherche vous-même : pendant la vidéo, ouvrez le menu des sous-titres de Kodi, puis <span class="k">Télécharger des sous-titres</span>, et choisissez <span class="k">Kuuma ST</span>.</p>
 <p>Vous pouvez aussi activer <span class="k">Chercher aussi quand la langue n'est pas indiquée</span> dans les réglages. Des vidéos déjà en français pourront alors recevoir des sous-titres.</p>
 
-<h3>Recaler ou changer</h3>
+<h3 id="s5b">b) Recaler ou changer</h3>
 <p>Quand Kuuma ST affiche ses sous-titres, la première ligne de cette liste s'appelle <span class="k">Kuuma</span>. Elle ouvre son menu :</p>
 <ul>
   <li><span class="k">Recaler</span> : le texte arrive trop tôt, touche droite. Trop tard, touche gauche.</li>
@@ -101,7 +140,7 @@
 </ul>
 
 
-<h2>5. Les réglages</h2>
+<h2 id="s6">6. Les réglages</h2>
 <ul>
   <li><span class="k">Chercher tout seul quand la vidéo est en VO</span> : à couper si vous préférez lancer la recherche vous-même.</li>
   <li><span class="k">Traduire quand il n'y a pas de version française</span>.</li>
@@ -110,7 +149,7 @@
 </ul>
 
 
-<h2>Bon à savoir</h2>
+<h2 id="s7">7. Bon à savoir</h2>
 <ul>
   <li>Chaque service a une limite gratuite par jour.</li>
   <li>La traduction est automatique : elle peut se tromper.</li>
@@ -120,7 +159,7 @@
 </ul>
 
 
-<h2>Si ça coince</h2>
+<h2 id="s8">8. Si ça coince</h2>
 <ul>
   <li><span class="k">«&nbsp;Ajoute d'abord une clé gratuite dans les réglages&nbsp;»</span> : aucune clé n'est enregistrée sur cette box.</li>
   <li><span class="k">«&nbsp;OpenSubtitles refuse la connexion&nbsp;»</span> : mettez le nom d'utilisateur, pas l'adresse mail, et vérifiez le mot de passe.</li>
