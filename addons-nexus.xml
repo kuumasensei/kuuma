@@ -171,7 +171,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="service.kuuma.pack" version="1.0.7" name="Pack Kuuma" provider-name="Kuuma">
+<addon id="service.kuuma.pack" version="1.0.8" name="Pack Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -180,7 +180,7 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>service.kuuma.pack-1.0.7.zip</path>
+    <path>service.kuuma.pack-1.0.8.zip</path>
     <summary lang="fr_FR">Installe en une fois le Dépôt Kuuma, le skin Kuuma et les extensions de ton choix</summary>
     <summary lang="en_GB">Installs the Kuuma repository, the Kuuma skin and the add-ons you choose, in one go</summary>
     <description lang="fr_FR">Le Pack Kuuma s'ouvre tout seul après son installation. Tu choisis Installer ou Mettre à jour, tu coches ce que tu veux (Kuuma, Kuuma Music, Kuuma Search, Kuuma Météo, Kuuma Sync, Kuuma Dépannage, Kuuma TV, Kuuma ST), il installe le Dépôt Kuuma puis tout le reste, et te rappelle de redémarrer Kodi. Pour le relancer : avec Kuuma, rangée Extensions tout en bas de l'accueil ; sinon Extensions, puis Extensions de programmes.</description>
