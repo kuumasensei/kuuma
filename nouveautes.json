@@ -1,0 +1,15 @@
+[
+ {"date": "2026-12-30", "changements": [
+  "Kuuma 1.9.6 : nouvelle entrée « Quoi de neuf » tout en bas du menu, avec la liste des nouveautés.",
+  "Pack Kuuma 1.2.0 : un petit message vous prévient quand une mise à jour de Kuuma vous attend.",
+  "Recherche TV 1.1.1 : rangez les sources dans l'ordre de votre choix (Monter, Descendre, Mettre en premier).",
+  "Recherche TV 1.1.0 : ajoutez la recherche de vos autres extensions, et masquez les sources dont vous ne vous servez pas."
+ ]},
+ {"date": "2026-12-29", "changements": [
+  "Kuuma 1.9.5 : sélection renforcée, fond assombri, fond Kuuma flouté et vitesse des animations, dans les Options Kuuma.",
+  "Kuuma TV 1.6.0 : une seule ligne par chaîne (SD, HD et FHD regroupées), avec la qualité de votre choix.",
+  "Pack Kuuma 1.1.0 : YouTube 8 s'installe depuis le Dépôt Kuuma, pour les morceaux de Kuuma Music.",
+  "Kuuma 1.9.4 : dans les fenêtres Oui / Non, c'est le bon bouton qui est choisi au départ.",
+  "Pack Kuuma 1.0.9 : il demande de redémarrer Kodi au bon moment, puis se rouvre tout seul."
+ ]}
+]

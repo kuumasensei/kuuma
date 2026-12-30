@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="1.9.5" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="1.9.6" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.16.0"/>
   </requires>
@@ -30,7 +30,7 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-1.9.5-kodi20.zip</path>
+    <path>skin.kuuma-1.9.6-kodi20.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
@@ -179,7 +179,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="service.kuuma.pack" version="1.1.0" name="Pack Kuuma" provider-name="Kuuma">
+<addon id="service.kuuma.pack" version="1.2.0" name="Pack Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -188,13 +188,13 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>service.kuuma.pack-1.1.0.zip</path>
     <summary lang="fr_FR">Installe en une fois le Dépôt Kuuma, le skin Kuuma et les extensions de ton choix</summary>
     <summary lang="en_GB">Installs the Kuuma repository, the Kuuma skin and the add-ons you choose, in one go</summary>
-    <description lang="fr_FR">Après son installation, le Pack Kuuma demande de redémarrer Kodi, puis s'ouvre tout seul au démarrage suivant. Tu choisis Installer ou Mettre à jour, tu coches ce que tu veux (Kuuma, Kuuma Music et YouTube pour ses morceaux, Kuuma Search, Kuuma Météo, Kuuma Sync, Kuuma Dépannage, Kuuma TV, Kuuma ST), il installe le Dépôt Kuuma puis tout le reste, et te rappelle de redémarrer Kodi. Pour le relancer : avec Kuuma, rangée Extensions tout en bas de l'accueil ; sinon Extensions, puis Extensions de programmes.</description>
+    <description lang="fr_FR">Après son installation, le Pack Kuuma demande de redémarrer Kodi, puis s'ouvre tout seul au démarrage suivant. Tu choisis Installer ou Mettre à jour, tu coches ce que tu veux (Kuuma, Kuuma Music et YouTube pour ses morceaux, Kuuma Search, Kuuma Météo, Kuuma Sync, Kuuma Dépannage, Kuuma TV, Kuuma ST), il installe le Dépôt Kuuma puis tout le reste, et te rappelle de redémarrer Kodi. Il te prévient quand une mise à jour de Kuuma t'attend, et montre la liste des nouveautés (Quoi de neuf). Pour le relancer : avec Kuuma, rangée Extensions tout en bas de l'accueil ; sinon Extensions, puis Extensions de programmes.</description>
     <description lang="en_GB">After installation, Pack Kuuma asks you to restart Kodi, then opens by itself at the next start. Tick what you want, it installs the Kuuma repository and everything else, then reminds you to restart Kodi. To run it again: with Kuuma, Add-ons row at the bottom of the home screen; otherwise Add-ons, then Program add-ons.</description>
     <platform>all</platform>
     <license>Personal use</license>
+    <path>service.kuuma.pack-1.2.0.zip</path>
   </extension>
 </addon>
 </addons>
