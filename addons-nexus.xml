@@ -92,23 +92,31 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="plugin.video.kuuma.search" version="1.0.1" name="Kuuma Search" provider-name="Kuuma">
+<addon id="plugin.video.kuuma.search" version="1.1.0" name="Kuuma Search" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
   <extension point="xbmc.python.pluginsource" library="default.py">
     <provides>video</provides>
   </extension>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.main">
+      <item library="context.py">
+        <label>Valider pour Recherche TV</label>
+        <visible>String.IsEqual(Window(10000).Property(KuumaSearch.Capture),1)</visible>
+      </item>
+    </menu>
+  </extension>
   <extension point="xbmc.addon.metadata">
-    <path>plugin.video.kuuma.search-1.0.1.zip</path>
     <summary lang="fr_FR">Tape un titre une seule fois et ouvre la recherche dans l'extension de ton choix</summary>
     <summary lang="en_GB">Type a title once and open the search in the add-on you choose</summary>
-    <description lang="fr_FR">Kuuma Search ouvre la recherche de France TV, Arte, TF1+, M6+ et RMC (par Catch-up TV &amp; More), de YouTube et de Kuuma TV, avec le titre déjà rempli. Seules les extensions installées apparaissent.</description>
-    <description lang="en_GB">Kuuma Search opens the search of France TV, Arte, TF1+, M6+ and RMC (through Catch-up TV &amp; More), YouTube and Kuuma TV with the title already filled in. Only installed add-ons are shown.</description>
+    <description lang="fr_FR">Kuuma Search ouvre la recherche de France TV, Arte, TF1+, M6+ et RMC (par Catch-up TV &amp; More), de YouTube et de Kuuma TV, avec le titre déjà rempli. Seules les extensions installées apparaissent. Dans « Mes sources », vous pouvez ajouter la recherche de n'importe quelle autre extension.</description>
+    <description lang="en_GB">Kuuma Search opens the search of France TV, Arte, TF1+, M6+ and RMC (through Catch-up TV &amp; More), YouTube and Kuuma TV with the title already filled in. Only installed add-ons are shown. In « Mes sources », you can add the search of any other add-on.</description>
     <disclaimer lang="fr_FR">Kuuma Search ne contient et n'héberge aucune vidéo. Il ouvre des extensions indépendantes, sans lien avec leurs auteurs ni avec les chaînes. Un compte gratuit peut être demandé par certaines chaînes.</disclaimer>
     <disclaimer lang="en_GB">Kuuma Search contains and hosts no video. It opens independent add-ons and is not affiliated with their authors or with the channels. Some channels may require a free account.</disclaimer>
     <platform>all</platform>
     <license>Personal use</license>
+    <path>plugin.video.kuuma.search-1.1.0.zip</path>
   </extension>
 </addon>
 <addon id="service.subtitles.kuuma" version="1.0.5" name="Kuuma ST" provider-name="Kuuma">
