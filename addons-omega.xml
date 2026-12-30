@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="1.9.7" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="1.9.8" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.17.0"/>
   </requires>
@@ -30,7 +30,7 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-1.9.7-kodi21.zip</path>
+    <path>skin.kuuma-1.9.8-kodi21.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
@@ -92,7 +92,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="plugin.video.kuuma.search" version="1.2.0" name="Kuuma Search" provider-name="Kuuma">
+<addon id="plugin.video.kuuma.search" version="1.2.1" name="Kuuma Search" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -116,10 +116,10 @@
     <disclaimer lang="en_GB">Kuuma Search contains and hosts no video. It opens independent add-ons and is not affiliated with their authors or with the channels. Some channels may require a free account.</disclaimer>
     <platform>all</platform>
     <license>Personal use</license>
-    <path>plugin.video.kuuma.search-1.2.0.zip</path>
+    <path>plugin.video.kuuma.search-1.2.1.zip</path>
   </extension>
 </addon>
-<addon id="service.subtitles.kuuma" version="1.0.5" name="Kuuma ST" provider-name="Kuuma">
+<addon id="service.subtitles.kuuma" version="1.0.6" name="Kuuma ST" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -129,7 +129,7 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>service.subtitles.kuuma-1.0.5.zip</path>
+    <path>service.subtitles.kuuma-1.0.6.zip</path>
     <summary lang="fr_FR">Des sous-titres français pour les vidéos en VO, trouvés ou traduits</summary>
     <summary lang="en_GB">French subtitles for foreign-language videos, found or translated</summary>
     <description lang="fr_FR">Kuuma ST cherche un sous-titre français pour la vidéo en cours, quelle que soit l'extension. S'il n'y en a pas, il en prend un dans une autre langue et le traduit pendant que tu regardes. Il faut un compte gratuit OpenSubtitles, SubDL ou SubSource, et une clé Gemini ou DeepL pour la traduction.</description>
@@ -159,7 +159,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="script.kuuma.meteo" version="1.1.1" name="Kuuma Météo" provider-name="Kuuma">
+<addon id="script.kuuma.meteo" version="1.1.2" name="Kuuma Météo" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -168,7 +168,7 @@
   </extension>
   <extension point="xbmc.python.weather" library="weather.py"/>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.meteo-1.1.1.zip</path>
+    <path>script.kuuma.meteo-1.1.2.zip</path>
     <summary lang="fr_FR">La météo détaillée, dans un écran noir et doré : pluie des 6 prochaines heures, 10 jours, vigilances, air et pollens, radar de pluie</summary>
     <summary lang="en_GB">Detailed weather in a black and gold screen: rain for the next 6 hours, 10 days, warnings, air and pollen, rain radar</summary>
     <description lang="fr_FR">Kuuma Météo : température, vent, humidité, pression, pluie quart d'heure par quart d'heure, prévisions sur 48 heures et 10 jours, indice de confiance, qualité de l'air, pollens, soleil, lune, vigilances et radar de pluie. Sans compte ni clé. Donne aussi la température en haut de l'accueil du skin.</description>
