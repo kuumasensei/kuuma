@@ -92,7 +92,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="plugin.video.kuuma.search" version="1.1.0" name="Kuuma Search" provider-name="Kuuma">
+<addon id="plugin.video.kuuma.search" version="1.1.1" name="Kuuma Search" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -116,7 +116,7 @@
     <disclaimer lang="en_GB">Kuuma Search contains and hosts no video. It opens independent add-ons and is not affiliated with their authors or with the channels. Some channels may require a free account.</disclaimer>
     <platform>all</platform>
     <license>Personal use</license>
-    <path>plugin.video.kuuma.search-1.1.0.zip</path>
+    <path>plugin.video.kuuma.search-1.1.1.zip</path>
   </extension>
 </addon>
 <addon id="service.subtitles.kuuma" version="1.0.5" name="Kuuma ST" provider-name="Kuuma">
