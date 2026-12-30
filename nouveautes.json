@@ -2,6 +2,7 @@
  {
   "date": "2026-12-30",
   "changements": [
+   "Kuuma TV 1.8.2 : avec une adresse MAC, Kuuma TV essaie toutes les portes du portail avant de refuser, comme les applis MAG.",
    "Kuuma TV 1.8.1 : les portails à adresse MAC qui demandent le numéro de série et l'identifiant de la box sont maintenant acceptés, comme dans les applis MAG. En cas de refus, la raison est notée pour Kuuma Dépannage.",
    "Kuuma TV 1.8.0 : la saisie facile a maintenant un onglet par sorte d'abonnement (Xtream, M3U, Stalker, Enigma2), avec seulement les cases utiles. Nouveau : votre récepteur satellite ou TNT sous Enigma2 (Dreambox, VU+…) devient un abonnement, avec ses bouquets et son programme télé.",
    "Kuuma Sync 1.2.2 : partage aussi le récepteur Enigma2 entre les box de la maison.",
