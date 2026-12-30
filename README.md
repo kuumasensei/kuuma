@@ -267,21 +267,26 @@ Il faut d'abord le Dépôt Kuuma : voir le [guide d'installation](https://kuumas
 Les mises à jour arrivent ensuite toutes seules.
 
 ### Entrer votre abonnement
-Votre fournisseur vous a donné soit des identifiants (une adresse, un nom, un mot de passe), soit un lien M3U, soit l'adresse d'un portail avec une adresse MAC. Les trois conviennent.
+Kuuma TV accepte quatre sortes d'abonnement : des identifiants (Xtream : une adresse, un nom, un mot de passe), un lien M3U, un portail avec une adresse MAC (Stalker), ou votre propre récepteur satellite ou TNT sous Enigma2.
 
 #### Avec votre téléphone, le plus simple
 1. Mettez le téléphone sur le même wifi que la box.
-2. Au premier lancement de Kuuma TV, choisissez **Avec mon téléphone (copier-coller)**. Un QR code s'affiche.
+2. Au premier lancement de Kuuma TV, choisissez **Avec mon téléphone (saisie facile)**. Un QR code s'affiche.
 3. Scannez-le avec l'appareil photo du téléphone. Une page s'ouvre.
-4. Collez le lien, ou bien l'adresse avec les identifiants ou l'adresse MAC, puis **Envoyer à Kodi**.
+4. En haut de la page, touchez l'onglet de votre abonnement : **Xtream**, **M3U**, **Stalker** ou **Enigma2**. Seules les cases utiles s'affichent.
+5. Remplissez-les, puis **Envoyer à Kodi**.
 
 Kodi vérifie l'abonnement et affiche vos chaînes. La page se ferme toute seule après l'envoi, ou au bout de cinq minutes.
 
-**Si Kodi tourne sur ce même téléphone ou sur une tablette** : touchez **Ouvrir la page sur cet appareil**, collez, envoyez, puis retournez dans Kodi. L'envoi se termine à votre retour.
+**Si Kodi tourne sur ce même téléphone ou sur une tablette** : touchez **Ouvrir la page sur cet appareil**, remplissez, envoyez, puis retournez dans Kodi. L'envoi se termine à votre retour.
 
 #### Avec une adresse MAC
 
-Remplissez **Adresse du serveur ou du portail** et **Adresse MAC**, et laissez le nom et le mot de passe vides, sauf si votre fournisseur vous les a donnés aussi. À la télécommande, choisissez **Un portail et une adresse MAC**.
+Dans l'onglet **Stalker**, remplissez **Adresse du portail** et **Adresse MAC**. Laissez le nom et le mot de passe vides, sauf si votre fournisseur vous les a donnés aussi. À la télécommande, choisissez **Portail et adresse MAC**.
+
+#### Avec votre récepteur Enigma2
+
+Un démodulateur satellite ou TNT sous Enigma2 (Dreambox, VU+, Zgemma, Octagon…), allumé ou en veille simple, avec son interface web OpenWebif active. Dans l'onglet **Enigma2**, tapez son adresse sur votre réseau, par exemple **http://192.168.1.20**. Le nom et le mot de passe ne servent que si son accès web est protégé. À la télécommande : **Récepteur Enigma2 (démodulateur de la maison)**. Chaque bouquet devient une catégorie.
 
 L'adresse MAC est celle que votre fournisseur a enregistrée pour vous. Elle ressemble à 00:1A:79:12:34:56.
 

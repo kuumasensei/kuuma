@@ -39,7 +39,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="service.kuumasync" name="Kuuma Sync" version="1.2.1" provider-name="Kuuma">
+<addon id="service.kuumasync" name="Kuuma Sync" version="1.2.2" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -53,7 +53,7 @@
     <description lang="fr_FR">Garde le même suivi (déjà vu, reprise) pour Catch-up TV et vStream, les mêmes favoris Catch-up TV, les mêmes favoris Kodi, les mêmes réglages Kuuma, la même musique (Kuuma Music) et les mêmes villes (Kuuma Météo), les mêmes sources de Recherche TV sur toutes tes box. Les données passent par un gist GitHub privé, chiffré avec ton mot de passe.</description>
     <description lang="en_GB">Keeps the same watched state, resume points, favourites, Kuuma settings and Kuuma Music lists on all your boxes, through an encrypted private GitHub gist.</description>
     <platform>all</platform>
-    <path>service.kuumasync-1.2.1.zip</path>
+    <path>service.kuumasync-1.2.2.zip</path>
   </extension>
 </addon>
 <addon id="script.kuuma.music" version="1.3.3" name="Kuuma Music" provider-name="Kuuma">
@@ -73,7 +73,7 @@
     <license>Personal use</license>
   </extension>
 </addon>
-<addon id="script.kuuma.tv" version="1.7.2" name="Kuuma TV" provider-name="Kuuma">
+<addon id="script.kuuma.tv" version="1.8.0" name="Kuuma TV" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -81,7 +81,7 @@
     <provides>video executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.tv-1.7.2.zip</path>
+    <path>script.kuuma.tv-1.8.0.zip</path>
     <summary lang="fr_FR">Lecteur IPTV noir et doré : TV en direct, films et séries de ton abonnement</summary>
     <summary lang="en_GB">Black and gold IPTV player: live TV, films and series from your own subscription</summary>
     <description lang="fr_FR">Kuuma TV lit l'abonnement que tu possèdes déjà : identifiants, lien M3U, ou portail avec adresse MAC. TV en direct, programme TV en grille, une seule ligne par chaîne quelle que soit sa qualité (SD, HD, FHD), films, séries, favoris, reprise et code pour les catégories adultes.</description>

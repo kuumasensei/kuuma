@@ -54,8 +54,9 @@
   <li><a href="#s3">3. Entrer votre abonnement</a>
     <ul>
       <li><a href="#s3a">a) Avec votre téléphone, le plus simple</a></li>
-      <li><a href="#s3b">b) Avec une adresse MAC</a></li>
-      <li><a href="#s3c">c) Sans téléphone</a></li>
+      <li><a href="#s3b">b) Avec une adresse MAC (Stalker)</a></li>
+      <li><a href="#s3e">c) Avec votre récepteur Enigma2</a></li>
+      <li><a href="#s3c">d) Sans téléphone</a></li>
     </ul></li>
   <li><a href="#s4">4. Regarder la télé</a>
     <ul>
@@ -95,25 +96,37 @@
 
 
 <h2 id="s3">3. Entrer votre abonnement</h2>
-<p>Votre fournisseur vous a donné soit des identifiants (une adresse, un nom, un mot de passe), soit un lien M3U, soit l'adresse d'un portail avec une adresse MAC. Les trois conviennent.</p>
+<p>Kuuma TV accepte quatre sortes d'abonnement : des identifiants (Xtream : une adresse, un nom, un mot de passe), un lien M3U, un portail avec une adresse MAC (Stalker), ou votre propre récepteur satellite ou TNT sous Enigma2.</p>
 
 <h3 id="s3a">a) Avec votre téléphone, le plus simple</h3>
 <ol>
   <li>Mettez le téléphone sur le même wifi que la box.</li>
-  <li>Au premier lancement de Kuuma TV, choisissez <span class="k">Avec mon téléphone (copier-coller)</span>. Un QR code s'affiche.</li>
+  <li>Au premier lancement de Kuuma TV, choisissez <span class="k">Avec mon téléphone (saisie facile)</span>. Un QR code s'affiche.</li>
   <li>Scannez-le avec l'appareil photo du téléphone. Une page s'ouvre.</li>
-  <li>Collez le lien, ou bien l'adresse avec les identifiants ou l'adresse MAC, puis <span class="k">Envoyer à Kodi</span>.</li>
+  <li>En haut de la page, touchez l'onglet qui correspond à votre abonnement : <span class="k">Xtream</span>, <span class="k">M3U</span>, <span class="k">Stalker</span> ou <span class="k">Enigma2</span>. Seules les cases utiles s'affichent.</li>
+  <li>Remplissez-les, puis <span class="k">Envoyer à Kodi</span>.</li>
 </ol>
 
-<p>Kodi vérifie l'abonnement et affiche vos chaînes. La page se ferme toute seule après l'envoi, ou au bout de cinq minutes.</p>
-<p><span class="k">Si Kodi tourne sur ce même téléphone ou sur une tablette</span> : touchez <span class="k">Ouvrir la page sur cet appareil</span>, collez, envoyez, puis retournez dans Kodi. L'envoi se termine à votre retour.</p>
+<p>Kodi vérifie aussitôt l'abonnement et affiche vos chaînes. La page se ferme toute seule après l'envoi, ou au bout de cinq minutes.</p>
+<p>Dans chaque onglet, deux cases sont facultatives : <span class="k">Nom de l'abonnement</span>, pour le reconnaître s'il y en a plusieurs, et <span class="k">Lien du programme télé (XMLTV)</span>, si votre fournisseur vous en a donné un.</p>
+<p><span class="k">Si Kodi tourne sur ce même téléphone ou sur une tablette</span> : touchez <span class="k">Ouvrir la page sur cet appareil</span>, remplissez, envoyez, puis retournez dans Kodi. L'envoi se termine à votre retour.</p>
 
-<h3 id="s3b">b) Avec une adresse MAC</h3>
-<p>Remplissez <span class="k">Adresse du serveur ou du portail</span> et <span class="k">Adresse MAC</span>, et laissez le nom et le mot de passe vides, sauf si votre fournisseur vous les a donnés aussi. À la télécommande, choisissez <span class="k">Un portail et une adresse MAC</span>.</p>
+<h3 id="s3b">b) Avec une adresse MAC (Stalker)</h3>
+<p>Dans l'onglet <span class="k">Stalker</span>, remplissez <span class="k">Adresse du portail</span> et <span class="k">Adresse MAC</span>. Laissez le nom et le mot de passe vides, sauf si votre fournisseur vous les a donnés aussi. À la télécommande, choisissez <span class="k">Portail et adresse MAC</span>.</p>
 <p>L'adresse MAC est celle que votre fournisseur a enregistrée pour vous. Elle ressemble à 00:1A:79:12:34:56.</p>
 
-<h3 id="s3c">c) Sans téléphone</h3>
-<p>Choisissez <span class="k">Des identifiants</span> ou <span class="k">Un lien M3U</span> et tapez-les à la télécommande, ou <span class="k">Un fichier M3U</span> pour lire une liste posée sur une clé USB ou dans la mémoire de l'appareil.</p>
+<h3 id="s3e">c) Avec votre récepteur Enigma2</h3>
+<p>Si vous avez un démodulateur satellite ou TNT sous Enigma2 (Dreambox, VU+, Zgemma, Octagon…), Kuuma TV peut afficher ses chaînes et son programme télé sur toutes les box de la maison.</p>
+<ul>
+  <li>Le récepteur doit être allumé ou en veille simple (pas en veille profonde), et son interface web, OpenWebif, active.</li>
+  <li>Dans l'onglet <span class="k">Enigma2</span>, tapez l'adresse du récepteur sur votre réseau, par exemple <span class="k">http://192.168.1.20</span>. Vous la trouvez dans les réglages réseau du récepteur.</li>
+  <li>Le nom et le mot de passe ne servent que si l'accès web du récepteur est protégé.</li>
+  <li>À la télécommande, choisissez <span class="k">Récepteur Enigma2 (démodulateur de la maison)</span>.</li>
+</ul>
+<p>Chaque bouquet du récepteur devient une catégorie, dans le même ordre. Avec un seul tuner, une seule chaîne peut être regardée à la fois quand les chaînes sont sur des fréquences différentes.</p>
+
+<h3 id="s3c">d) Sans téléphone</h3>
+<p>Choisissez <span class="k">Identifiants</span>, <span class="k">Lien M3U</span> ou <span class="k">Récepteur Enigma2</span> et tapez-les à la télécommande, ou <span class="k">Fichier M3U</span> pour lire une liste posée sur une clé USB ou dans la mémoire de l'appareil.</p>
 <p><span class="k">Ne publiez jamais vos identifiants ni votre lien M3U</span> : toute personne qui les a peut se servir de votre abonnement.</p>
 
 
