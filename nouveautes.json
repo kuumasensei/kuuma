@@ -2,6 +2,7 @@
  {
   "date": "2026-12-30",
   "changements": [
+   "Kuuma 1.9.9 et Kuuma Sync 1.2.1 : nouvelles icônes, dans le même style que les autres extensions.",
    "Kuuma Sync 1.2.0 : partage aussi Kuuma ST (ses choix, et ses clés si vous activez « Partager les clés de Kuuma ST »), ainsi que quelques choix de Kuuma TV, Kuuma Music et Kuuma Météo.",
    "Saisie par téléphone (QR code) ajoutée dans Kuuma Météo 1.1.2 (ville, clé CARTO), Recherche TV 1.2.1 (titre, nom, lien d'image), Kuuma ST 1.0.6 (correction du titre) et Kuuma 1.9.8 (nom et image d'une tuile).",
    "Kuuma 1.9.7 : changez l'image d'une tuile de la rangée Extensions (Options Kuuma, Rangée Extensions).",
