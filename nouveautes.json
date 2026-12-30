@@ -2,6 +2,7 @@
  {
   "date": "2026-12-30",
   "changements": [
+   "Kuuma TV 1.7.2 : sur téléphone et tablette, des flèches font défiler les chaînes du Programme TV, et toucher une case plus tard fait avancer la grille. Dans les réglages, « Programme télé (XMLTV) » accepte aussi un fichier posé sur l'appareil, pour compléter les chaînes sans programme.",
    "Kuuma TV 1.7.1 : le Programme TV répond aussi au doigt sur téléphone et tablette. Toucher une case la choisit, la toucher encore lance la chaîne. La molette et les glissés font défiler la grille.",
    "Kuuma TV 1.7.0 : nouvel onglet « Programme TV », une grille des programmes avec accès direct à la chaîne. Un lien XMLTV peut compléter le programme de tout abonnement (Recharger la clé). Les chaînes en FHD+ rejoignent aussi le regroupement des qualités.",
    "Kuuma 1.9.9 et Kuuma Sync 1.2.1 : nouvelles icônes, dans le même style que les autres extensions.",
