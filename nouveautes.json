@@ -2,6 +2,7 @@
  {
   "date": "2026-12-30",
   "changements": [
+   "Kuuma TV 1.8.6 : avec une adresse MAC, Kuuma TV termine la présentation en deux étapes que demandent certains portails, comme une box MAG.",
    "Kuuma TV 1.8.5 : sur téléphone, après la saisie facile, Kuuma TV attend le retour d'internet avant de vérifier l'abonnement.",
    "Kuuma TV 1.8.4 : quand un portail refuse une adresse MAC, son message d'explication est noté pour Kuuma Dépannage.",
    "Kuuma TV 1.8.3 : l'adresse MAC est envoyée au portail exactement comme le fait une box MAG, pour les portails qui la refusaient.",
