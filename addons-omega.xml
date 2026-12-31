@@ -74,7 +74,7 @@
     <license>Tous droits réservés - usage personnel gratuit</license>
   </extension>
 </addon>
-<addon id="script.kuuma.tv" version="1.8.9" name="Kuuma TV" provider-name="Kuuma">
+<addon id="script.kuuma.tv" version="1.9.0" name="Kuuma TV" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -82,7 +82,7 @@
     <provides>video executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.tv-1.8.9.zip</path>
+    <path>script.kuuma.tv-1.9.0.zip</path>
     <summary lang="fr_FR">Lecteur IPTV noir et doré : TV en direct, films et séries de ton abonnement</summary>
     <summary lang="en_GB">Black and gold IPTV player: live TV, films and series from your own subscription</summary>
     <description lang="fr_FR">Kuuma TV lit l'abonnement que tu possèdes déjà : identifiants, lien M3U, ou portail avec adresse MAC. TV en direct, programme TV en grille, une seule ligne par chaîne quelle que soit sa qualité (SD, HD, FHD), films, séries, favoris, reprise et code pour les catégories adultes.</description>
