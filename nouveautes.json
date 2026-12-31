@@ -2,6 +2,7 @@
  {
   "date": "2026-12-31",
   "changements": [
+   "Kuuma 2.0.2 : les photos des acteurs et la filmographie marchent aussi avec les extensions qui collent le rôle au nom de l'acteur.",
    "Kuuma 2.0.1 : en « Complètes », le casting est relié à TMDb (photos des acteurs, filmographie qui s'ouvre à coup sûr). Le texte des Infos défile, le panneau reste ouvert pendant la lecture du texte, et un résumé de film similaire propose « Recherche TV ». Plus d'erreur d'extension au démarrage après une mise à jour du skin.",
    "Kuuma 2.0.0 : pendant un film, appuyez sur ▼ pour ouvrir un panneau d'infos : casting, résumé, audio et sous-titres, chapitres. En « complètes », filmographie des acteurs et films similaires avec votre clé TMDb gratuite. Réglage : Options de Kuuma, « Infos pendant la lecture ».",
    "Kuuma TV 1.8.7 : quand un portail refuse une adresse MAC, Kuuma Dépannage montre pourquoi (compte bloqué, modèle de box accepté, MAC reconnue…).",
