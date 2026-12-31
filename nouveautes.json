@@ -2,7 +2,7 @@
  {
   "date": "2026-12-31",
   "changements": [
-   "Kuuma TV 1.8.9 : une bulle en forme de clé, en haut à côté du profil, donne accès à l'abonnement (actualiser, changer d'abonnement, nouvelle clé). Elle affiche les jours restants et passe en rouge à l'expiration. Depuis les catégories, la flèche gauche y mène aussi.",
+   "Kuuma TV 1.8.9 : l'abonnement se gère depuis une bulle en forme de clé, en haut à côté du profil (actualiser, changer d'abonnement, nouvelle clé). Elle affiche les jours restants et passe en rouge à l'expiration. Depuis les catégories, la flèche gauche y mène aussi. En bas à droite, il ne reste que le nom et la date de fin.",
    "Licence : Kuuma et ses extensions sont gratuits pour un usage personnel, tous droits réservés. Les crédits des services utilisés sont sur la page Licence et crédits du site.",
    "Kuuma 2.0.3 : le bouton Recherche TV d'un film similaire met le film en cours en pause et cherche avec le titre original, que les extensions trouvent mieux.",
    "Kuuma Sync 1.2.3 : la clé TMDb passe aux autres box avec les réglages de Kuuma. Entrée une fois, elle sert partout.",
