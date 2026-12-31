@@ -39,7 +39,7 @@
 <main>
 
 <h1>Infos pendant la lecture</h1>
-<p class="intro">Pendant un film ou un épisode, Kuuma peut montrer le casting, le résumé, les pistes audio et les sous-titres, les chapitres, la filmographie des acteurs et des films similaires. Le tout sans quitter la vidéo. Pour Kodi 20 (Nexus) et Kodi 21 (Omega), avec Kuuma 2.0.0 ou plus récent. Voir aussi les <a href="tutos.html">tutos de Kuuma</a>.</p>
+<p class="intro">Pendant un film ou un épisode, Kuuma peut montrer le casting, le résumé, les pistes audio et les sous-titres, les chapitres, la filmographie des acteurs et des films similaires. Le tout sans quitter la vidéo. Pour Kodi 20 (Nexus) et Kodi 21 (Omega), avec Kuuma 2.0.1 ou plus récent. Voir aussi les <a href="tutos.html">tutos de Kuuma</a>.</p>
 
 <div class="rappel">
 <p><span class="k">Après chaque installation ou mise à jour : redémarrez Kodi.</span></p>
@@ -77,35 +77,42 @@
   <li>Pendant la vidéo, appuyez sur <span class="k">OK</span> : les commandes de lecture s'affichent.</li>
   <li>Appuyez sur <span class="k">▼ (bas)</span> : le panneau s'ouvre sous les boutons, sur l'onglet <span class="k">Casting</span>.</li>
   <li>Changez d'onglet avec <span class="k">◀ ▶</span>. Descendez dans un onglet avec <span class="k">▼</span>.</li>
-  <li>Pour refermer, remontez avec <span class="k">▲</span> jusqu'aux boutons, ou appuyez sur <span class="k">Retour</span>.</li>
+  <li>Pour refermer, remontez avec <span class="k">▲</span> jusqu'aux boutons, ou appuyez sur <span class="k">Retour</span>. Tant que le panneau est ouvert, les commandes restent affichées : prenez le temps de lire.</li>
 </ol>
 <h3 id="s2b">b) Sur téléphone ou tablette</h3>
 <p>Avec le <span class="k">Mode tactile</span> coché, touchez le bouton <span class="k">Plus d'infos</span> parmi les commandes de lecture. Touchez-le à nouveau pour refermer le panneau.</p>
 
 <h2 id="s3">3. Ce que contient chaque onglet</h2>
 <ul>
-  <li><span class="k">Casting</span> : les acteurs avec leur rôle et leur photo. Appuyez sur <span class="k">OK</span> sur un acteur : en « Complètes », sa filmographie s'affiche ; remontez avec <span class="k">▲</span> pour revenir au casting.</li>
-  <li><span class="k">Infos</span> : l'accroche, le résumé, la réalisation, le scénario, le studio, le pays, l'âge conseillé et la note.</li>
+  <li><span class="k">Casting</span> : les acteurs avec leur rôle et leur photo. Si la source ne donne pas les photos, Kuuma les prend chez TMDb en « Complètes ». Appuyez sur <span class="k">OK</span> sur un acteur : en « Complètes », sa filmographie s'affiche (ses autres films et séries) ; remontez avec <span class="k">▲</span> pour revenir au casting.</li>
+  <li><span class="k">Infos</span> : l'accroche, le résumé, la réalisation, le scénario, le studio, le pays, l'âge conseillé et la note. Si le texte est long, il défile tout seul au bout de quelques secondes.</li>
   <li><span class="k">Audio et sous-titres</span> : les pistes présentes dans la vidéo, avec leur langue. La piste en cours est marquée ▶. Pour en changer, utilisez les boutons <span class="k">Audio</span> et <span class="k">Sous-titres</span> des commandes.</li>
   <li><span class="k">Chapitres</span> : passer au chapitre précédent ou suivant. L'onglet n'apparaît que si la vidéo a des chapitres.</li>
-  <li><span class="k">Films similaires</span> (en « Complètes ») : des films ou des séries proches de ce que vous regardez. Appuyez sur <span class="k">OK</span> pour lire le résumé.</li>
+  <li><span class="k">Films similaires</span> (en « Complètes ») : des films ou des séries proches de ce que vous regardez. Appuyez sur <span class="k">OK</span> pour lire le résumé. Le bouton <span class="k">Recherche TV</span> cherche ce titre dans vos sources avec Kuuma Search (s'il est installé).</li>
 </ul>
 <p>Le casting et les infos viennent de la source de la vidéo (votre bibliothèque, Kuuma TV, une extension). Si la source ne les donne pas, l'onglet le dit. Kuuma n'y peut rien.</p>
 
 <h2 id="s4">4. Créer votre clé TMDb gratuite</h2>
-<p>Chaque utilisateur crée sa propre clé : elle est personnelle, ne la partagez pas et ne la publiez jamais (Discord, Facebook, capture d'écran). Comptez cinq minutes, de préférence sur un ordinateur ou un téléphone.</p>
+<p>Chaque utilisateur crée sa propre clé : elle est personnelle, ne la partagez pas et ne la publiez jamais (Discord, Facebook, capture d'écran). Comptez cinq minutes. La clé est <span class="k">gratuite</span> pour un usage personnel, comme ici.</p>
+<div class="rappel">
+<p><span class="k">Sur un téléphone : passez le site en version ordinateur.</span></p>
+<p>Le site de TMDb s'affiche mal sur mobile et cache une partie des choix. Dans le navigateur, ouvrez le menu ⋮, puis cochez « Version pour ordinateur » (ou « Site pour ordinateur »). Sur un ordinateur, rien à faire.</p>
+</div>
 <ol>
   <li>Allez sur <span class="adr">www.themoviedb.org</span> et appuyez sur <span class="k">Rejoindre TMDB</span> (en haut à droite).</li>
   <li>Choisissez un nom d'utilisateur et un mot de passe, entrez votre adresse mail, puis validez.</li>
   <li>Ouvrez le mail de TMDb et appuyez sur le lien pour confirmer votre compte.</li>
   <li>Connectez-vous. Appuyez sur votre initiale (le rond en haut à droite), puis sur <span class="k">Paramètres</span>.</li>
   <li>Dans la colonne de gauche, appuyez sur <span class="k">API</span>.</li>
-  <li>Appuyez sur le lien pour demander une clé (<span class="k">Request an API Key</span> ou <span class="k">Créer</span>), puis choisissez <span class="k">Developer</span> (développeur).</li>
-  <li>Acceptez les conditions d'utilisation.</li>
-  <li>Remplissez le formulaire. Type d'utilisation : <span class="k">Personal</span> (personnel). Nom de l'application : par exemple <span class="adr">Kuuma Kodi</span>. Adresse du site : <span class="adr">https://kuumasensei.github.io/kuuma/</span>. Résumé : par exemple <span class="adr">Infos des films dans mon Kodi</span>. TMDb demande aussi vos nom et coordonnées : c'est entre vous et TMDb, Kuuma ne les voit jamais.</li>
+  <li>Appuyez sur <span class="k">Créer</span> (ou <span class="k">Request an API Key</span>).</li>
+  <li>TMDb demande si c'est pour un usage personnel (<span class="k">personal use</span>). Répondez <span class="k">Yes</span> : « This is for my own personal use only ». Si vous tombez sur une offre <span class="k">Commercial Plan à 149 $ par mois</span>, vous avez choisi « No » : revenez en arrière et choisissez « Yes ». Kuuma n'a jamais besoin de l'offre payante.</li>
+  <li>Si on vous le demande, choisissez <span class="k">Developer</span> (développeur), puis acceptez les conditions d'utilisation.</li>
+  <li>Remplissez le formulaire. Type d'utilisation : <span class="k">Personal</span> (personnel). Nom de l'application : par exemple <span class="adr">Kuuma Kodi</span>. Adresse du site : <span class="adr">https://kuumasensei.github.io/kuuma/</span>. Résumé : par exemple <span class="adr">Infos des films dans mon Kodi</span>. TMDb demande aussi vos nom et coordonnées (adresse, téléphone). Mettez de vraies informations : une clé déclarée avec de faux renseignements peut être désactivée par TMDb. Elles restent entre vous et TMDb : Kuuma ne les voit jamais et ne les enregistre nulle part.</li>
   <li>Validez. La page <span class="k">API</span> affiche maintenant votre <span class="k">Clé d'API</span> (API Key) : une suite de 32 lettres et chiffres. C'est elle qu'il faut copier.</li>
 </ol>
 <p>Le long <span class="k">jeton d'accès en lecture</span> (qui commence par eyJ) marche aussi, mais la clé d'API est plus courte à recopier.</p>
+
+<p>Vous ne voulez pas créer de compte ni donner vos coordonnées ? Restez en <span class="k">Détaillées</span> : casting, résumé, audio et sous-titres, chapitres, sans clé et sans compte. Seules la filmographie et les films similaires demandent une clé.</p>
 
 <h2 id="s5">5. Entrer votre clé dans Kuuma</h2>
 <ol>
