@@ -2,6 +2,7 @@
  {
   "date": "2026-12-31",
   "changements": [
+   "Licence : Kuuma et ses extensions sont gratuits pour un usage personnel, tous droits réservés. Les crédits des services utilisés sont sur la page Licence et crédits du site.",
    "Kuuma 2.0.3 : le bouton Recherche TV d'un film similaire met le film en cours en pause et cherche avec le titre original, que les extensions trouvent mieux.",
    "Kuuma Sync 1.2.3 : la clé TMDb passe aux autres box avec les réglages de Kuuma. Entrée une fois, elle sert partout.",
    "Kuuma 2.0.2 : les photos des acteurs et la filmographie marchent aussi avec les extensions qui collent le rôle au nom de l'acteur.",

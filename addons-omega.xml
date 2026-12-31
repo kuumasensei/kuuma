@@ -22,7 +22,7 @@
     <platform>all</platform>
   </extension>
 </addon>
-<addon id="skin.kuuma" version="2.0.3" name="Kuuma" provider-name="Kuuma">
+<addon id="skin.kuuma" version="2.0.4" name="Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.gui" version="5.17.0"/>
   </requires>
@@ -30,16 +30,16 @@
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>skin.kuuma-2.0.3-kodi21.zip</path>
+    <path>skin.kuuma-2.0.4-kodi21.zip</path>
     <summary lang="fr_FR">Skin sombre, léger et rapide, façon plateformes de streaming</summary>
     <summary lang="en_GB">Light, fast dark skin in a streaming-platform style</summary>
     <description lang="fr_FR">Kuuma : menu à gauche, accueil en rangées d'affiches réglables, pensé pour la télécommande.</description>
     <description lang="en_GB">Kuuma: left menu, configurable poster rows, remote-friendly.</description>
     <platform>all</platform>
-    <license>Personal use</license>
+    <license>Tous droits réservés - usage personnel gratuit</license>
   </extension>
 </addon>
-<addon id="service.kuumasync" name="Kuuma Sync" version="1.2.3" provider-name="Kuuma">
+<addon id="service.kuumasync" name="Kuuma Sync" version="1.2.4" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -48,15 +48,16 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
+    <license>Tous droits réservés - usage personnel gratuit</license>
     <summary lang="fr_FR">Synchronise tes box Kodi entre elles</summary>
     <summary lang="en_GB">Keeps your Kodi boxes in sync</summary>
     <description lang="fr_FR">Garde le même suivi (déjà vu, reprise) pour Catch-up TV et vStream, les mêmes favoris Catch-up TV, les mêmes favoris Kodi, les mêmes réglages Kuuma, la même musique (Kuuma Music) et les mêmes villes (Kuuma Météo), les mêmes sources de Recherche TV sur toutes tes box. Les données passent par un gist GitHub privé, chiffré avec ton mot de passe.</description>
     <description lang="en_GB">Keeps the same watched state, resume points, favourites, Kuuma settings and Kuuma Music lists on all your boxes, through an encrypted private GitHub gist.</description>
     <platform>all</platform>
-    <path>service.kuumasync-1.2.3.zip</path>
+    <path>service.kuumasync-1.2.4.zip</path>
   </extension>
 </addon>
-<addon id="script.kuuma.music" version="1.3.3" name="Kuuma Music" provider-name="Kuuma">
+<addon id="script.kuuma.music" version="1.3.4" name="Kuuma Music" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -64,16 +65,16 @@
     <provides>audio executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.music-1.3.3.zip</path>
+    <path>script.kuuma.music-1.3.4.zip</path>
     <summary lang="fr_FR">Radios, playlists et ambiances, dans un écran noir et doré très léger</summary>
     <summary lang="en_GB">Radios, playlists and moods in a very light black and gold screen</summary>
     <description lang="fr_FR">Kuuma Music : favoris, derniers titres, radios du monde, podcasts, recherche et ta propre musique (USB, mémoire interne). Les podcasts viennent de l'annuaire gratuit d'Apple Podcasts, sans compte. Les radios viennent de l'annuaire libre Radio Browser. Les morceaux passent par l'extension YouTube de Kodi, à installer séparément.</description>
     <description lang="en_GB">Kuuma Music: favourites, recent tracks, world radios and search. Radios come from the open Radio Browser directory. Tracks use Kodi's YouTube add-on, installed separately.</description>
     <platform>all</platform>
-    <license>Personal use</license>
+    <license>Tous droits réservés - usage personnel gratuit</license>
   </extension>
 </addon>
-<addon id="script.kuuma.tv" version="1.8.7" name="Kuuma TV" provider-name="Kuuma">
+<addon id="script.kuuma.tv" version="1.8.8" name="Kuuma TV" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -81,7 +82,7 @@
     <provides>video executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.tv-1.8.7.zip</path>
+    <path>script.kuuma.tv-1.8.8.zip</path>
     <summary lang="fr_FR">Lecteur IPTV noir et doré : TV en direct, films et séries de ton abonnement</summary>
     <summary lang="en_GB">Black and gold IPTV player: live TV, films and series from your own subscription</summary>
     <description lang="fr_FR">Kuuma TV lit l'abonnement que tu possèdes déjà : identifiants, lien M3U, ou portail avec adresse MAC. TV en direct, programme TV en grille, une seule ligne par chaîne quelle que soit sa qualité (SD, HD, FHD), films, séries, favoris, reprise et code pour les catégories adultes.</description>
@@ -89,10 +90,10 @@
     <disclaimer lang="fr_FR">Kuuma TV est un lecteur vide : aucune chaîne, aucune liste et aucun abonnement ne sont fournis. N'utilisez que des contenus auxquels vous avez droit.</disclaimer>
     <disclaimer lang="en_GB">Kuuma TV is an empty player: no channels, lists or subscriptions are provided. Only use content you are entitled to.</disclaimer>
     <platform>all</platform>
-    <license>Personal use</license>
+    <license>Tous droits réservés - usage personnel gratuit</license>
   </extension>
 </addon>
-<addon id="plugin.video.kuuma.search" version="1.2.1" name="Kuuma Search" provider-name="Kuuma">
+<addon id="plugin.video.kuuma.search" version="1.2.2" name="Kuuma Search" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -115,11 +116,11 @@
     <disclaimer lang="fr_FR">Kuuma Search ne contient et n'héberge aucune vidéo. Il ouvre des extensions indépendantes, sans lien avec leurs auteurs ni avec les chaînes. Un compte gratuit peut être demandé par certaines chaînes.</disclaimer>
     <disclaimer lang="en_GB">Kuuma Search contains and hosts no video. It opens independent add-ons and is not affiliated with their authors or with the channels. Some channels may require a free account.</disclaimer>
     <platform>all</platform>
-    <license>Personal use</license>
-    <path>plugin.video.kuuma.search-1.2.1.zip</path>
+    <license>Tous droits réservés - usage personnel gratuit</license>
+    <path>plugin.video.kuuma.search-1.2.2.zip</path>
   </extension>
 </addon>
-<addon id="service.subtitles.kuuma" version="1.0.6" name="Kuuma ST" provider-name="Kuuma">
+<addon id="service.subtitles.kuuma" version="1.0.7" name="Kuuma ST" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -129,7 +130,7 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>service.subtitles.kuuma-1.0.6.zip</path>
+    <path>service.subtitles.kuuma-1.0.7.zip</path>
     <summary lang="fr_FR">Des sous-titres français pour les vidéos en VO, trouvés ou traduits</summary>
     <summary lang="en_GB">French subtitles for foreign-language videos, found or translated</summary>
     <description lang="fr_FR">Kuuma ST cherche un sous-titre français pour la vidéo en cours, quelle que soit l'extension. S'il n'y en a pas, il en prend un dans une autre langue et le traduit pendant que tu regardes. Il faut un compte gratuit OpenSubtitles, SubDL ou SubSource, et une clé Gemini ou DeepL pour la traduction.</description>
@@ -137,10 +138,10 @@
     <disclaimer lang="fr_FR">Les sous-titres viennent de services extérieurs. Pour traduire, le texte des répliques est envoyé à Gemini ou à DeepL.</disclaimer>
     <disclaimer lang="en_GB">Subtitles come from third-party services. For translation, the dialogue text is sent to Gemini or DeepL.</disclaimer>
     <platform>all</platform>
-    <license>Personal use</license>
+    <license>Tous droits réservés - usage personnel gratuit</license>
   </extension>
 </addon>
-<addon id="script.kuuma.depannage" version="1.0.3" name="Kuuma Dépannage" provider-name="Kuuma">
+<addon id="script.kuuma.depannage" version="1.0.4" name="Kuuma Dépannage" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -148,7 +149,7 @@
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.depannage-1.0.3.zip</path>
+    <path>script.kuuma.depannage-1.0.4.zip</path>
     <summary lang="fr_FR">Vérifie ta box, fait le ménage et prépare un rapport pour le Discord Kuuma</summary>
     <summary lang="en_GB">Checks your box, cleans it up and prepares a report for the Kuuma Discord</summary>
     <description lang="fr_FR">Kuuma Dépannage vide le cache, les packages et les miniatures, vérifie la date et l'heure, l'accès au Dépôt Kuuma, les versions installées et la place libre, et dit quoi faire quand quelque chose cloche. Il crée aussi un rapport à partager sur le Discord, avec les identifiants, clés et mots de passe effacés.</description>
@@ -156,10 +157,10 @@
     <disclaimer lang="fr_FR">Le rapport n'est envoyé que si tu le demandes, sur paste.kodi.tv, le site officiel de Kodi pour les journaux. Toute personne qui a le lien peut le lire.</disclaimer>
     <disclaimer lang="en_GB">The report is only sent when you ask, to paste.kodi.tv, Kodi's official log site. Anyone with the link can read it.</disclaimer>
     <platform>all</platform>
-    <license>Personal use</license>
+    <license>Tous droits réservés - usage personnel gratuit</license>
   </extension>
 </addon>
-<addon id="script.kuuma.meteo" version="1.1.2" name="Kuuma Météo" provider-name="Kuuma">
+<addon id="script.kuuma.meteo" version="1.1.3" name="Kuuma Météo" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -168,7 +169,7 @@
   </extension>
   <extension point="xbmc.python.weather" library="weather.py"/>
   <extension point="xbmc.addon.metadata">
-    <path>script.kuuma.meteo-1.1.2.zip</path>
+    <path>script.kuuma.meteo-1.1.3.zip</path>
     <summary lang="fr_FR">La météo détaillée, dans un écran noir et doré : pluie des 6 prochaines heures, 10 jours, vigilances, air et pollens, radar de pluie</summary>
     <summary lang="en_GB">Detailed weather in a black and gold screen: rain for the next 6 hours, 10 days, warnings, air and pollen, rain radar</summary>
     <description lang="fr_FR">Kuuma Météo : température, vent, humidité, pression, pluie quart d'heure par quart d'heure, prévisions sur 48 heures et 10 jours, indice de confiance, qualité de l'air, pollens, soleil, lune, vigilances et radar de pluie. Sans compte ni clé. Donne aussi la température en haut de l'accueil du skin.</description>
@@ -176,10 +177,10 @@
     <disclaimer lang="fr_FR">Prévisions, air et pollens : Open-Meteo.com (CC BY 4.0), à partir des modèles de Météo-France, de l'ECMWF, du DWD, de la NOAA et de CAMS. Vigilances : EUMETNET - MeteoAlarm. Elles peuvent arriver avec du retard : pour ta sécurité, fie-toi à vigilance.meteofrance.fr.</disclaimer>
     <disclaimer lang="en_GB">Forecasts, air and pollen: Open-Meteo.com (CC BY 4.0). Warnings: EUMETNET - MeteoAlarm; they may be delayed, always check your national weather service.</disclaimer>
     <platform>all</platform>
-    <license>Personal use</license>
+    <license>Tous droits réservés - usage personnel gratuit</license>
   </extension>
 </addon>
-<addon id="service.kuuma.pack" version="1.2.0" name="Pack Kuuma" provider-name="Kuuma">
+<addon id="service.kuuma.pack" version="1.2.1" name="Pack Kuuma" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -193,8 +194,8 @@
     <description lang="fr_FR">Après son installation, le Pack Kuuma demande de redémarrer Kodi, puis s'ouvre tout seul au démarrage suivant. Tu choisis Installer ou Mettre à jour, tu coches ce que tu veux (Kuuma, Kuuma Music et YouTube pour ses morceaux, Kuuma Search, Kuuma Météo, Kuuma Sync, Kuuma Dépannage, Kuuma TV, Kuuma ST), il installe le Dépôt Kuuma puis tout le reste, et te rappelle de redémarrer Kodi. Il te prévient quand une mise à jour de Kuuma t'attend, et montre la liste des nouveautés (Quoi de neuf). Pour le relancer : avec Kuuma, rangée Extensions tout en bas de l'accueil ; sinon Extensions, puis Extensions de programmes.</description>
     <description lang="en_GB">After installation, Pack Kuuma asks you to restart Kodi, then opens by itself at the next start. Tick what you want, it installs the Kuuma repository and everything else, then reminds you to restart Kodi. To run it again: with Kuuma, Add-ons row at the bottom of the home screen; otherwise Add-ons, then Program add-ons.</description>
     <platform>all</platform>
-    <license>Personal use</license>
-    <path>service.kuuma.pack-1.2.0.zip</path>
+    <license>Tous droits réservés - usage personnel gratuit</license>
+    <path>service.kuuma.pack-1.2.1.zip</path>
   </extension>
 </addon>
 <addon id="plugin.video.youtube" name="YouTube" version="8.0.0~beta21" provider-name="anxdpanic">

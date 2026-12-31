@@ -537,6 +537,10 @@ Kuuma Dépannage contrôle la date et l'heure (si elles sont fausses, Kodi refus
 4. Ouvrez Kuuma TV une fois, et répondez **Oui** si elle propose de recevoir les abonnements de vos autres box.
 5. Entrez vos clés dans Kuuma ST : elles ne passent pas par Kuuma Sync.
 
+## Licence
+
+Kuuma et ses extensions : © 2026 Kuuma Sensei, tous droits réservés. Installation et usage personnel gratuits ; copie, modification, renommage, revente et redistribution interdits sans accord écrit de l'auteur. Texte complet : [LICENSE.txt](LICENSE.txt). Polices Inter : SIL Open Font License 1.1. Extension YouTube : GPL-3.0. Services utilisés et crédits : [Licence et crédits](https://kuumasensei.github.io/kuuma/credits.html).
+
 ---
 
 Kuuma, Kuuma TV, Kuuma Music, Kuuma Search, Kuuma Météo, Kuuma ST, Kuuma Dépannage et Kuuma Sync sont gratuits. S'ils vous rendent service, vous pouvez offrir un café : [ko-fi.com/kuumasensei](https://ko-fi.com/kuumasensei)

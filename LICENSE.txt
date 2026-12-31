@@ -1,0 +1,19 @@
+Kuuma - Copyright (c) 2026 Kuuma Sensei. Tous droits réservés.
+
+Vous pouvez installer et utiliser Kuuma et ses extensions gratuitement, pour un usage personnel.
+
+Sans accord écrit de l'auteur, il est interdit de copier, modifier, renommer, revendre ou redistribuer Kuuma, en tout ou en partie, y compris son code, ses images, ses sons, son nom et son logo.
+
+Les polices Inter (dossier fonts du skin) sont sous licence SIL Open Font License 1.1 (fichier fonts/OFL.txt). L'extension YouTube hébergée sur le Dépôt Kuuma garde sa propre licence (GPL-3.0).
+
+Contact : https://discord.gg/5cnYu4d6jN
+
+---
+
+Kuuma - Copyright (c) 2026 Kuuma Sensei. All rights reserved.
+
+You may install and use Kuuma and its add-ons free of charge, for personal use.
+
+Without the author's written permission, you may not copy, modify, rename, sell or redistribute Kuuma, in whole or in part, including its code, images, sounds, name and logo.
+
+The Inter fonts (skin fonts folder) are licensed under the SIL Open Font License 1.1 (file fonts/OFL.txt). The YouTube add-on hosted in the Kuuma repository keeps its own license (GPL-3.0).
