@@ -2,6 +2,7 @@
  {
   "date": "2026-12-31",
   "changements": [
+   "Kuuma Dépannage 1.0.5 : le rapport à partager masque mieux les identifiants et les serveurs IPTV, quelle que soit l'extension qui les a notés dans le journal.",
    "Kuuma TV 1.9.0 : l'abonnement se gère depuis une bulle en forme de clé, en haut à côté du profil (actualiser, changer d'abonnement, nouvelle clé). Elle affiche les jours restants et passe en rouge à l'expiration. Depuis les catégories, la flèche gauche y mène aussi. En bas à droite, il ne reste que le nom et la date de fin.",
    "Licence : Kuuma et ses extensions sont gratuits pour un usage personnel, tous droits réservés. Les crédits des services utilisés sont sur la page Licence et crédits du site.",
    "Kuuma 2.0.3 : le bouton Recherche TV d'un film similaire met le film en cours en pause et cherche avec le titre original, que les extensions trouvent mieux.",

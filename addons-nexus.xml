@@ -141,7 +141,7 @@
     <license>Tous droits réservés - usage personnel gratuit</license>
   </extension>
 </addon>
-<addon id="script.kuuma.depannage" version="1.0.4" name="Kuuma Dépannage" provider-name="Kuuma">
+<addon id="script.kuuma.depannage" version="1.0.5" name="Kuuma Dépannage" provider-name="Kuuma">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
