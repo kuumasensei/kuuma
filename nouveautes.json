@@ -2,6 +2,7 @@
  {
   "date": "2026-12-30",
   "changements": [
+   "Kuuma TV 1.8.4 : quand un portail refuse une adresse MAC, son message d'explication est noté pour Kuuma Dépannage.",
    "Kuuma TV 1.8.3 : l'adresse MAC est envoyée au portail exactement comme le fait une box MAG, pour les portails qui la refusaient.",
    "Kuuma TV 1.8.2 : avec une adresse MAC, Kuuma TV essaie toutes les portes du portail avant de refuser, comme les applis MAG.",
    "Kuuma TV 1.8.1 : les portails à adresse MAC qui demandent le numéro de série et l'identifiant de la box sont maintenant acceptés, comme dans les applis MAG. En cas de refus, la raison est notée pour Kuuma Dépannage.",
