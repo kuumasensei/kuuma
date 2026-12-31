@@ -2,6 +2,7 @@
  {
   "date": "2026-12-31",
   "changements": [
+   "Kuuma 2.0.3 : le bouton Recherche TV d'un film similaire met le film en cours en pause et cherche avec le titre original, que les extensions trouvent mieux.",
    "Kuuma Sync 1.2.3 : la clé TMDb passe aux autres box avec les réglages de Kuuma. Entrée une fois, elle sert partout.",
    "Kuuma 2.0.2 : les photos des acteurs et la filmographie marchent aussi avec les extensions qui collent le rôle au nom de l'acteur.",
    "Kuuma 2.0.1 : en « Complètes », le casting est relié à TMDb (photos des acteurs, filmographie qui s'ouvre à coup sûr). Le texte des Infos défile, le panneau reste ouvert pendant la lecture du texte, et un résumé de film similaire propose « Recherche TV ». Plus d'erreur d'extension au démarrage après une mise à jour du skin.",
