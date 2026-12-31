@@ -1,7 +1,8 @@
 [
  {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "changements": [
+   "Kuuma 2.0.0 : pendant un film, appuyez sur ▼ pour ouvrir un panneau d'infos : casting, résumé, audio et sous-titres, chapitres. En « complètes », filmographie des acteurs et films similaires avec votre clé TMDb gratuite. Réglage : Options de Kuuma, « Infos pendant la lecture ».",
    "Kuuma TV 1.8.7 : quand un portail refuse une adresse MAC, Kuuma Dépannage montre pourquoi (compte bloqué, modèle de box accepté, MAC reconnue…).",
    "Kuuma TV 1.8.6 : avec une adresse MAC, Kuuma TV termine la présentation en deux étapes que demandent certains portails, comme une box MAG.",
    "Kuuma TV 1.8.5 : sur téléphone, après la saisie facile, Kuuma TV attend le retour d'internet avant de vérifier l'abonnement.",

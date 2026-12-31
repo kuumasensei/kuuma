@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infos pendant la lecture — tuto Kuuma</title>
+<style>
+  :root { --bg: #0D0D12; --text: #FFFFFF; --accent: #E8834E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         font-size: 18px; line-height: 1.65; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 2.3em; line-height: 1.15; margin: 0 0 12px; }
+  .intro { font-size: 1.1em; margin: 0 0 56px; }
+  h2 { font-size: 1.6em; line-height: 1.25; margin: 72px 0 8px; }
+  h3 { font-size: 1.2em; margin: 40px 0 8px; }
+  p { margin: 0 0 16px; }
+  ol, ul { margin: 0 0 20px; padding-left: 1.4em; }
+  li { margin: 0 0 12px; }
+  li::marker { color: var(--accent); font-weight: 700; }
+  .adr { font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 700; word-break: break-all; }
+  .k { font-weight: 700; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid #FFFFFF33; margin: 72px 0 0; }
+  .foot { margin-top: 40px; }
+  .rappel { border: 2px solid var(--accent); border-radius: 14px; padding: 20px 24px; margin: 0 0 56px; font-size: 1.15em; }
+  .rappel p { margin: 0 0 8px; }
+  .rappel p:last-child { margin: 0; }
+  .sommaire { margin: 0 0 56px; }
+  .sommaire ul { list-style: none; padding-left: 0; margin: 8px 0 0; }
+  .sommaire ul ul { padding-left: 1.4em; margin: 6px 0 10px; }
+  .sommaire li { margin: 0 0 6px; }
+  .sommaire a { text-decoration: none; }
+  html { scroll-behavior: smooth; }
+  h2, h3 { scroll-margin-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Infos pendant la lecture</h1>
+<p class="intro">Pendant un film ou un épisode, Kuuma peut montrer le casting, le résumé, les pistes audio et les sous-titres, les chapitres, la filmographie des acteurs et des films similaires. Le tout sans quitter la vidéo. Pour Kodi 20 (Nexus) et Kodi 21 (Omega), avec Kuuma 2.0.0 ou plus récent. Voir aussi les <a href="tutos.html">tutos de Kuuma</a>.</p>
+
+<div class="rappel">
+<p><span class="k">Après chaque installation ou mise à jour : redémarrez Kodi.</span></p>
+<p>Quittez-le complètement, puis rouvrez-le. C'est ce qui règle la plupart des soucis.</p>
+</div>
+
+<nav class="sommaire">
+<p class="k">Sommaire</p>
+<ul>
+  <li><a href="#s1">1. Choisir son niveau d'infos</a></li>
+  <li><a href="#s2">2. Ouvrir le panneau pendant la lecture</a>
+    <ul>
+      <li><a href="#s2a">a) À la télécommande</a></li>
+      <li><a href="#s2b">b) Sur téléphone ou tablette</a></li>
+    </ul></li>
+  <li><a href="#s3">3. Ce que contient chaque onglet</a></li>
+  <li><a href="#s4">4. Créer votre clé TMDb gratuite</a></li>
+  <li><a href="#s5">5. Entrer votre clé dans Kuuma</a></li>
+  <li><a href="#s6">6. Si quelque chose ne marche pas</a></li>
+</ul>
+</nav>
+
+<h2 id="s1">1. Choisir son niveau d'infos</h2>
+<p>Dans les <span class="k">Options de Kuuma</span>, colonne <span class="k">Réglages</span>, appuyez sur <span class="k">Infos pendant la lecture</span>. Chaque appui passe au niveau suivant :</p>
+<ul>
+  <li><span class="k">Simples</span> : les commandes de lecture habituelles, rien de plus. C'est le réglage de départ.</li>
+  <li><span class="k">Détaillées</span> : une ligne de plus sous le titre (note, âge conseillé, réalisateur) et le panneau d'infos : casting, résumé, audio et sous-titres, chapitres. Tout vient de la vidéo elle-même : rien à installer, aucune clé.</li>
+  <li><span class="k">Complètes</span> : tout ce qu'offre « Détaillées », plus la filmographie de chaque acteur et un onglet <span class="k">Films similaires</span>. Ces deux-là viennent de TMDb, la grande base de films et de séries. Il faut une clé TMDb, gratuite (voir les parties 4 et 5).</li>
+</ul>
+<p>Le réglage est propre à chaque appareil.</p>
+
+<h2 id="s2">2. Ouvrir le panneau pendant la lecture</h2>
+<h3 id="s2a">a) À la télécommande</h3>
+<ol>
+  <li>Pendant la vidéo, appuyez sur <span class="k">OK</span> : les commandes de lecture s'affichent.</li>
+  <li>Appuyez sur <span class="k">▼ (bas)</span> : le panneau s'ouvre sous les boutons, sur l'onglet <span class="k">Casting</span>.</li>
+  <li>Changez d'onglet avec <span class="k">◀ ▶</span>. Descendez dans un onglet avec <span class="k">▼</span>.</li>
+  <li>Pour refermer, remontez avec <span class="k">▲</span> jusqu'aux boutons, ou appuyez sur <span class="k">Retour</span>.</li>
+</ol>
+<h3 id="s2b">b) Sur téléphone ou tablette</h3>
+<p>Avec le <span class="k">Mode tactile</span> coché, touchez le bouton <span class="k">Plus d'infos</span> parmi les commandes de lecture. Touchez-le à nouveau pour refermer le panneau.</p>
+
+<h2 id="s3">3. Ce que contient chaque onglet</h2>
+<ul>
+  <li><span class="k">Casting</span> : les acteurs avec leur rôle et leur photo. Appuyez sur <span class="k">OK</span> sur un acteur : en « Complètes », sa filmographie s'affiche ; remontez avec <span class="k">▲</span> pour revenir au casting.</li>
+  <li><span class="k">Infos</span> : l'accroche, le résumé, la réalisation, le scénario, le studio, le pays, l'âge conseillé et la note.</li>
+  <li><span class="k">Audio et sous-titres</span> : les pistes présentes dans la vidéo, avec leur langue. La piste en cours est marquée ▶. Pour en changer, utilisez les boutons <span class="k">Audio</span> et <span class="k">Sous-titres</span> des commandes.</li>
+  <li><span class="k">Chapitres</span> : passer au chapitre précédent ou suivant. L'onglet n'apparaît que si la vidéo a des chapitres.</li>
+  <li><span class="k">Films similaires</span> (en « Complètes ») : des films ou des séries proches de ce que vous regardez. Appuyez sur <span class="k">OK</span> pour lire le résumé.</li>
+</ul>
+<p>Le casting et les infos viennent de la source de la vidéo (votre bibliothèque, Kuuma TV, une extension). Si la source ne les donne pas, l'onglet le dit. Kuuma n'y peut rien.</p>
+
+<h2 id="s4">4. Créer votre clé TMDb gratuite</h2>
+<p>Chaque utilisateur crée sa propre clé : elle est personnelle, ne la partagez pas et ne la publiez jamais (Discord, Facebook, capture d'écran). Comptez cinq minutes, de préférence sur un ordinateur ou un téléphone.</p>
+<ol>
+  <li>Allez sur <span class="adr">www.themoviedb.org</span> et appuyez sur <span class="k">Rejoindre TMDB</span> (en haut à droite).</li>
+  <li>Choisissez un nom d'utilisateur et un mot de passe, entrez votre adresse mail, puis validez.</li>
+  <li>Ouvrez le mail de TMDb et appuyez sur le lien pour confirmer votre compte.</li>
+  <li>Connectez-vous. Appuyez sur votre initiale (le rond en haut à droite), puis sur <span class="k">Paramètres</span>.</li>
+  <li>Dans la colonne de gauche, appuyez sur <span class="k">API</span>.</li>
+  <li>Appuyez sur le lien pour demander une clé (<span class="k">Request an API Key</span> ou <span class="k">Créer</span>), puis choisissez <span class="k">Developer</span> (développeur).</li>
+  <li>Acceptez les conditions d'utilisation.</li>
+  <li>Remplissez le formulaire. Type d'utilisation : <span class="k">Personal</span> (personnel). Nom de l'application : par exemple <span class="adr">Kuuma Kodi</span>. Adresse du site : <span class="adr">https://kuumasensei.github.io/kuuma/</span>. Résumé : par exemple <span class="adr">Infos des films dans mon Kodi</span>. TMDb demande aussi vos nom et coordonnées : c'est entre vous et TMDb, Kuuma ne les voit jamais.</li>
+  <li>Validez. La page <span class="k">API</span> affiche maintenant votre <span class="k">Clé d'API</span> (API Key) : une suite de 32 lettres et chiffres. C'est elle qu'il faut copier.</li>
+</ol>
+<p>Le long <span class="k">jeton d'accès en lecture</span> (qui commence par eyJ) marche aussi, mais la clé d'API est plus courte à recopier.</p>
+
+<h2 id="s5">5. Entrer votre clé dans Kuuma</h2>
+<ol>
+  <li>Dans les <span class="k">Options de Kuuma</span>, réglez <span class="k">Infos pendant la lecture</span> sur <span class="k">Complètes</span>. Le bouton <span class="k">Clé TMDb : à entrer</span> apparaît juste dessous.</li>
+  <li>Appuyez dessus et choisissez :
+    <ul>
+      <li><span class="k">Avec mon téléphone (QR code)</span> : le plus simple. Scannez le QR code avec un téléphone branché sur le même Wi-Fi que la box, collez la clé, puis envoyez.</li>
+      <li><span class="k">Avec la télécommande</span> : tapez les 32 caractères un par un.</li>
+    </ul></li>
+  <li>Kuuma vérifie la clé auprès de TMDb. Si elle est bonne, le bouton affiche <span class="k">Clé TMDb : enregistrée</span>.</li>
+</ol>
+<p>La clé reste sur la box, dans un fichier à part. Elle n'apparaît pas dans les rapports de Kuuma Dépannage et Kuuma Sync ne la copie pas : sur une autre box, entrez-la à nouveau. Pour la retirer : bouton <span class="k">Clé TMDb</span>, puis <span class="k">Effacer ma clé</span>.</p>
+
+<h2 id="s6">6. Si quelque chose ne marche pas</h2>
+<ul>
+  <li><span class="k">Rien ne s'ouvre en appuyant sur ▼</span> : le réglage est sur « Simples ». Passez-le sur « Détaillées » ou « Complètes ».</li>
+  <li><span class="k">«&nbsp;Pas de casting pour cette vidéo&nbsp;»</span> : la source de la vidéo ne donne pas les acteurs.</li>
+  <li><span class="k">«&nbsp;Il faut ta clé TMDb&nbsp;»</span> : entrez votre clé (partie 5).</li>
+  <li><span class="k">«&nbsp;TMDb refuse cette clé&nbsp;»</span> : recopiez la <span class="k">Clé d'API</span> en entier, sans espace avant ni après.</li>
+  <li><span class="k">Pas de films similaires</span> : TMDb n'a pas reconnu la vidéo, souvent parce que son titre est mal écrit dans la source.</li>
+  <li><span class="k">La box rame avec le panneau</span> : revenez sur « Détaillées », qui ne va pas sur internet.</li>
+</ul>
+<p>Besoin d'aide ? Passez sur le <a href="https://discord.gg/5cnYu4d6jN">Discord de Kuuma</a>. N'y publiez jamais votre clé.</p>
+
+<hr>
+<p class="foot">Kuuma est gratuit. S'il vous rend service, vous pouvez offrir un café : <a href="https://ko-fi.com/kuumasensei">ko-fi.com/kuumasensei</a></p>
+<p>Ce produit utilise l'API de TMDb mais n'est ni approuvé ni certifié par TMDb.</p>
+
+</main>
+  <script data-goatcounter="https://kuuma.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

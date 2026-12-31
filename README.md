@@ -7,6 +7,7 @@ Tuto de Kuuma TV (votre abonnement IPTV) : https://kuumasensei.github.io/kuuma/k
 Tuto de Kuuma Search (un titre, cherché partout) : https://kuumasensei.github.io/kuuma/kuumasearch.html  
 Tuto de Kuuma Météo (pluie, vigilances, pollens) : https://kuumasensei.github.io/kuuma/kuumameteo.html  
 Tuto de Kuuma ST (sous-titres français) : https://kuumasensei.github.io/kuuma/kuumast.html  
+Tuto Infos pendant la lecture (casting, résumé, clé TMDb) : https://kuumasensei.github.io/kuuma/lecture.html  
 Tuto de Kuuma Dépannage (vérifier, nettoyer, demander de l'aide) : https://kuumasensei.github.io/kuuma/kuumadepannage.html
 
 Un skin Kodi sombre et épuré, pour la télécommande comme pour l'écran tactile, Kuuma Music, pour écouter radios, playlists et vos propres fichiers, et Kuuma Sync, qui garde le même suivi sur toutes vos box. Pour Kodi 20 (Nexus) et Kodi 21 (Omega).
